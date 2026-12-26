@@ -1,0 +1,30 @@
+﻿part,file,qty,status,settings,skip_ok
+PB16-A_Pi4_ESP32_Plate,Body/STL_New/PB16-A_Pi4_ESP32_Plate.stl,1,new (optional),"0.2, walls 3, infill 20%",yes: cable ties / foam tape on the wall
+PB16-B_Power_Plate,Body/STL_New/PB16-B_Power_Plate.stl,1,new (optional),"0.2, walls 3, infill 20%",yes: cable ties on the 2F floor
+PB18-G1_Grommet_Front,Body/STL_New/PB18-G1_Grommet_Front.stl,2,new (optional),,yes: electrical tape on the hole edge
+PB18-G2_Grommet_Back,Body/STL_New/PB18-G2_Grommet_Back.stl,2,new (optional),,yes: electrical tape on the hole edge
+PB18-L_L_Bracket,Body/STL_New/PB18-L_L_Bracket.stl,4 (+1),new (12/16: 8 -> 4),"0.2, walls 3, infill 20%",no
+PB18-SW_Switch_Plate,Body/STL_New/PB18-SW_Switch_Plate.stl,1,new (optional),,yes: switch nut straight on the 단프라 + washer
+PB18-S_M5_Sleeve_D10x24,Body/STL_New/PB18-S_M5_Sleeve_D10x24.stl,4 (+4),new,infill 100%,no
+PB18-W_Washer_Strip,Body/STL_New/PB18-W_Washer_Strip.stl,~40,new,"0.2, walls 3, infill 20%",yes if big M4 washers (OD 16-20) are at hand
+PB19-F_Rod_Foot_L,Body/STL_New/PB19-F_Rod_Foot_L.stl,1,new,"PETG, walls 4, infill 50%",no
+PB19-F_Rod_Foot_R,Body/STL_New/PB19-F_Rod_Foot_R.stl,1,new,"PETG, walls 4, infill 50%",no
+PB19-T_Rod_Saddle_L,Body/STL_New/PB19-T_Rod_Saddle_L.stl,1,new,"PETG, walls 4, infill 50%, slot side down",no
+PB19-T_Rod_Saddle_R,Body/STL_New/PB19-T_Rod_Saddle_R.stl,1,new,"PETG, walls 4, infill 50%, slot side down",no
+PB20-M_Monitor_Cradle_Portrait,Body/STL_New/PB20-M_Monitor_Cradle_Portrait.stl,1,new (rev2 12/12; 12/16 top holes take cable ties),"PETG, infill 15%, file orientation",no
+PB20-P_Printer_Shelf,Body/STL_New/PB20-P_Printer_Shelf.stl,1,new,"PETG, file orientation",no
+UM22_Lock_Pin_Printed_D5.8,Camera_Lift/STL_New/UM22_Lock_Pin_Printed_D5.8.stl,0-2,new (temporary),"0.12, 100%, lying",print only if D5.9 is too tight
+UM22_Lock_Pin_Printed_D5.9,Camera_Lift/STL_New/UM22_Lock_Pin_Printed_D5.9.stl,1-2,new (temporary),"0.12, 100%, lying",no
+UM22_Lock_Pin_Printed_D6.0,Camera_Lift/STL_New/UM22_Lock_Pin_Printed_D6.0.stl,0-2,new (temporary),"0.12, 100%, lying",print only if D5.9 is too loose
+LD17b_rev2_BTS7960_Stand,Lower_Drive/STL_New/LD17b_rev2_BTS7960_Stand.stl,2,REPRINT (v1 wrong),"PETG, walls 4, infill 40%, base down",no
+LD20A_Drive_Shaft_D6,Lower_Drive/STL_New/LD20A_Drive_Shaft_D6.stl,2 (+2 spare),new,"PETG 0.16, walls 5, infill 100%, brim 5, wide end down",no
+LD20B_Wheel_Hub_Hex12,Lower_Drive/STL_New/LD20B_Wheel_Hub_Hex12.stl,2,new,"PETG 0.16, walls 4, infill 60%, nose down",no
+LD21L_Front_Extension_L,Lower_Drive/STL_New/LD21L_Front_Extension_L.stl,1,new (12/16: +4 bracket holes; already printed -> drill 4 x Ø4.5),"PETG 0.2, walls 4, infill 25-30% gyroid, top face down",no
+LD21R_Front_Extension_R,Lower_Drive/STL_New/LD21R_Front_Extension_R.stl,1,new (12/16: +4 bracket holes; already printed -> drill 4 x Ø4.5),same as LD21L,no
+QC-H1_Hex12_Fit_Gauge,Lower_Drive/STL_New/QC-H1_Hex12_Fit_Gauge.stl,1,new (first),"PETG 0.16, no support",yes if LD20B fits the wheel first try
+QC-H2_D6_Bore_Gauge,Lower_Drive/STL_New/QC-H2_D6_Bore_Gauge.stl,1,new (first),"PETG 0.16, no support",yes if LD20A fits the motor shaft first try
+LD11_Caster_Base_Bushing (front caster),Lower_Drive/STL/LD11_Caster_Base_Bushing.stl,1,print ONE MORE SET (R22 file unchanged),same as R22 manifest,no
+LD12_Caster_Fork_Bushing (front caster),Lower_Drive/STL/LD12_Caster_Fork_Bushing.stl,1,print ONE MORE SET (R22 file unchanged),same as R22 manifest,no
+LD13_Caster_Wheel_D32_Bushing (front caster),Lower_Drive/STL/LD13_Caster_Wheel_D32_Bushing.stl,1,print ONE MORE SET (R22 file unchanged),same as R22 manifest,no
+LD14_Caster_Axle_Tube (front caster),Lower_Drive/STL/LD14_Caster_Axle_Tube.stl,1,print ONE MORE SET (R22 file unchanged),same as R22 manifest,no
+LD18_Caster_Pivot_Tube (front caster),Lower_Drive/STL/LD18_Caster_Pivot_Tube.stl,1,print ONE MORE SET (R22 file unchanged),same as R22 manifest,no

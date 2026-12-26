@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PhotoBuddy R22 상세 결선도</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;600&family=Noto+Sans+KR:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1412);--ink:light-dark(#10201c,#e6efe9);--mut:light-dark(#5b6b66,#9fb1aa);--line:light-dark(#d8e2de,#26352f);--card:light-dark(#fff,#111d1a);--soft:light-dark(#f3f7f5,#15231f);
+--band:#00463c;--lime:#e6f5c8;--coral:#ff6f59;
+--c12:light-dark(#d62828,#ff6b6b);--c5:light-dark(#e8590c,#ffa94d);--cs:light-dark(#1864ab,#74c0fc);--cu:light-dark(#7048e8,#b197fc);--cf:light-dark(#0c8599,#66d9e8);--hot:light-dark(#fff4e6,#2b2114)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,"Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+pre,.scroll{overflow-x:auto}html{scroll-padding-top:72px}
+header{background:var(--band);color:#fff;padding:28px 16px 22px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+header .wrap{padding:0}
+h1{font:700 clamp(30px,4.4vw,46px)/1.08 "Inter Tight","Noto Sans KR",sans-serif;margin:0 0 10px}
+header p{margin:0;max-width:70ch;color:var(--lime);font-size:17px}
+.figs{display:flex;flex-wrap:wrap;gap:0;margin-top:20px;border-top:1px solid #ffffff33}
+.figs div{flex:1 1 140px;padding:12px 16px 0 0}
+.figs b{display:block;font:700 34px/1 "Inter Tight",sans-serif;color:#fff}
+.figs span{font-size:14px;color:var(--lime)}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:18px;font-size:14px;color:#fff}
+.key i{display:inline-block;width:22px;height:4px;border-radius:2px;vertical-align:middle;margin-right:6px}
+nav.scroll{display:flex;gap:18px;white-space:nowrap;padding:12px 16px;border-bottom:1px solid var(--line);background:var(--bg);font-size:15px}
+nav a{color:var(--ink);text-decoration:none;font-weight:600}nav a:hover{text-decoration:underline}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:2}}
+section{padding:28px 0 8px}
+h2{font:700 clamp(24px,3vw,32px)/1.15 "Inter Tight","Noto Sans KR",sans-serif;margin:0 0 8px}
+h3{font:700 19px/1.3 "Inter Tight","Noto Sans KR",sans-serif;margin:26px 0 8px}
+.cnt{font:600 14px Inter,sans-serif;color:var(--mut);margin-left:6px}
+.lead{color:var(--mut);max-width:75ch;margin:0 0 14px}
+figure{margin:0 0 10px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px}
+figure svg{display:block;width:100%;height:auto;color:var(--ink)}
+figcaption{font-size:14px;color:var(--mut);padding:8px 4px 0}
+svg .bx{fill:var(--card);stroke:var(--ink);stroke-width:1.2}
+svg .bx.hot{fill:var(--hot);stroke:var(--c5);stroke-width:1.8}
+svg .port,svg .pin{fill:var(--soft);stroke:var(--ink);stroke-width:1}
+svg text{fill:var(--ink);font-family:Inter,"Noto Sans KR",sans-serif}
+svg .tb{font-size:13px;font-weight:700}svg .tl{font-size:12.5px}svg .ts{font-size:11.5px;fill:var(--mut)}
+svg .tp{font-size:11px;font-weight:600}svg .tid{font-size:11px;font-weight:700;fill:var(--mut)}
+svg .tv{font-size:12px;font-weight:700;writing-mode:vertical-rl}
+svg polyline,svg line{fill:none;stroke-linejoin:round;stroke-linecap:round}
+svg .w12,svg .r12{stroke:var(--c12);stroke-width:2.6}
+svg .w12m{stroke:var(--c12);stroke-width:2.6;stroke-dasharray:8 3}
+svg .w5,svg .r5{stroke:var(--c5);stroke-width:2.4}
+svg .ws,svg .rs{stroke:var(--cs);stroke-width:1.8}
+svg .wu,svg .ru{stroke:var(--cu);stroke-width:2.4}
+svg .wf,svg .rf{stroke:var(--cf);stroke-width:3}
+svg .wg,svg .rg{stroke:var(--ink);stroke-width:2}
+svg .dash{stroke-dasharray:5 4}
+svg .dot{fill:var(--ink)}
+svg .bus-r{fill:var(--c12)}svg .bus-g{fill:var(--ink)}
+svg .shell{fill:none;stroke:var(--mut);stroke-width:1.4}
+svg .floor{fill:var(--mut);opacity:.45}
+svg .ctx{fill:var(--soft);stroke:var(--line);stroke-width:1}
+svg .rod{stroke:var(--mut);stroke-width:2.2;opacity:.6}
+svg .pt{fill:var(--card);stroke:var(--ink);stroke-width:1}
+svg .pt.hot2{fill:var(--hot);stroke:var(--c5);stroke-width:1.4}
+svg .mon{fill:var(--soft);stroke:var(--ink);stroke-width:1}
+svg .monl{stroke:var(--ink);stroke-width:4}
+svg .hole{fill:var(--bg);stroke:var(--coral);stroke-width:2}
+svg .lead{stroke:var(--line);stroke-width:1}
+svg .gnd{stroke:var(--mut);stroke-width:1.4}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:12px 28px}
+ol.steps{counter-reset:s;list-style:none;padding:0;margin:0}
+ol.steps li{counter-increment:s;position:relative;padding:10px 0 10px 46px;border-top:1px solid var(--line)}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:10px;width:32px;height:32px;border-radius:50%;background:var(--band);color:#fff;font:700 16px/32px "Inter Tight",sans-serif;text-align:center}
+ul.chg{padding-left:20px;margin:0}ul.chg li{margin:6px 0}
+.warn{border-left:4px solid var(--coral);background:var(--soft);padding:10px 14px;border-radius:4px;margin:10px 0}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;vertical-align:top;padding:7px 8px;border-bottom:1px solid var(--line)}
+th{font-weight:600;color:var(--mut);font-size:13px}
+.mut{color:var(--mut);font-size:13px}
+.st{display:inline-block;font-size:12.5px;font-weight:700;padding:0 6px;border-radius:4px;background:var(--soft)}
+.st.new{background:var(--band);color:#fff}.st.chg{background:var(--hot);color:var(--ink);outline:1px solid var(--c5)}
+footer{border-top:1px solid var(--line);margin-top:30px;padding:18px 0 40px;color:var(--mut);font-size:14px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
+@media print{h2,h3,.lead{break-after:avoid}nav.scroll{display:none}header{-webkit-print-color-adjust:exact;print-color-adjust:exact}section{break-inside:auto}figure{break-inside:avoid}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
+<header><div class="wrap">
+<h1>PhotoBuddy R22 상세 결선도 · 2026-12-12</h1>
+<p>서보 전원을 XL4015 두 개로 나눴고, 선은 새 3층 차체를 따라 구멍 두 개(H1, H2)로 오르내립니다. ESP32 핀은 그대로라 펌웨어는 고칠 것이 없습니다.</p>
+<div class="figs">
+<div><b>%%N_ALL%%</b><span>선로 (저항·콘덴서 포함)</span></div>
+<div><b>%%N_NEW%%</b><span>새로 생긴 선</span></div>
+<div><b>%%N_CHG%%</b><span>바뀐 선 (끝단·경로)</span></div>
+<div><b>%%N_RM%%</b><span>오늘 뺀 선</span></div>
+</div>
+<div class="key"><span><i style="background:#ff6b6b"></i>12V</span><span><i style="background:#ffa94d"></i>5V (서보·Pi·모니터·로직)</span><span><i style="background:#74c0fc"></i>3.3V 신호</span><span><i style="background:#b197fc"></i>USB · HDMI</span><span><i style="background:#66d9e8"></i>카메라 FFC</span><span><i style="background:#fff"></i>GND</span></div>
+</div></header>
+<nav class="scroll"><a href="#power">전원</a><a href="#changes">바뀐 것</a><a href="#signal">신호</a><a href="#route">차체 경로</a><a href="#check">켜기 전 점검</a><a href="#parts">준비물</a><a href="#list">선로 목록</a></nav>
+<main class="wrap">
+<section id="power">
+<h2>전원: 배터리 하나에서 여섯 갈래로</h2>
+<p class="lead">12V는 퓨즈 F0(10A)와 스위치 S0를 지나 2층 전원판의 단자대 T로 갑니다. 거기서 5V 컨버터 2개, 서보용 XL4015 2개, 모터 드라이버 2개로 바로 나뉩니다. 분기 퓨즈 F1~F4는 사지 않아서 없습니다.</p>
+<figure>%%FIG1%%<figcaption>그림 1. 선 하나는 +와 − 두 가닥입니다. −는 모두 T−(GND 단자대) 한 곳으로 모입니다. 주황 테두리가 오늘 바뀐 서보 전원입니다.</figcaption></figure>
+</section>
+<section id="changes">
+<h2>12/12에 바뀐 것</h2>
+<div class="grid2">
+<ul class="chg">
+<li><b>서보 전원 둘로:</b> D4A(XL4015 #1) → TS-A → 승강·잠금, D4B(#2, 예비였던 것) → TS-B → 팬·틸트. 둘 다 12V는 F0·S0 뒤 T+에서 받습니다.</li>
+<li><b>전압:</b> 5.0V로 시작, 최대 6.0V(MG996R 허용 4.8~7.2V). 서보를 꽂기 전에 부하 없이 맞춥니다.</li>
+<li><b>콘덴서:</b> TS-A, TS-B에 470~1000µF(16V 이상) 하나씩. 서보가 한꺼번에 움직일 때 전압이 꺼지는 것을 막습니다.</li>
+<li><b>GND 하나로:</b> ESP32 GND → TS-A−(C04), TS-A− ↔ TS-B− 점퍼(C04J). 서보 신호의 기준을 가깝게 잡습니다.</li>
+<li><b>TS 단자대 자리:</b> 2층 전원판이 아니라 3층 오른벽 아래(z≈780). 콘덴서와 GND가 서보·ESP32 바로 옆에 오도록 옮겼습니다.</li>
+</ul>
+<ul class="chg">
+<li><b>모터 드라이버 = IBT_2 보드 ×2:</b> 8핀 VCC·GND·R_IS·L_IS·R_EN·L_EN·RPWM·LPWM. R_IS·L_IS는 비워 둡니다. EN 4개는 GPIO21 하나로 같이 켭니다.</li>
+<li><b>인화기 S1:</b> 자체 배터리, Pi USB(U04)만 연결. D3와 7.4V 선은 12/8에 없앴습니다.</li>
+<li><b>모니터:</b> 세로, 단자 변이 아래 왼쪽. mini-HDMI(U02), USB-C 터치(U03), USB-C 전원(P32, D2).</li>
+<li><b>카메라:</b> 60cm FFC 하나로 카메라 ↔ Pi. 그래서 Pi는 3층 오른벽에 남습니다.</li>
+<li><b>새 구멍 H1:</b> 2층 바닥 오른쪽 뒤 Ø30. 1층 배터리·모터 드라이버와 2층 전원판을 잇습니다.</li>
+</ul>
+</div>
+</section>
+<section id="signal">
+<h2>신호: Pi가 화면·인화·카메라, ESP32가 서보·바퀴</h2>
+<p class="lead">ESP32 핀 번호는 펌웨어(hardware-r21_4.json)와 같습니다: 승강 13, 잠금 14, 팬 26, 틸트 27, 바퀴 PWM 16·17·18·19, EN 21. 23·25·32·33은 비어 있습니다.</p>
+<figure>%%FIG2%%<figcaption>그림 2. 보드 핀 순서는 그림 보기 좋게 위에서부터 적었습니다. 실제 IBT_2 헤더 순서는 VCC, GND, R_IS, L_IS, R_EN, L_EN, RPWM, LPWM이니 보드 글씨를 보고 꽂으세요.</figcaption></figure>
+<div class="warn"><b>모터 드라이버 입력 3.3V 확인:</b> IBT_2의 입력 버퍼 칩(보통 74HC244)은 VCC 전압을 기준으로 HIGH를 읽습니다. VCC가 5V면 ESP32의 3.3V 신호가 경계값이라, 보드에 따라 모터가 안 돌거나 끊길 수 있습니다. 그럴 때는 두 보드의 VCC 선(P36LP·P36RP) 끝을 D1 5V에서 ESP32 3V3 핀으로 옮기면 됩니다. GND는 그대로 둡니다.</div>
+</section>
+<section id="route">
+<h2>차체 안 경로: 선은 오른쪽으로 모입니다</h2>
+<p class="lead">위아래로 가는 선은 모두 오른쪽으로 다닙니다. 1층↔2층은 새 구멍 H1, 2층↔3층은 규격서의 Ø40 구멍 H2를 지나고, 3층에서는 오른벽과 승강부 사이(폭 약 89mm)를 따라 Pi까지 갑니다. 높이는 상자 바닥 기준(지면 +30)입니다.</p>
+<figure>%%FIG3%%<figcaption>그림 3. 앞모습과 옆모습은 같은 선을 두 방향에서 본 것입니다. 점선 주황은 움직이는 캐리지·헤드로 가는 서보선(여유 고리 250mm 이상). 빨간 원이 바닥 구멍입니다.</figcaption></figure>
+<h3>층마다 무엇이 지나가나</h3>
+<table class="stack"><thead><tr><th>자리</th><th>놓이는 것</th><th>지나가는 선</th></tr></thead><tbody>
+<tr><td><b>1층</b> 데크 26~36</td><td>배터리(가운데), F0, S0(뒷벽 z280), BTS-L·R(뒤 양옆, LD17b 받침), 모터, EN 분기점(뒤 가운데)</td><td>P00~P03, P22·N1, P36, 모터선 M0, 랜선 끝</td></tr>
+<tr><td><b>H1</b> 2층 바닥 Ø30 (새로 뚫음)</td><td>오른쪽 뒤: 오른쪽 옆판에서 약 57, 앞판에서 약 400. 전원판(x ±80)과 뒤 오른쪽 기둥 사이</td><td>16AWG 6가닥(P02·P03·P22·N1), P36 4가닥, 랜선 1줄</td></tr>
+<tr><td><b>2층</b> 300~705</td><td>전원판(T·D1·D2·D4A·D4B), 철봉 스탠드 위 모니터·인화기</td><td>판 위 분기선, P32 → 모니터, 위에서 내려오는 HDMI·USB 3줄</td></tr>
+<tr><td><b>H2</b> 3층 바닥 Ø40 (규격서 구멍)</td><td>오른쪽, 앞에서 200</td><td>P31 2가닥, P34A·B 4가닥, 랜선, HDMI, USB A–C 2줄. 플러그는 HDMI부터 하나씩 통과, 끝나면 고무링(PB18-G)</td></tr>
+<tr><td><b>3층</b> 735~1280</td><td>Pi + ESP32(오른벽 1068~1240), TS-A·TS-B + 콘덴서(오른벽 z≈780), 승강부</td><td>U01, 서보선 S1~S4, C04, 카메라 FFC</td></tr>
+</tbody></table>
+</section>
+<section id="check">
+<h2>전원 켜기 전 점검 순서</h2>
+<ol class="steps">
+<li><b>퓨즈를 빼고 S0을 끈 채로</b> 배선을 끝냅니다. 멀티미터로 T+와 T− 사이가 끊겨 있는지(단락 아님) 봅니다.</li>
+<li><b>컨버터 출력선을 모두 빼고</b> 퓨즈를 꽂고 S0을 켭니다. D1·D2가 5.0~5.2V인지 재고, D4A·D4B는 나사를 돌려 5.0V에 맞춥니다(표시창과 멀티미터 둘 다).</li>
+<li>끄고, <b>콘덴서 극성</b>(띠 쪽이 −)을 확인한 뒤 TS-A·TS-B를 연결합니다. 서보는 승강 하나 → 승강+잠금 → 넷 순서로 늘리고, 그때마다 TS 전압이 4.8V 아래로 안 떨어지는지 봅니다.</li>
+<li><b>모니터는 D2로 먼저 켜고</b> 그다음 Pi를 켭니다. 터치 USB를 꽂은 채 Pi만 꺼 보고 모니터 쪽으로 전기가 거꾸로 흐르지 않는지(A16) 확인합니다.</li>
+<li><b>바퀴를 들고</b> ESP32를 켭니다. 켜질 때 모터가 튀지 않아야 합니다(10kΩ 풀다운). 앞으로 명령에 두 바퀴가 같은 쪽으로 도는지 보고, 반대면 그 모터선 +/−만 바꿉니다.</li>
+<li>Pi에서 <code>vcgencmd get_throttled</code> 결과가 <code>0x0</code>인지 봅니다. 아니면 전압이 모자란 것이니 P31 끝 전압을 재고, 인화기는 미리 충전해 둡니다(USB 전류 한도 1.2A 공유).</li>
+</ol>
+</section>
+<section id="parts">
+<h2>준비물: 새로 필요한 것</h2>
+<div class="grid2">
+<ul class="chg">
+<li><b>전해 콘덴서 470~1000µF, 16V 이상 ×2</b> (TS-A, TS-B). 구매 목록에 없으니 공방 재고를 먼저 확인.</li>
+<li><b>서보 단자대 2개</b>: 만능기판에 3핀 헤더를 2줄씩 꽂고 +/− 줄을 이으면 됩니다.</li>
+<li><b>USB-C 전원 꼬리선 2개</b> (D1 → Pi, D2 → 모니터). 5V 전용, PD 없는 것.</li>
+</ul>
+<ul class="chg">
+<li><b>랜선 약 1.5m 1줄</b> (모터 신호 5 + GND 1, 2가닥 남음).</li>
+<li><b>전선 길이:</b> 16AWG가 약 7.3m(모터에 달린 선을 쓰면 6.1m), 18AWG가 약 5.5m 듭니다. 계획한 16AWG 5m로는 모자라서, 2m를 더 사거나 Pi 전원(P31)도 18AWG로 내려야 합니다.</li>
+<li><b>Ø30 구멍 H1</b>을 2층 바닥에 하나 더 뚫습니다.</li>
+</ul>
+</div>
+</section>
+<section id="list">
+<h2>선로 목록</h2>
+<p class="lead">길이는 차체 규격 좌표로 잰 추정값이고 여유가 들어 있습니다. 실측해서 CSV의 '실측길이_mm' 칸을 채우세요. 같은 내용이 <code>PhotoBuddy_Wire_List_R22_2026-12-12.csv</code>에 있습니다.</p>
+%%TABLES%%
+</section>
+<footer>근거: R22 배선표 R21.4(63선)와 삭제 목록, 펌웨어 프로파일 hardware-r21_4.json, 차체 규격(12/12), 12/12 변경 내역. 길이·구멍 위치는 실물 차체를 보고 바뀔 수 있습니다. 모든 선은 승인 전(미승인) 상태입니다.</footer>
+</main>
+</body></html>

@@ -1,0 +1,825 @@
+{
+ "QC-L1_Bushing_Fit_Coupon": {
+  "qty": 1,
+  "size_mm": [
+   110.0,
+   52.0,
+   10.0
+  ],
+  "note": "print FIRST",
+  "tris": 97270,
+  "volume_cm3": 43.042,
+  "group": "L0_Coupons"
+ },
+ "QC-L1b_Test_Sleeve_OD18": {
+  "qty": 1,
+  "size_mm": [
+   18.0,
+   18.0,
+   10.0
+  ],
+  "note": "print FIRST, 100% infill",
+  "tris": 18712,
+  "volume_cm3": 1.337,
+  "group": "L0_Coupons"
+ },
+ "QC-L1c_Test_Tube_OD12": {
+  "qty": 1,
+  "size_mm": [
+   12.0,
+   12.0,
+   12.0
+  ],
+  "note": "print FIRST, 100% infill",
+  "tris": 11044,
+  "volume_cm3": 0.692,
+  "group": "L0_Coupons"
+ },
+ "QC-L2_M8Hex_D6_Coupon": {
+  "qty": 1,
+  "size_mm": [
+   110.0,
+   46.0,
+   8.0
+  ],
+  "note": "print FIRST",
+  "tris": 106236,
+  "volume_cm3": 35.9,
+  "group": "L0_Coupons"
+ },
+ "QC-L3_Motor_Face_Template": {
+  "qty": 1,
+  "size_mm": [
+   46.0,
+   45.9,
+   4.0
+  ],
+  "note": "print FIRST",
+  "tris": 21214,
+  "volume_cm3": 5.724,
+  "group": "L0_Coupons"
+ },
+ "_plates": {
+  "L0_Coupons_1": {
+   "parts": [
+    "QC-L1_Bushing_Fit_Coupon",
+    "QC-L2_M8Hex_D6_Coupon",
+    "QC-L3_Motor_Face_Template",
+    "QC-L1b_Test_Sleeve_OD18",
+    "QC-L1c_Test_Tube_OD12"
+   ],
+   "extent_mm": [
+    228.0,
+    105.9,
+    12.0
+   ]
+  },
+  "L1_Deck_FL_1": {
+   "parts": [
+    "LD01_Deck_FL"
+   ],
+   "extent_mm": [
+    165.8,
+    169.8,
+    10.0
+   ]
+  },
+  "L2_Deck_FR_1": {
+   "parts": [
+    "LD02_Deck_FR"
+   ],
+   "extent_mm": [
+    165.8,
+    169.8,
+    10.0
+   ]
+  },
+  "L3_Deck_RL_1": {
+   "parts": [
+    "LD03_Deck_RL"
+   ],
+   "extent_mm": [
+    165.8,
+    149.8,
+    10.0
+   ]
+  },
+  "L4_Deck_RR_1": {
+   "parts": [
+    "LD04_Deck_RR"
+   ],
+   "extent_mm": [
+    165.8,
+    149.8,
+    10.0
+   ]
+  },
+  "L5_Drive_1": {
+   "parts": [
+    "LD05_Motor_Mount_R",
+    "LD05_Motor_Mount_L",
+    "LD06_Bushing_Block_1",
+    "LD06_Bushing_Block_2",
+    "LD06_Bushing_Block_3",
+    "LD06_Bushing_Block_4",
+    "LD10_Wheel_Hub_1",
+    "LD10_Wheel_Hub_2",
+    "LD09_Axle_Sleeve_OD18_1",
+    "LD09_Axle_Sleeve_OD18_2",
+    "LD09_Axle_Sleeve_OD18_3",
+    "LD09_Axle_Sleeve_OD18_4",
+    "LD07_Coupler_D6_M8Head_1",
+    "LD07_Coupler_D6_M8Head_2",
+    "LD08_Thrust_Collar_2p5_1",
+    "LD08_Thrust_Collar_2p5_2",
+    "LD19_Axle_Tube_35.1_1",
+    "LD19_Axle_Tube_35.1_2"
+   ],
+   "extent_mm": [
+    229.0,
+    170.0,
+    60.4
+   ]
+  },
+  "L6_Caster_Battery_1": {
+   "parts": [
+    "LD15_Battery_Tray_ES7-12",
+    "LD16_Battery_Terminal_Guard",
+    "LD17_BTS7960_Plate_R",
+    "LD17_BTS7960_Plate_L",
+    "LD11_Caster_Base_Bushing"
+   ],
+   "extent_mm": [
+    208.0,
+    231.2,
+    32.0
+   ]
+  },
+  "L6_Caster_Battery_2": {
+   "parts": [
+    "LD12_Caster_Fork_Bushing",
+    "LD13_Caster_Wheel_D32_Bushing",
+    "LD14_Caster_Axle_Tube",
+    "LD18_Caster_Pivot_Tube"
+   ],
+   "extent_mm": [
+    109.0,
+    42.0,
+    38.8
+   ]
+  },
+  "U0_Coupons_1": {
+   "parts": [
+    "QC-U2_MG996R_Fit_Coupon",
+    "QC-U4_Cam3_Hole_Coupon",
+    "UM09_Horn_Adapter_1",
+    "UM09_Horn_Adapter_2",
+    "UM09_Horn_Adapter_3",
+    "QC-U1_Rod_Bushing_Coupon"
+   ],
+   "extent_mm": [
+    198.0,
+    82.0,
+    16.0
+   ]
+  },
+  "U1_Base_1": {
+   "parts": [
+    "UM01_Lift_Base_Block"
+   ],
+   "extent_mm": [
+    136.0,
+    239.0,
+    30.0
+   ]
+  },
+  "U2_Top_1": {
+   "parts": [
+    "UM02_Lift_Top_Block",
+    "UM16_Pulley_Bracket"
+   ],
+   "extent_mm": [
+    204.0,
+    239.0,
+    53.0
+   ]
+  },
+  "U3_Backbone_Lower_1": {
+   "parts": [
+    "UM03_Backbone_Lower"
+   ],
+   "extent_mm": [
+    106.0,
+    85.0,
+    215.5
+   ]
+  },
+  "U4_Backbone_Upper_1": {
+   "parts": [
+    "UM04_Backbone_Upper"
+   ],
+   "extent_mm": [
+    106.0,
+    85.0,
+    190.5
+   ]
+  },
+  "U5_Rack_Gear_1": {
+   "parts": [
+    "UM08_Lift_Sector_Gear_m2_r80",
+    "UM05_Rack_m2_244_EndStops"
+   ],
+   "extent_mm": [
+    185.8,
+    244.0,
+    38.0
+   ]
+  },
+  "U6_Carriage_1": {
+   "parts": [
+    "UM06_Carriage",
+    "UM10_Horn_Adapter_Lock_Finger",
+    "UM11_Lock_Pin_Carrier",
+    "UM07_Rod_Bushing_1",
+    "UM07_Rod_Bushing_2",
+    "UM07_Rod_Bushing_3",
+    "UM07_Rod_Bushing_4"
+   ],
+   "extent_mm": [
+    210.0,
+    210.0,
+    66.0
+   ]
+  },
+  "U7_Head_1": {
+   "parts": [
+    "UM12_Pan_Servo_Bracket",
+    "UM13_Pan_Yoke_Tilt_Mount",
+    "UM14_Camera_Tilt_Tray"
+   ],
+   "extent_mm": [
+    178.4,
+    84.6,
+    76.0
+   ]
+  },
+  "U8_Counterweight_Misc_1": {
+   "parts": [
+    "UM15_Pulley",
+    "UM17_CW_Canister_Body",
+    "UM18_CW_Canister_Lid",
+    "UM19_Rod_Stop_Collar_1",
+    "UM19_Rod_Stop_Collar_2",
+    "UM19_Rod_Stop_Collar_3",
+    "UM19_Rod_Stop_Collar_4",
+    "UM20_FFC_Clip_Fixed",
+    "UM21_FFC_Clip_Moving"
+   ],
+   "extent_mm": [
+    208.0,
+    138.0,
+    110.0
+   ]
+  }
+ },
+ "LD01_Deck_FL": {
+  "qty": 1,
+  "size_mm": [
+   165.8,
+   169.8,
+   10.0
+  ],
+  "note": "support: build plate only (lap ledge)",
+  "tris": 111628,
+  "volume_cm3": 247.95,
+  "group": "L1_Deck_FL"
+ },
+ "LD02_Deck_FR": {
+  "qty": 1,
+  "size_mm": [
+   165.8,
+   169.8,
+   10.0
+  ],
+  "note": "support: build plate only (lap ledge)",
+  "tris": 115676,
+  "volume_cm3": 246.019,
+  "group": "L2_Deck_FR"
+ },
+ "LD03_Deck_RL": {
+  "qty": 1,
+  "size_mm": [
+   165.8,
+   149.8,
+   10.0
+  ],
+  "note": "support: build plate only (lap ledge)",
+  "tris": 100256,
+  "volume_cm3": 209.734,
+  "group": "L3_Deck_RL"
+ },
+ "LD04_Deck_RR": {
+  "qty": 1,
+  "size_mm": [
+   165.8,
+   149.8,
+   10.0
+  ],
+  "note": "support: build plate only (lap ledge)",
+  "tris": 102412,
+  "volume_cm3": 211.651,
+  "group": "L4_Deck_RR"
+ },
+ "LD05_Motor_Mount_R": {
+  "qty": 1,
+  "size_mm": [
+   41.5,
+   68.0,
+   30.0
+  ],
+  "note": "face plate down",
+  "tris": 63110,
+  "volume_cm3": 20.123,
+  "group": "L5_Drive"
+ },
+ "LD05_Motor_Mount_L": {
+  "qty": 1,
+  "size_mm": [
+   41.5,
+   68.0,
+   30.0
+  ],
+  "note": "mirror of R, face plate down",
+  "tris": 63110,
+  "volume_cm3": 20.123,
+  "group": "L5_Drive"
+ },
+ "LD06_Bushing_Block": {
+  "qty": 4,
+  "size_mm": [
+   29.5,
+   62.0,
+   12.0
+  ],
+  "note": "plain face down, counterbore up; same part for inner/outer (turn 180)",
+  "tris": 32032,
+  "volume_cm3": 8.663,
+  "group": "L5_Drive"
+ },
+ "LD07_Coupler_D6_M8Head": {
+  "qty": 2,
+  "size_mm": [
+   22.0,
+   22.0,
+   25.6
+  ],
+  "note": "D-bore end down, 100% infill",
+  "tris": 21094,
+  "volume_cm3": 7.843,
+  "group": "L5_Drive"
+ },
+ "LD08_Thrust_Collar_2p5": {
+  "qty": 2,
+  "size_mm": [
+   16.0,
+   16.0,
+   2.5
+  ],
+  "note": "100% infill",
+  "tris": 19998,
+  "volume_cm3": 0.363,
+  "group": "L5_Drive"
+ },
+ "LD09_Axle_Sleeve_OD18": {
+  "qty": 4,
+  "size_mm": [
+   22.5,
+   24.0,
+   10.6
+  ],
+  "note": "flange down, 100% infill, 0.12 layer",
+  "tris": 51652,
+  "volume_cm3": 1.685,
+  "group": "L5_Drive"
+ },
+ "LD19_Axle_Tube_35.1": {
+  "qty": 2,
+  "size_mm": [
+   12.0,
+   12.0,
+   35.1
+  ],
+  "note": "standing, 100% infill, 0.12 layer",
+  "tris": 11636,
+  "volume_cm3": 2.024,
+  "group": "L5_Drive"
+ },
+ "LD10_Wheel_Hub": {
+  "qty": 2,
+  "size_mm": [
+   46.0,
+   46.0,
+   60.4
+  ],
+  "note": "nut end down; tree support under flange",
+  "tris": 89954,
+  "volume_cm3": 24.272,
+  "group": "L5_Drive"
+ },
+ "LD11_Caster_Base_Bushing": {
+  "qty": 1,
+  "size_mm": [
+   56.0,
+   56.0,
+   11.0
+  ],
+  "note": "flange down",
+  "tris": 104824,
+  "volume_cm3": 19.373,
+  "group": "L6_Caster_Battery"
+ },
+ "LD12_Caster_Fork_Bushing": {
+  "qty": 1,
+  "size_mm": [
+   29.0,
+   42.0,
+   38.8
+  ],
+  "note": "crown down",
+  "tris": 112104,
+  "volume_cm3": 16.202,
+  "group": "L6_Caster_Battery"
+ },
+ "LD13_Caster_Wheel_D32_Bushing": {
+  "qty": 1,
+  "size_mm": [
+   32.0,
+   32.0,
+   18.6
+  ],
+  "note": "60% infill",
+  "tris": 26218,
+  "volume_cm3": 12.707,
+  "group": "L6_Caster_Battery"
+ },
+ "LD14_Caster_Axle_Tube": {
+  "qty": 1,
+  "size_mm": [
+   12.0,
+   12.0,
+   19.0
+  ],
+  "note": "100% infill",
+  "tris": 15550,
+  "volume_cm3": 1.096,
+  "group": "L6_Caster_Battery"
+ },
+ "LD18_Caster_Pivot_Tube": {
+  "qty": 1,
+  "size_mm": [
+   12.0,
+   12.0,
+   11.4
+  ],
+  "note": "100% infill",
+  "tris": 14232,
+  "volume_cm3": 0.657,
+  "group": "L6_Caster_Battery"
+ },
+ "LD15_Battery_Tray_ES7-12": {
+  "qty": 1,
+  "size_mm": [
+   190.0,
+   74.6,
+   30.0
+  ],
+  "note": "",
+  "tris": 351624,
+  "volume_cm3": 82.281,
+  "group": "L6_Caster_Battery"
+ },
+ "LD16_Battery_Terminal_Guard": {
+  "qty": 1,
+  "size_mm": [
+   158.2,
+   72.6,
+   32.0
+  ],
+  "note": "top face down",
+  "tris": 522012,
+  "volume_cm3": 70.746,
+  "group": "L6_Caster_Battery"
+ },
+ "LD17_BTS7960_Plate_R": {
+  "qty": 1,
+  "size_mm": [
+   68.0,
+   68.0,
+   10.0
+  ],
+  "note": "",
+  "tris": 77798,
+  "volume_cm3": 21.799,
+  "group": "L6_Caster_Battery"
+ },
+ "LD17_BTS7960_Plate_L": {
+  "qty": 1,
+  "size_mm": [
+   68.0,
+   68.0,
+   10.0
+  ],
+  "note": "",
+  "tris": 77798,
+  "volume_cm3": 21.799,
+  "group": "L6_Caster_Battery"
+ },
+ "QC-U1_Rod_Bushing_Coupon": {
+  "qty": 1,
+  "size_mm": [
+   96.0,
+   26.0,
+   16.0
+  ],
+  "note": "print FIRST",
+  "tris": 321062,
+  "volume_cm3": 34.464,
+  "group": "U0_Coupons"
+ },
+ "QC-U2_MG996R_Fit_Coupon": {
+  "qty": 1,
+  "size_mm": [
+   72.0,
+   40.0,
+   6.0
+  ],
+  "note": "print FIRST",
+  "tris": 25552,
+  "volume_cm3": 11.761,
+  "group": "U0_Coupons"
+ },
+ "QC-U4_Cam3_Hole_Coupon": {
+  "qty": 1,
+  "size_mm": [
+   34.0,
+   34.0,
+   5.5
+  ],
+  "note": "print FIRST",
+  "tris": 29784,
+  "volume_cm3": 3.018,
+  "group": "U0_Coupons"
+ },
+ "UM09_Horn_Adapter": {
+  "qty": 3,
+  "size_mm": [
+   34.0,
+   34.0,
+   6.0
+  ],
+  "note": "lift / pan / tilt",
+  "tris": 60768,
+  "volume_cm3": 4.019,
+  "group": "U0_Coupons"
+ },
+ "UM01_Lift_Base_Block": {
+  "qty": 1,
+  "size_mm": [
+   136.0,
+   239.0,
+   30.0
+  ],
+  "note": "",
+  "tris": 185838,
+  "volume_cm3": 671.847,
+  "group": "U1_Base"
+ },
+ "UM02_Lift_Top_Block": {
+  "qty": 1,
+  "size_mm": [
+   136.0,
+   239.0,
+   30.0
+  ],
+  "note": "top face down (socket up)",
+  "tris": 354072,
+  "volume_cm3": 673.329,
+  "group": "U2_Top"
+ },
+ "UM16_Pulley_Bracket": {
+  "qty": 1,
+  "size_mm": [
+   60.0,
+   45.0,
+   53.0
+  ],
+  "note": "",
+  "tris": 151216,
+  "volume_cm3": 29.616,
+  "group": "U2_Top"
+ },
+ "UM03_Backbone_Lower": {
+  "qty": 1,
+  "size_mm": [
+   106.0,
+   85.0,
+   215.5
+  ],
+  "note": "joint flanges down, stands 216 mm",
+  "tris": 624864,
+  "volume_cm3": 344.661,
+  "group": "U3_Backbone_Lower"
+ },
+ "UM04_Backbone_Upper": {
+  "qty": 1,
+  "size_mm": [
+   106.0,
+   85.0,
+   190.5
+  ],
+  "note": "joint flanges down, stands 191 mm",
+  "tris": 562868,
+  "volume_cm3": 307.616,
+  "group": "U4_Backbone_Upper"
+ },
+ "UM05_Rack_m2_244_EndStops": {
+  "qty": 1,
+  "size_mm": [
+   244.0,
+   18.0,
+   38.0
+  ],
+  "note": "side down: tooth profile in XY; 0.12-0.16 layer",
+  "tris": 226388,
+  "volume_cm3": 80.286,
+  "group": "U5_Rack_Gear"
+ },
+ "UM08_Lift_Sector_Gear_m2_r80": {
+  "qty": 1,
+  "size_mm": [
+   159.8,
+   103.0,
+   10.0
+  ],
+  "note": "flat; 0.12-0.16 layer, 5 walls",
+  "tris": 376476,
+  "volume_cm3": 49.437,
+  "group": "U5_Rack_Gear"
+ },
+ "UM06_Carriage": {
+  "qty": 1,
+  "size_mm": [
+   142.0,
+   186.0,
+   66.0
+  ],
+  "note": "tree support (lock plate / rear bar)",
+  "tris": 553534,
+  "volume_cm3": 262.216,
+  "group": "U6_Carriage"
+ },
+ "UM07_Rod_Bushing": {
+  "qty": 4,
+  "size_mm": [
+   16.0,
+   16.0,
+   16.0
+  ],
+  "note": "bore from QC-U1",
+  "tris": 21818,
+  "volume_cm3": 1.819,
+  "group": "U6_Carriage"
+ },
+ "UM10_Horn_Adapter_Lock_Finger": {
+  "qty": 1,
+  "size_mm": [
+   34.0,
+   34.0,
+   14.0
+  ],
+  "note": "100% infill",
+  "tris": 63668,
+  "volume_cm3": 4.176,
+  "group": "U6_Carriage"
+ },
+ "UM11_Lock_Pin_Carrier": {
+  "qty": 1,
+  "size_mm": [
+   18.0,
+   20.0,
+   11.4
+  ],
+  "note": "100% infill",
+  "tris": 61442,
+  "volume_cm3": 3.045,
+  "group": "U6_Carriage"
+ },
+ "UM12_Pan_Servo_Bracket": {
+  "qty": 1,
+  "size_mm": [
+   65.0,
+   84.6,
+   52.0
+  ],
+  "note": "back plate down",
+  "tris": 200314,
+  "volume_cm3": 46.015,
+  "group": "U7_Head"
+ },
+ "UM13_Pan_Yoke_Tilt_Mount": {
+  "qty": 1,
+  "size_mm": [
+   63.4,
+   36.0,
+   76.0
+  ],
+  "note": "",
+  "tris": 179734,
+  "volume_cm3": 25.259,
+  "group": "U7_Head"
+ },
+ "UM14_Camera_Tilt_Tray": {
+  "qty": 1,
+  "size_mm": [
+   34.0,
+   34.0,
+   36.0
+  ],
+  "note": "flange down",
+  "tris": 212192,
+  "volume_cm3": 6.95,
+  "group": "U7_Head"
+ },
+ "UM15_Pulley": {
+  "qty": 1,
+  "size_mm": [
+   68.0,
+   68.0,
+   11.0
+  ],
+  "note": "",
+  "tris": 214336,
+  "volume_cm3": 25.792,
+  "group": "U8_Counterweight_Misc"
+ },
+ "UM17_CW_Canister_Body": {
+  "qty": 1,
+  "size_mm": [
+   62.0,
+   62.0,
+   110.0
+  ],
+  "note": "",
+  "tris": 22286,
+  "volume_cm3": 68.496,
+  "group": "U8_Counterweight_Misc"
+ },
+ "UM18_CW_Canister_Lid": {
+  "qty": 1,
+  "size_mm": [
+   62.0,
+   62.0,
+   27.0
+  ],
+  "note": "",
+  "tris": 36910,
+  "volume_cm3": 32.383,
+  "group": "U8_Counterweight_Misc"
+ },
+ "UM19_Rod_Stop_Collar": {
+  "qty": 4,
+  "size_mm": [
+   26.0,
+   34.0,
+   14.0
+  ],
+  "note": "",
+  "tris": 15478,
+  "volume_cm3": 7.143,
+  "group": "U8_Counterweight_Misc"
+ },
+ "UM20_FFC_Clip_Fixed": {
+  "qty": 1,
+  "size_mm": [
+   47.0,
+   20.0,
+   7.2
+  ],
+  "note": "flat, no support",
+  "tris": 17584,
+  "volume_cm3": 3.718,
+  "group": "U8_Counterweight_Misc"
+ },
+ "UM21_FFC_Clip_Moving": {
+  "qty": 1,
+  "size_mm": [
+   48.0,
+   20.0,
+   7.2
+  ],
+  "note": "flat, no support",
+  "tris": 12212,
+  "volume_cm3": 3.538,
+  "group": "U8_Counterweight_Misc"
+ }
+}

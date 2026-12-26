@@ -1,0 +1,54 @@
+test_camera_10hz_controller_50hz_reaches_default_target (test_core.CoreTests.test_camera_10hz_controller_50hz_reaches_default_target) ... ok
+test_cancel_does_not_hide_latched_stop (test_core.CoreTests.test_cancel_does_not_hide_latched_stop) ... ok
+test_capture_once_after_stable_countdown (test_core.CoreTests.test_capture_once_after_stable_countdown) ... ok
+test_disconnect_does_not_auto_resume (test_core.CoreTests.test_disconnect_does_not_auto_resume) ... ok
+test_drive_deadman (test_core.CoreTests.test_drive_deadman) ... ok
+test_frozen_frame_cancels_countdown (test_core.CoreTests.test_frozen_frame_cancels_countdown) ... ok
+test_inputs_rejected_atomically (test_core.CoreTests.test_inputs_rejected_atomically) ... ok
+test_lift_drive_interlock (test_core.CoreTests.test_lift_drive_interlock) ... ok
+test_multiple_people_prevent_capture (test_core.CoreTests.test_multiple_people_prevent_capture) ... ok
+test_out_of_frame_cancels_countdown (test_core.CoreTests.test_out_of_frame_cancels_countdown) ... ok
+test_real_mode_rejects_actuation (test_core.CoreTests.test_real_mode_rejects_actuation) ... ok
+test_stale_gap_restarts_settling (test_core.CoreTests.test_stale_gap_restarts_settling) ... ok
+test_stop_invalidates_pending_capture (test_core.CoreTests.test_stop_invalidates_pending_capture) ... ok
+test_cancelled_result_cannot_change_new_session (test_p1.P1Tests.test_cancelled_result_cannot_change_new_session) ... ok
+test_completion_checks_deadline_without_tick (test_p1.P1Tests.test_completion_checks_deadline_without_tick) ... ok
+test_deadline_boundary_and_timely_completion (test_p1.P1Tests.test_deadline_boundary_and_timely_completion) ... ok
+test_late_worker_cleanup_and_busy_guard (test_p1.P1Tests.test_late_worker_cleanup_and_busy_guard) ... ok
+test_photo_routes_reject_cross_platform_paths (test_p1.P1Tests.test_photo_routes_reject_cross_platform_paths) ... ok
+test_photo_symlink_escape (test_p1.P1Tests.test_photo_symlink_escape) ... ok
+test_shutdown_invalidates_pending_result (test_p1.P1Tests.test_shutdown_invalidates_pending_result) ... ok
+test_storage_failure_removes_partial_file (test_p1.P1Tests.test_storage_failure_removes_partial_file) ... ok
+test_timeout_invalidates_and_recovers (test_p1.P1Tests.test_timeout_invalidates_and_recovers) ... ok
+test_frame_copy_failure_recovers (test_p1_integration.DispatchFailureTests.test_frame_copy_failure_recovers) ... capture frame copy failed
+Traceback (most recent call last):
+  File "/workspace/scratch/4ff2a320c0eb/r21-work/repo/photobuddy/server.py", line 95, in control_loop
+    request=(token,frame.image.copy())
+                   ^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4ff2a320c0eb/r21-work/repo/tests/test_p1_integration.py", line 47, in copy
+    def copy(self): raise MemoryError('copy failed')
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+MemoryError: copy failed
+ok
+test_storage_thread_start_failure_recovers (test_p1_integration.DispatchFailureTests.test_storage_thread_start_failure_recovers) ... capture worker start failed
+Traceback (most recent call last):
+  File "/workspace/scratch/4ff2a320c0eb/r21-work/repo/photobuddy/server.py", line 108, in control_loop
+    self.capture_thread.start()
+  File "/workspace/scratch/4ff2a320c0eb/r21-work/repo/tests/test_p1_integration.py", line 53, in start
+    def start(self): raise RuntimeError('cannot start worker')
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: cannot start worker
+ok
+test_live_timeout_then_retry (test_p1_integration.LiveCaptureTests.test_live_timeout_then_retry) ... ok
+test_photo_read_failure_returns_404 (test_p1_integration.LiveCaptureTests.test_photo_read_failure_returns_404) ... ok
+test_shutdown_waits_for_active_storage (test_p1_integration.LiveCaptureTests.test_shutdown_waits_for_active_storage) ... ok
+test_stop_during_write_remains_latched (test_p1_integration.LiveCaptureTests.test_stop_during_write_remains_latched) ... ok
+test_symlink_loop_returns_404 (test_p1_integration.LiveCaptureTests.test_symlink_loop_returns_404) ... ok
+test_api_security_and_validation (test_server.ServerTests.test_api_security_and_validation) ... ok
+test_complete_capture_and_print (test_server.ServerTests.test_complete_capture_and_print) ... ok
+test_frozen_input_then_stop_cannot_save (test_server.ServerTests.test_frozen_input_then_stop_cannot_save) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 22.133s
+
+OK

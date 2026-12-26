@@ -1,0 +1,187 @@
+[
+ [
+  "PB19-F rod foot R",
+  "LD21R front ext",
+  0.0
+ ],
+ [
+  "PB19-F rod foot R",
+  "side wall R",
+  3.0
+ ],
+ [
+  "PB19-F rod foot R",
+  "LD06 block outer R",
+  20.0
+ ],
+ [
+  "steel rod R",
+  "2F floor",
+  1.0
+ ],
+ [
+  "steel rod R",
+  "1F front column R",
+  60.0
+ ],
+ [
+  "steel rod R",
+  "front wall (lower)",
+  60.0
+ ],
+ [
+  "steel rod R",
+  "front wall (slanted)",
+  21.17
+ ],
+ [
+  "steel rod R",
+  "PB20-M monitor cradle",
+  13.76
+ ],
+ [
+  "PB19-T rod saddle R",
+  "monitor",
+  5.82
+ ],
+ [
+  "PB19-T rod saddle R",
+  "front wall (slanted)",
+  6.71
+ ],
+ [
+  "PB19-T rod saddle L",
+  "PB20-P printer shelf",
+  0.0
+ ],
+ [
+  "PB19-T rod saddle L",
+  "printer S1",
+  5.88
+ ],
+ [
+  "PB19-T rod saddle R",
+  "PB20-M monitor cradle",
+  0.0
+ ],
+ [
+  "PB20-M monitor cradle",
+  "PB20-P printer shelf",
+  1.0
+ ],
+ [
+  "PB20-M monitor cradle",
+  "printer S1",
+  5.5
+ ],
+ [
+  "PB20-M monitor cradle",
+  "front wall (slanted)",
+  1.21
+ ],
+ [
+  "PB20-P printer shelf",
+  "front wall (slanted)",
+  0.0
+ ],
+ [
+  "PB20-P printer shelf",
+  "monitor",
+  2.5
+ ],
+ [
+  "PB20-M monitor cradle",
+  "side wall R",
+  5.0
+ ],
+ [
+  "PB20-P printer shelf",
+  "side wall L",
+  2.0
+ ],
+ [
+  "PB20-P printer shelf",
+  "steel rod L",
+  13.76
+ ],
+ [
+  "LD17b BTS stand R",
+  "side wall R",
+  11.0
+ ],
+ [
+  "BTS7960 board R",
+  "side wall R",
+  14.0
+ ],
+ [
+  "BTS7960 board R",
+  "LD15 battery tray",
+  60.0
+ ],
+ [
+  "LD17b BTS stand R",
+  "LD11 caster base rear",
+  60.0
+ ],
+ [
+  "LD20B hub R",
+  "LD01-04 deck",
+  4.5
+ ],
+ [
+  "LD20B hub R",
+  "LD06 block outer R",
+  2.0
+ ],
+ [
+  "LD20A shaft R",
+  "LD06 block outer R",
+  3.05
+ ],
+ [
+  "LD20A shaft R",
+  "LD05 motor mount R",
+  0.8
+ ],
+ [
+  "LD20A shaft R",
+  "LD09 sleeve inner R",
+  0.18
+ ],
+ [
+  "LD20A shaft R",
+  "LD09 sleeve outer R",
+  0.18
+ ],
+ [
+  "wheel R",
+  "side wall R",
+  11.0
+ ],
+ [
+  "wheel R",
+  "LD20A shaft R",
+  7.0
+ ],
+ [
+  "LD13 caster wheel front",
+  "LD21R front ext",
+  26.5
+ ],
+ [
+  "LD11 caster base front",
+  "LD21R front ext",
+  2.5
+ ],
+ [
+  "LD11 caster base front",
+  "front wall (lower)",
+  14.0
+ ],
+ [
+  "monitor",
+  "front wall (slanted)",
+  0.71
+ ]
+]

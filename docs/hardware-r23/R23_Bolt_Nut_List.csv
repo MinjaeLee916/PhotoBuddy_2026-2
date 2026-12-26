@@ -1,0 +1,17 @@
+﻿bolt,qty,where,vs_R22,note
+M4x20 + nut,~60,"body: L-bracket to LD21 8 (12/16 new LD21 holes), 단프라 to L-bracket 8, mount to cradle/shelf 4, cradle-shelf joint 2, PB16 plates 8, switch plate 2, other 단프라 joints ~25; LD21 halves 2",NEW (main size),one bag of 100 covers it; R22 BTS-plate M4x20 x4 are free now -> reuse
+M4x30 + nut,11,"LD05 front 4, front caster 4, deck front lap (0,-28) 1, wheel to LD20B 2",NEW,wheel bolt = wheel hub thickness + 22; x30 fits hubs up to 8 mm
+M4x40 + nut,4,rod foot PB19-F + LD21 + deck + LD06 front,NEW,replaces LD06 front M4x25
+M4x16 + nut,4,LD17b under deck (nut in LD17b top pocket),NEW,must be 16: x20 touches the BTS heatsink
+M4x10,0 (+4),monitor VESA only if screws (12/16: cradle top uses cable ties),NEW,tape instead of VESA -> none
+M3 set screw (grub) 8 mm + M3 nut,6,"LD20A 4 (motor shaft), rod foot PB19-F 2",NEW,one size for both. No cap-screw substitute for LD20A: head hits the deck (2.5 mm gap). Rod foot may use M3x12 cap screw
+M3x16 + nut,2,LD20A-LD20B cross pin,NEW (R22 stock size),not x20: tip sticks out 4 mm and rubs the 단프라 side wall notch
+M3x10,8,BTS board to LD17b posts (screw straight into the 2.5 mm holes),NEW (R22 stock size),replaces M3x8 tapping screws
+M8x25 + M8 nylon nut,2,caster pivot (rear R22 + new front),R22 1 -> 2,not bought in 4th order: workshop
+M8x40 + M8 nylon nut,2,caster wheel axle (rear + front),R22 1 -> 2,not bought in 4th order: workshop
+M5x60 + nut,4,camera lift base to 3F shelf box (with PB18-S sleeves),NEW,12/16 from CAD: UM01 30 + box 30; nut in UM01 top pocket. x65 if 단프라 is thicker than 3 mm
+M2.5x8,4,Raspberry Pi 4 to PB16-A (or to 단프라 with M2.5 nuts if PB16-A skipped),NEW,
+"rubber sheet 2-3 mm, 56x56",1,between LD21 pad and front caster base,NEW,any rubber/foam pad
+cable tie >= 200 mm,2,PB20-M top holes to 3F shelf box top sheet (Ø5 holes),NEW 12/16,L-bracket cannot reach (42 mm up / 19 mm forward)
+R22 bolts already in the R22 build (not re-bought),,"M4x16 + nut 11 (deck joints), M4x25 + nut 16 (LD06/LD05 rear, rear caster, battery tray), M3x10 8 (motors)",R22,see Manual 2 step 11 totals
+NOT NEEDED any more,,"M8x110 x2, M8 nut x4 (old axle), M4x20 x4 for old LD17 plate (reuse them), Ø6 steel pin optional (use it if you have one, else UM22 D5.9)",removed,

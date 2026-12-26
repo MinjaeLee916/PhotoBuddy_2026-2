@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+runtime/
+*.task
+build/
+dist/
+.pytest_cache/
+
+booth/photos/
+booth/print_spool/

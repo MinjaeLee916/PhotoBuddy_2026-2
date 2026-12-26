@@ -1,0 +1,65 @@
+{
+ "LD17b_rev2_BTS7960_Stand_x2": {
+  "size_mm": [
+   62.0,
+   56.0,
+   37.0
+  ],
+  "volume_cm3": 19.3,
+  "watertight": true
+ },
+ "PB19-F_Rod_Foot_R": {
+  "size_mm": [
+   44.0,
+   41.2,
+   41.5
+  ],
+  "volume_cm3": 18.7,
+  "watertight": true
+ },
+ "PB19-F_Rod_Foot_L": {
+  "size_mm": [
+   44.0,
+   41.2,
+   41.5
+  ],
+  "volume_cm3": 18.7,
+  "watertight": true
+ },
+ "PB19-T_Rod_Saddle_R": {
+  "size_mm": [
+   30.0,
+   36.4,
+   43.5
+  ],
+  "volume_cm3": 10.2,
+  "watertight": true
+ },
+ "PB19-T_Rod_Saddle_L": {
+  "size_mm": [
+   30.0,
+   36.4,
+   43.5
+  ],
+  "volume_cm3": 10.2,
+  "watertight": true
+ },
+ "PB20-M_Monitor_Cradle_Portrait": {
+  "size_mm": [
+   215.0,
+   230.0,
+   15.5
+  ],
+  "volume_cm3": 229.5,
+  "watertight": true
+ },
+ "PB20-P_Printer_Shelf": {
+  "size_mm": [
+   91.0,
+   87.0,
+   16.7
+  ],
+  "volume_cm3": 44.1,
+  "watertight": true
+ }
+}

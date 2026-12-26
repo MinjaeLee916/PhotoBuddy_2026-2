@@ -1,0 +1,169 @@
+{
+  "revision": "R22-20261204",
+  "package": {
+    "name": "R22",
+    "includes": "R21.4 switchless lift/lock + 2026-12-02 printed bushings + 2026-12-04 CAD review fixes and 4th-order purchase",
+    "manual": "docs/hardware-current/PhotoBuddy_HW_SW_R22_Integrated_Manual_2026-12-04.pdf",
+    "profile_file_name_kept": "hardware-r21_4.json (package keeps R21.4 file names; firmware banner stays READY_R21_4)"
+  },
+  "status": "design_baseline_not_physical_acceptance",
+  "board": "ESP32 DevKitC WROOM-32D V4 CH9102X",
+  "pins": {
+    "lift": 13,
+    "lock": 14,
+    "pan": 26,
+    "tilt": 27,
+    "left_rpwm": 16,
+    "left_lpwm": 17,
+    "right_rpwm": 18,
+    "right_lpwm": 19,
+    "motor_enable": 21
+  },
+  "switches": {
+    "installed": false,
+    "note": "R21.4 has no limit or lock-detect switches. GPIO32/33/25/23 are unused."
+  },
+  "end_stops": {
+    "type": "printed_rack_lugs_UM05_vs_carriage_tab_UM06",
+    "q_min_mm": -3.0,
+    "q_max_mm": 203.0,
+    "command_range_mm": [
+      0,
+      200
+    ]
+  },
+  "lock": {
+    "type": "scotch_yoke_crank_5p5mm_stroke_10p7mm_pin_engagement_8mm_clearance_2p7mm",
+    "lock_deg": 10,
+    "free_deg": 170,
+    "settle_ms": 1000,
+    "confirmation": "timed_not_sensed",
+    "horn_mount": "finger_toward_backbone_at_lock_deg",
+    "return_spring": false
+  },
+  "reference": {
+    "command": "REFERENCE <q>",
+    "q_slots_mm": [
+      0,
+      25,
+      50,
+      75,
+      100,
+      125,
+      150,
+      175,
+      200
+    ],
+    "procedure": "seat lock pin in the hole for slot q by hand, then send REFERENCE q"
+  },
+  "power_loss": {
+    "locked": "carriage holds",
+    "unlocked": "no spring: pin stays out; carriage held only by lift servo gearing and counterweight, worst case drops to stopper collar UM19 at q=-6 (up to ~206 mm)",
+    "power_off_rule": "power off only after STATUS LOCK=1 OP=0 EN=0 and visual pin confirmation (host R22.2; no sensor)",
+    "stop_mid_lift": "STOP during Z leaves the pin out between slots; REFERENCE then returns ERR_REFERENCE_MISMATCH. Support the carriage by hand BEFORE resetting the board (servos go limp), seat the pin, then REFERENCE <q>",
+    "recovery": "support the carriage by hand, seat the pin in a slot, then REFERENCE <q>"
+  },
+  "counterweight": {
+    "moving_mass_est_kg": 0.56,
+    "candidate_kg": [
+      0.5,
+      0.55
+    ],
+    "rule": "slightly lighter than the moving mass so a released carriage descends slowly"
+  },
+  "servo_purchase": {
+    "model": "MG996R",
+    "quantity": 4,
+    "pan_tilt_installed_variant": "MG996R",
+    "spares": 0,
+    "order_confirmation": "arrived 2026-12-04 (4 pcs); no spare"
+  },
+  "lift": {
+    "stroke_mm": 200,
+    "mm_per_rad": 80,
+    "slot_pitch_mm": 25,
+    "deg_at_q0": 10,
+    "direction": 1,
+    "deg_at_q100": 81.6,
+    "deg_at_q200": 153.2,
+    "calibration_verified": false
+  },
+  "lower_drive": {
+    "bearings": "none (608ZZ removed)",
+    "status": "R23 (2026-12-12): long shaft LD20A in LD06/LD09 + hub LD20B on the 12 mm hex wheel (EL-TH6 not used); printed casters LD11-14/LD18 front and rear, no ball casters. See docs/hardware-r23",
+    "axle_current_cad": "printed sleeve LD09 (OD18, bore 12.4) in bushing block LD06 carrying the LD20A Ø12 journal; M8x110 and LD19 removed in R23",
+    "caster_current_cad": "printed pivot tube LD18 (M8x25) and axle tube LD14 (M8x40)",
+    "lubrication": "grease, PETG on PETG (current CAD only)",
+    "drive_pwm_limit": 80,
+    "drive_pwm_note": "raw 8-bit LEDC duty (0..255), so 80 = ~31% max duty; confirm on the bench that the robot starts under load",
+    "drive_lease_ms": 300
+  },
+  "servo_supply": {
+    "module": "XL4015",
+    "initial_test_target_v": 5.0,
+    "voltage_is_measured_by_software": false,
+    "four_servo_load_approved": false
+  },
+  "printer": {
+    "model": "THOUSTA label printer S1 (confirmed by user 2026-12-08)",
+    "size_mm": [
+      83,
+      83,
+      44
+    ],
+    "mass_g": 150,
+    "power": "USB-C 5V/1A, internal 1200 mAh 3.7 V battery. No dedicated converter: D3 (XL4015 7.4 V) and its 12 V branch are removed. Never feed 7.4 V or 12 V to the USB-C port",
+    "paper": "57 mm thermal, use continuous 57x30 rolls (3rd order). Die-cut 57x30 labels would cut the 4-shot strip at label gaps",
+    "link": "UNVERIFIED: USB printer class (/dev/usb/lp0), Bluetooth SPP (/dev/rfcomm0) or phone-app-only BLE. booth/printer.py supports usb, bt and file (save for app printing)",
+    "print_width_px": 384,
+    "print_width_note": "generic 58 mm class value (48 mm @ 203 dpi), confirm on S1",
+    "mount": "PB17 printer cradle PB17_S1_Printer_Cradle.stl (open top for lid and paper exit, back/side cut-outs; port and exit positions to be measured)",
+    "replaces": "58 mm panel thermal printer T7-US option 2 (DC 7.4 V via D3, USB/TTL)"
+  },
+  "fuses": {
+    "installed": [
+      "F0 main 10 A (FHAM1 holder, AUTO-FUSE 32V 10A)"
+    ],
+    "branch_fuses_F1_F4": "not purchased (4th order); branches are switched by unplugging converter input connectors. Wire list rows P11-P14/P21-P24 pending decision"
+  },
+  "fixed_purchase_krw": {
+    "round1": 263530,
+    "round2": 27550,
+    "round3": 158313,
+    "total": 449393,
+    "remaining": 50607,
+    "fourth_order_plan": 39888,
+    "fourth_order_status": "confirmed 2026-12-04 (EL-TH6 hub x2, camera cable 60cm, ball caster 1in x2, fuse holder, 10A fuses x10, PP corrugated sheet x3)",
+    "reserve_after_fourth": 10719,
+    "planned_extra": 9600,
+    "planned_extra_items": "16AWG silicone wire 5m 6100 + insulated spade terminals 800 + Devicemart shipping 2700",
+    "reserve_after_extra": 1119
+  },
+  "camera_ffc": "60cm_15pin_Waveshare_4th_order_clips_UM20_top_block_UM21_carriage_free_loop. Clip span is 352 mm at q=0 (UM20 z477, UM21 z125+q): measure the real path before fixing the Pi location",
+  "records": {
+    "pre_power_approval": "docs/hardware-current/PhotoBuddy_PrePower_Approval_R22.csv",
+    "assembly_test": "docs/hardware-current/PhotoBuddy_Assembly_Test_Record_R22.csv",
+    "measurement": "docs/measurement-record-r21_4.csv"
+  },
+  "open_items": [
+    "lift_zero_and_direction_bench_calibration",
+    "lock_horn_angle_and_settle_time_bench_check",
+    "horn_pilot_holes_UM09_UM10_after_horn_measurement",
+    "lower_drive_R23_LD20_hub_fit_check_QC-H1_QC-H2",
+    "printed_caster_four_point_contact_front_rubber_2_3mm",
+    "wheel_load_on_motor_shaft_vs_vehicle_mass",
+    "camera_ffc_60cm_path_length_and_pi_location",
+    "drive_pwm_limit_31pct_bench_check",
+    "branch_fuse_decision_and_wire_list_update",
+    "counterweight_slightly_lighter_than_moving_mass_0p50_to_0p55kg",
+    "reprint_UM13_pan_yoke_from_R22_files",
+    "column_PB00_not_designed",
+    "tipping_check_with_plan_B",
+    "independent_drop_restraint",
+    "servo_supply_capacity",
+    "USB_VBUS_and_wire_ratings",
+    "printer_S1_link_usb_or_bluetooth_or_app_only",
+    "printer_S1_print_width_and_paper_exit_position",
+    "printer_S1_power_source_pi_usb_or_D1_or_battery"
+  ]
+}

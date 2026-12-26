@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "photobuddy-dev"
+version = "0.1.0"
+description = "PhotoBuddy R06 development dashboard and simulation"
+requires-python = ">=3.10"
+dependencies = ["Pillow>=10,<14"]
+
+[project.optional-dependencies]
+vision = ["opencv-python>=4.9,<5", "mediapipe>=0.10,<0.11"]
+
+[project.scripts]
+photobuddy = "photobuddy.server:main"
+
+[tool.setuptools]
+packages = ["photobuddy"]
+
+[tool.setuptools.package-data]
+photobuddy = ["web/*", "config/*.json"]

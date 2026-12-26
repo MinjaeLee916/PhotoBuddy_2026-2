@@ -1,0 +1,120 @@
+{
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "results": [
+    {
+      "path": "/photos/../outside.jpg",
+      "status": 404,
+      "bytes": 19
+    },
+    {
+      "path": "/photos/..\\outside.jpg",
+      "status": 404,
+      "bytes": 19
+    },
+    {
+      "path": "/photos/C:\\outside.jpg",
+      "status": 404,
+      "bytes": 19
+    },
+    {
+      "path": "/photos/C:outside.jpg",
+      "status": 404,
+      "bytes": 19
+    },
+    {
+      "path": "/photos/\\\\host\\share\\outside.jpg",
+      "status": 404,
+      "bytes": 19
+    },
+    {
+      "path": "/photos/%2e%2e%2foutside.jpg",
+      "status": 404,
+      "bytes": 19
+    },
+    {
+      "path": "/photos/%2e%2e%5coutside.jpg",
+      "status": 404,
+      "bytes": 19
+    },
+    {
+      "path": "/photos/%252e%252e%255coutside.jpg",
+      "status": 404,
+      "bytes": 19
+    },
+    {
+      "path": "/photos/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.jpg:secret",
+      "status": 404,
+      "bytes": 19
+    },
+    {
+      "path": "/photos/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.jpg.",
+      "status": 404,
+      "bytes": 19
+    },
+    {
+      "path": "/photos/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.jpg%20",
+      "status": 404,
+      "bytes": 19
+    },
+    {
+      "path": "/photos/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.jpg%00",
+      "status": 404,
+      "bytes": 19
+    },
+    {
+      "path": "/photos/%00aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.jpg",
+      "status": 404,
+      "bytes": 19
+    },
+    {
+      "path": "/photos/CON.jpg",
+      "status": 404,
+      "bytes": 19
+    },
+    {
+      "path": "/photos/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA.JPG",
+      "status": 404,
+      "bytes": 19
+    },
+    {
+      "path": "/photos/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.jpg/../outside.jpg",
+      "status": 404,
+      "bytes": 19
+    },
+    {
+      "path": "/photos//outside.jpg",
+      "status": 404,
+      "bytes": 19
+    },
+    {
+      "path": "/photos/outside.png",
+      "status": 404,
+      "bytes": 19
+    },
+    {
+      "path": "/photos/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.png",
+      "status": 404,
+      "bytes": 19
+    },
+    {
+      "path": "/photos/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa-print.jpg",
+      "status": 404,
+      "bytes": 19
+    },
+    {
+      "path": "/photos/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.jpg",
+      "status": 200,
+      "bytes": 5
+    },
+    {
+      "path": "/photos/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.jpg?v=1",
+      "status": 200,
+      "bytes": 5
+    },
+    {
+      "path": "/photos/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.jpg",
+      "status": 404,
+      "bytes": 19
+    }
+  ]
+}

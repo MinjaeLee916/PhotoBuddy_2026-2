@@ -1,0 +1,47 @@
+{
+  "site": "default",
+  "label": "기본 장소",
+  "status": "untested_thresholds",
+  "note": "All numeric thresholds are starting values. Measure them on site (light, distance, landmark) before relying on them.",
+  "landmark_region": null,
+  "landmark_max_covered": 0.25,
+  "quality": {
+    "min_brightness": 50,
+    "max_brightness": 220,
+    "min_sharpness": 6.0
+  },
+  "timing": {
+    "settle_s": 1.0,
+    "frame_call_s": 3.0,
+    "wait_limit_s": 60,
+    "max_reframes_per_shot": 3,
+    "review_s": 5,
+    "max_retakes_per_shot": 2
+  },
+  "modes": {
+    "portrait": {
+      "label": "인물",
+      "people": [1, 1],
+      "center": [0.50, 0.40],
+      "face_height": [0.12, 0.35],
+      "enter_tolerance": 0.08,
+      "hold_tolerance": 0.12
+    },
+    "full_body": {
+      "label": "전신",
+      "people": [1, 1],
+      "center": [0.50, 0.22],
+      "face_height": [0.04, 0.11],
+      "enter_tolerance": 0.08,
+      "hold_tolerance": 0.12
+    },
+    "group": {
+      "label": "단체",
+      "people": [2, 6],
+      "center": [0.50, 0.40],
+      "face_height": [0.05, 0.25],
+      "enter_tolerance": 0.10,
+      "hold_tolerance": 0.15
+    }
+  }
+}

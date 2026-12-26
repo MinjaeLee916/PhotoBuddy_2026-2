@@ -1,0 +1,33 @@
+{
+  "code_commit": "ed0b872496444a09ecfe762983a9b698d5f4fc40",
+  "date": "2026-11-30",
+  "ci_run": 46376511051,
+  "jobs": [
+    {
+      "name": "booth (3.10)",
+      "conclusion": "success"
+    },
+    {
+      "name": "test (3.12)",
+      "conclusion": "success"
+    },
+    {
+      "name": "booth (3.12)",
+      "conclusion": "success"
+    },
+    {
+      "name": "test (3.10)",
+      "conclusion": "success"
+    },
+    {
+      "name": "esp32-build",
+      "conclusion": "success"
+    }
+  ],
+  "counts": {
+    "legacy_python": 32,
+    "booth_python": 23,
+    "node_ui_logic": 4
+  },
+  "hardware_physical_tests": "unverified"
+}

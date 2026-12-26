@@ -1,0 +1,35 @@
+test_live_timeout_then_retry (test_p1_integration.LiveCaptureTests.test_live_timeout_then_retry) ... ok
+test_stop_during_write_remains_latched (test_p1_integration.LiveCaptureTests.test_stop_during_write_remains_latched) ... ok
+test_shutdown_waits_for_active_storage (test_p1_integration.LiveCaptureTests.test_shutdown_waits_for_active_storage) ... ok
+test_live_timeout_then_retry (test_p1_integration.LiveCaptureTests.test_live_timeout_then_retry) ... ok
+test_stop_during_write_remains_latched (test_p1_integration.LiveCaptureTests.test_stop_during_write_remains_latched) ... ok
+test_shutdown_waits_for_active_storage (test_p1_integration.LiveCaptureTests.test_shutdown_waits_for_active_storage) ... ok
+test_live_timeout_then_retry (test_p1_integration.LiveCaptureTests.test_live_timeout_then_retry) ... ok
+test_stop_during_write_remains_latched (test_p1_integration.LiveCaptureTests.test_stop_during_write_remains_latched) ... ok
+test_shutdown_waits_for_active_storage (test_p1_integration.LiveCaptureTests.test_shutdown_waits_for_active_storage) ... ok
+test_live_timeout_then_retry (test_p1_integration.LiveCaptureTests.test_live_timeout_then_retry) ... ok
+test_stop_during_write_remains_latched (test_p1_integration.LiveCaptureTests.test_stop_during_write_remains_latched) ... ok
+test_shutdown_waits_for_active_storage (test_p1_integration.LiveCaptureTests.test_shutdown_waits_for_active_storage) ... ok
+test_live_timeout_then_retry (test_p1_integration.LiveCaptureTests.test_live_timeout_then_retry) ... ok
+test_stop_during_write_remains_latched (test_p1_integration.LiveCaptureTests.test_stop_during_write_remains_latched) ... ok
+test_shutdown_waits_for_active_storage (test_p1_integration.LiveCaptureTests.test_shutdown_waits_for_active_storage) ... ok
+test_live_timeout_then_retry (test_p1_integration.LiveCaptureTests.test_live_timeout_then_retry) ... ok
+test_stop_during_write_remains_latched (test_p1_integration.LiveCaptureTests.test_stop_during_write_remains_latched) ... ok
+test_shutdown_waits_for_active_storage (test_p1_integration.LiveCaptureTests.test_shutdown_waits_for_active_storage) ... ok
+test_live_timeout_then_retry (test_p1_integration.LiveCaptureTests.test_live_timeout_then_retry) ... ok
+test_stop_during_write_remains_latched (test_p1_integration.LiveCaptureTests.test_stop_during_write_remains_latched) ... ok
+test_shutdown_waits_for_active_storage (test_p1_integration.LiveCaptureTests.test_shutdown_waits_for_active_storage) ... ok
+test_live_timeout_then_retry (test_p1_integration.LiveCaptureTests.test_live_timeout_then_retry) ... ok
+test_stop_during_write_remains_latched (test_p1_integration.LiveCaptureTests.test_stop_during_write_remains_latched) ... ok
+test_shutdown_waits_for_active_storage (test_p1_integration.LiveCaptureTests.test_shutdown_waits_for_active_storage) ... ok
+test_live_timeout_then_retry (test_p1_integration.LiveCaptureTests.test_live_timeout_then_retry) ... ok
+test_stop_during_write_remains_latched (test_p1_integration.LiveCaptureTests.test_stop_during_write_remains_latched) ... ok
+test_shutdown_waits_for_active_storage (test_p1_integration.LiveCaptureTests.test_shutdown_waits_for_active_storage) ... ok
+test_live_timeout_then_retry (test_p1_integration.LiveCaptureTests.test_live_timeout_then_retry) ... ok
+test_stop_during_write_remains_latched (test_p1_integration.LiveCaptureTests.test_stop_during_write_remains_latched) ... ok
+test_shutdown_waits_for_active_storage (test_p1_integration.LiveCaptureTests.test_shutdown_waits_for_active_storage) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 23.483s
+
+OK

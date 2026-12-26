@@ -1,0 +1,435 @@
+[
+ {
+  "bolt": "rod foot R x+121.7",
+  "x": 121.7,
+  "y": -24,
+  "blocked_by": [],
+  "stack": [
+   [
+    "PB19-F rod foot R",
+    76.0,
+    82.0
+   ],
+   [
+    "LD21R front ext",
+    66.0,
+    76.0
+   ],
+   [
+    "LD01-04 deck",
+    56.0,
+    66.0
+   ],
+   [
+    "LD06 block inner R",
+    50.0,
+    56.0
+   ]
+  ],
+  "grip": 32.0,
+  "how": "head on foot top, nut under LD06 flange"
+ },
+ {
+  "bolt": "rod foot R x+147.2",
+  "x": 147.2,
+  "y": -24,
+  "blocked_by": [],
+  "stack": [
+   [
+    "PB19-F rod foot R",
+    76.0,
+    82.0
+   ],
+   [
+    "LD21R front ext",
+    66.0,
+    76.0
+   ],
+   [
+    "LD01-04 deck",
+    56.0,
+    66.0
+   ],
+   [
+    "LD06 block outer R",
+    50.0,
+    56.0
+   ]
+  ],
+  "grip": 32.0,
+  "how": "head on foot top, nut under LD06 flange"
+ },
+ {
+  "bolt": "LD05 front R x+64",
+  "x": 64.0,
+  "y": -27,
+  "blocked_by": [],
+  "stack": [
+   [
+    "LD21R front ext",
+    66.0,
+    76.0
+   ],
+   [
+    "LD01-04 deck",
+    56.0,
+    66.0
+   ],
+   [
+    "LD05 motor mount R",
+    50.0,
+    56.0
+   ]
+  ],
+  "grip": 26.0,
+  "how": "head on LD21, nut under LD05 flange"
+ },
+ {
+  "bolt": "LD05 front R x+78",
+  "x": 78.0,
+  "y": -27,
+  "blocked_by": [],
+  "stack": [
+   [
+    "LD21R front ext",
+    66.0,
+    76.0
+   ],
+   [
+    "LD01-04 deck",
+    56.0,
+    66.0
+   ],
+   [
+    "LD05 motor mount R",
+    50.0,
+    56.0
+   ]
+  ],
+  "grip": 26.0,
+  "how": "head on LD21, nut under LD05 flange"
+ },
+ {
+  "bolt": "LD17b R x+98",
+  "x": 98.0,
+  "y": 205,
+  "blocked_by": [
+   "BTS7960 board R"
+  ],
+  "stack": [
+   [
+    "BTS7960 board R",
+    74.5,
+    90.0
+   ],
+   [
+    "LD17b BTS stand R",
+    66.0,
+    71.0
+   ],
+   [
+    "LD01-04 deck",
+    56.0,
+    66.0
+   ]
+  ],
+  "grip": 34.0,
+  "how": "head under deck, nut in LD17b pocket"
+ },
+ {
+  "bolt": "LD17b R x+138",
+  "x": 138.0,
+  "y": 205,
+  "blocked_by": [
+   "BTS7960 board R"
+  ],
+  "stack": [
+   [
+    "BTS7960 board R",
+    74.5,
+    90.0
+   ],
+   [
+    "LD17b BTS stand R",
+    66.0,
+    71.0
+   ],
+   [
+    "LD01-04 deck",
+    56.0,
+    66.0
+   ]
+  ],
+  "grip": 34.0,
+  "how": "head under deck, nut in LD17b pocket"
+ },
+ {
+  "bolt": "front caster R y-201",
+  "x": 21,
+  "y": -201,
+  "blocked_by": [],
+  "stack": [
+   [
+    "LD21R front ext",
+    58.5,
+    76.0
+   ],
+   [
+    "LD11 caster base front",
+    51.0,
+    56.0
+   ]
+  ],
+  "grip": 25.0,
+  "how": "head on LD21, nut under LD11"
+ },
+ {
+  "bolt": "front caster R y-159",
+  "x": 21,
+  "y": -159,
+  "blocked_by": [],
+  "stack": [
+   [
+    "LD21R front ext",
+    58.5,
+    76.0
+   ],
+   [
+    "LD11 caster base front",
+    51.0,
+    56.0
+   ]
+  ],
+  "grip": 25.0,
+  "how": "head on LD21, nut under LD11"
+ },
+ {
+  "bolt": "rod foot L x-121.7",
+  "x": -121.7,
+  "y": -24,
+  "blocked_by": [],
+  "stack": [
+   [
+    "PB19-F rod foot L",
+    76.0,
+    82.0
+   ],
+   [
+    "LD21L front ext",
+    66.0,
+    76.0
+   ],
+   [
+    "LD01-04 deck",
+    56.0,
+    66.0
+   ],
+   [
+    "LD06 block inner L",
+    50.0,
+    56.0
+   ]
+  ],
+  "grip": 32.0,
+  "how": "head on foot top, nut under LD06 flange"
+ },
+ {
+  "bolt": "rod foot L x-147.2",
+  "x": -147.2,
+  "y": -24,
+  "blocked_by": [],
+  "stack": [
+   [
+    "PB19-F rod foot L",
+    76.0,
+    82.0
+   ],
+   [
+    "LD21L front ext",
+    66.0,
+    76.0
+   ],
+   [
+    "LD01-04 deck",
+    56.0,
+    66.0
+   ],
+   [
+    "LD06 block outer L",
+    50.0,
+    56.0
+   ]
+  ],
+  "grip": 32.0,
+  "how": "head on foot top, nut under LD06 flange"
+ },
+ {
+  "bolt": "LD05 front L x-64",
+  "x": -64.0,
+  "y": -27,
+  "blocked_by": [],
+  "stack": [
+   [
+    "LD21L front ext",
+    66.0,
+    76.0
+   ],
+   [
+    "LD01-04 deck",
+    56.0,
+    66.0
+   ],
+   [
+    "LD05 motor mount L",
+    50.0,
+    56.0
+   ]
+  ],
+  "grip": 26.0,
+  "how": "head on LD21, nut under LD05 flange"
+ },
+ {
+  "bolt": "LD05 front L x-78",
+  "x": -78.0,
+  "y": -27,
+  "blocked_by": [],
+  "stack": [
+   [
+    "LD21L front ext",
+    66.0,
+    76.0
+   ],
+   [
+    "LD01-04 deck",
+    56.0,
+    66.0
+   ],
+   [
+    "LD05 motor mount L",
+    50.0,
+    56.0
+   ]
+  ],
+  "grip": 26.0,
+  "how": "head on LD21, nut under LD05 flange"
+ },
+ {
+  "bolt": "LD17b L x-98",
+  "x": -98.0,
+  "y": 205,
+  "blocked_by": [
+   "BTS7960 board L"
+  ],
+  "stack": [
+   [
+    "BTS7960 board L",
+    74.5,
+    90.0
+   ],
+   [
+    "LD17b BTS stand L",
+    66.0,
+    71.0
+   ],
+   [
+    "LD01-04 deck",
+    56.0,
+    66.0
+   ]
+  ],
+  "grip": 34.0,
+  "how": "head under deck, nut in LD17b pocket"
+ },
+ {
+  "bolt": "LD17b L x-138",
+  "x": -138.0,
+  "y": 205,
+  "blocked_by": [
+   "BTS7960 board L"
+  ],
+  "stack": [
+   [
+    "BTS7960 board L",
+    74.5,
+    90.0
+   ],
+   [
+    "LD17b BTS stand L",
+    66.0,
+    71.0
+   ],
+   [
+    "LD01-04 deck",
+    56.0,
+    66.0
+   ]
+  ],
+  "grip": 34.0,
+  "how": "head under deck, nut in LD17b pocket"
+ },
+ {
+  "bolt": "front caster L y-201",
+  "x": -21,
+  "y": -201,
+  "blocked_by": [],
+  "stack": [
+   [
+    "LD21L front ext",
+    58.5,
+    76.0
+   ],
+   [
+    "LD11 caster base front",
+    51.0,
+    56.0
+   ]
+  ],
+  "grip": 25.0,
+  "how": "head on LD21, nut under LD11"
+ },
+ {
+  "bolt": "front caster L y-159",
+  "x": -21,
+  "y": -159,
+  "blocked_by": [],
+  "stack": [
+   [
+    "LD21L front ext",
+    58.5,
+    76.0
+   ],
+   [
+    "LD11 caster base front",
+    51.0,
+    56.0
+   ]
+  ],
+  "grip": 25.0,
+  "how": "head on LD21, nut under LD11"
+ },
+ {
+  "bolt": "deck lap x0 y-28",
+  "x": 0,
+  "y": -28,
+  "blocked_by": [],
+  "stack": [
+   [
+    "LD21R front ext",
+    71.0,
+    76.0
+   ],
+   [
+    "LD21L front ext",
+    66.0,
+    71.0
+   ],
+   [
+    "LD01-04 deck",
+    56.0,
+    66.0
+   ]
+  ],
+  "grip": 20.0,
+  "how": "head on LD21, nut under deck"
+ }
+]

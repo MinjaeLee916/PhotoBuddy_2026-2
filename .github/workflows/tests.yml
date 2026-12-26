@@ -1,0 +1,68 @@
+name: Python checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ['3.10', '3.12']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: python -m pip install -e .
+      - run: python -m unittest discover -s tests -v
+      - run: python -m compileall -q photobuddy
+      - run: node --check photobuddy/web/app.js
+
+  booth:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ['3.10', '3.12']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: python -m pip install -r booth/requirements.txt
+      - run: python -m unittest discover -s booth/tests -p 'test_*.py' -v
+      - run: python -m compileall -q booth
+      - run: node --check booth/static/app.js
+      - run: node booth/tests/ui-contract.cjs
+  hw-link:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ['3.10', '3.12']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: python -m pip install -r team/C_hw_link/requirements.txt
+      - name: C package copies match booth
+        run: |
+          cmp booth/config/hardware-r21_4.json team/C_hw_link/config/hardware-r21_4.json
+          cmp booth/esp32_firmware/photobuddy_r21/photobuddy_r21.ino team/C_hw_link/firmware/photobuddy_r21/photobuddy_r21.ino
+      - run: python -m unittest discover -s tests -v
+        working-directory: team/C_hw_link
+      - run: python -m hw_link demo --speed 10
+        working-directory: team/C_hw_link
+      - name: Drive page script parses
+        run: |
+          sed -n '/<script>/,/<\/script>/p' team/C_hw_link/hw_link/static/drive.html | sed '1d;$d' > "$RUNNER_TEMP/drive.js"
+          node --check "$RUNNER_TEMP/drive.js"
+  esp32-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: arduino/setup-arduino-cli@v2
+      - run: |
+          arduino-cli config init
+          arduino-cli core update-index --additional-urls https://espressif.github.io/arduino-esp32/package_esp32_index.json
+          arduino-cli core install esp32:esp32@3.0.7 --additional-urls https://espressif.github.io/arduino-esp32/package_esp32_index.json
+          arduino-cli compile --fqbn esp32:esp32:esp32 booth/esp32_firmware/photobuddy_r21

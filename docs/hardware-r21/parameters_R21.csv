@@ -1,0 +1,24 @@
+﻿구분,변수명,R21_value,단위,성격,설계_및_조립_지침
+전체치수,monitor_height_z,780,mm,DES_PENDING_DATUM,750~800 범위의 후보값. 화면 중심/상단 기준을 실측 도면에서 먼저 확정
+전체치수,camera_z_min,1000,mm,REQ,카메라 최저 촬영 높이 1.0m
+전체치수,camera_z_max,1200,mm,REQ,카메라 최고 촬영 높이 1.2m
+전체치수,z_stroke,200,mm,REQ,1.0m -> 1.2m 랙 승강 행정
+전체치수,pi4_mount_z,725,mm,DES,모니터 후면 상부 배치(100cm FFC 여유 루프 확보)
+전체치수,guide_rod_x_half,45,mm,DES,Ø10 가이드봉 좌우 간격 X=±45mm (모니터 후면 완전 분리)
+승강기어,gear_module,2.0,mm,DES_VERIFY_CLEARANCE,Fusion 표준 인벌류트 기어 생성기 사용(압력각 20도)
+승강기어,gear_input_teeth,40,T,DES_VERIFY_CLEARANCE,"R20.3 확정 최적화(기존 60T->40T, 토크 33.3% 저감, 200mm=143.24도/여유포함 153.24도)"
+승강기어,gear_compound_teeth,24,T,DES_VERIFY_CLEARANCE,48T 피니언과 동축
+승강기어,gear_pinion_teeth,48,T,DES_VERIFY_CLEARANCE,모듈 2 피치원 지름 96mm
+승강기어,gear_center_distance,64.0,mm,DES_VERIFY_CLEARANCE,40T+24T 모듈2 정확한 축간거리 (기존 60T 시 84.0mm)
+승강기어,servo_lift_span_deg,143.23945,deg,CALCULATED,200mm 순이동의 회전량. 10~153.23945도는 후보 명령 범위. 전체 여유10도 포함 필요 범위153.23945도는 실제 서보로 검증
+승강기어,lock_slot_pitch,25.0,mm,DES,200mm 행정 9홀 기계식 잠금
+균형추,diy_cw_target_kg,0.50,kg,ADJUST_AFTER_WEIGH,추통+채움재 합계0.50kg부터 실측 조정. Ø55×80은 미승인 용량. 추통과 줄 재고 확보
+구동차축,wheel_diameter,85.0,mm,REQ,"엘레파츠 EL-STB 고무 휠(폭 39mm, 반지름 42.5mm)"
+구동차축,bearing_608zz_id,8.0,mm,REQ,"608ZZ 베어링(내경8 외경22 폭7, 바퀴당 2개)"
+구동차축,shaft_print_orient,JIG_ONLY,dir,REFERENCE,출력 축은 벤치 지그용. 최종 주행은 Ø8 매끈한 금속 축부. M8 반나사 후보는 실물 길이·끼움 확인
+구동차축,m8_hex_pocket_af,13.2,mm,FIT_PENDING,M8 후보 실측 후 포켓 치수 결정. 베어링 접촉 구간은 나사산을 피함
+구동차축,bearing_inner_spacer_od,11.5,mm,FIT,"두 608ZZ 사이 내륜 전용 스페이서(외륜 간섭 방지, 내경 8.2mm)"
+보조바퀴,aux_caster_type,360_swivel,type,REQ,장착면에서 접지면까지의 높이를 실측. 휠 반지름42.5mm를 캐스터 전체 높이로 사용하지 않음
+카메라헤드,cam3_mount_bolt,M2_LENGTH_TBD,spec,MEASURE,PCB 직접 체결 M2. 길이=실물 적층+너트 물림. T08/T09 가장자리 클립 M3와 구분
+전장핀맵,bts7960_enable_pin,GPIO_21,pin,REQ,"R20.3 필수 추가: 좌·우 BTS7960 R_EN/L_EN 활성화 핀 (HIGH 구동, LOW 정지)"
+인화기,printer_model,T7-US_Opt2,spec,ORDERED_OPTION_VERIFY,T7-US 옵션2 주문 기준. 실물 라벨·전압범위·핀배열·TTL 논리전압 확인

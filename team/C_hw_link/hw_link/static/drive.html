@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PhotoBuddy 운전</title>
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --ink:#1d2430; --muted:#5b6575; --line:#d9dee6; --go:#2563eb; --stop:#dc2626; --warn:#b45309; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#12151b; --card:#1b2029; --ink:#e7ebf1; --muted:#9aa4b2; --line:#2c3340; --go:#60a5fa; --stop:#f87171; --warn:#fbbf24; } }
+  * { box-sizing: border-box; } [hidden] { display:none !important; }
+  body { margin:0; font:15px/1.5 system-ui, sans-serif; background:var(--bg); color:var(--ink); }
+  main { max-width:760px; margin:0 auto; padding:16px; display:grid; gap:12px; }
+  section { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px; }
+  h1 { font-size:20px; margin:0; } h2 { font-size:15px; margin:0 0 8px; color:var(--muted); }
+  #banner { padding:10px 14px; border-radius:8px; font-weight:600; display:none; }
+  #banner.show { display:block; background:color-mix(in srgb, var(--warn) 18%, transparent); color:var(--warn); }
+  .pad { display:grid; grid-template-columns:repeat(3, 72px); gap:8px; justify-content:center; user-select:none; }
+  .pad button { height:64px; font-size:24px; border-radius:10px; border:1px solid var(--line); background:var(--bg); color:var(--ink); touch-action:none; }
+  .pad button.on { background:var(--go); color:#fff; }
+  #stop { width:100%; height:64px; font-size:20px; font-weight:700; color:#fff; background:var(--stop); border:0; border-radius:10px; }
+  .row { display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+  dl { display:grid; grid-template-columns:auto 1fr; gap:2px 12px; margin:0; }
+  dt { color:var(--muted); } dd { margin:0; font-variant-numeric:tabular-nums; }
+  input, select { font:inherit; padding:4px 6px; border:1px solid var(--line); border-radius:6px; background:var(--bg); color:var(--ink); }
+  #msg { min-height:1.5em; color:var(--muted); }
+  .bad { color:var(--stop); font-weight:600; } .good { color:#16a34a; font-weight:600; }
+</style>
+</head>
+<body>
+<main>
+  <h1>PhotoBuddy 운전 페이지</h1>
+  <div id="banner"></div>
+
+  <section>
+    <h2>방향키 / WASD 로 운전 · Space = 비상정지</h2>
+    <div class="pad">
+      <span></span><button data-dir="up">▲</button><span></span>
+      <button data-dir="left">◀</button><button data-dir="down">▼</button><button data-dir="right">▶</button>
+    </div>
+    <p class="row"><label>속도 <input id="speed" type="range" min="20" max="80" value="50"></label> <span id="speedv">50</span>
+      <label>회전 <input id="turn" type="range" min="20" max="80" value="40"></label> <span id="turnv">40</span></p>
+    <button id="stop">비상정지 (Space)</button>
+    <p id="msg"></p>
+  </section>
+
+  <section>
+    <h2>상태</h2>
+    <dl id="status"></dl>
+  </section>
+
+  <section>
+    <h2>운영자</h2>
+    <p class="row"><label>하드웨어 토큰 <input id="token" type="password" autocomplete="off" placeholder="PB_HW_TOKEN"></label></p>
+    <p class="row" id="takeback" hidden>자동 촬영 프로그램이 멈춘 채 "자동"으로 남았다면 <button id="manual">수동으로 되돌리기</button></p>
+    <p class="row">핀을 손으로 꽂은 슬롯 <select id="slot"></select> <button id="ref">기준점 설정</button></p>
+    <p class="row"><button id="relock">현재 슬롯 다시 잠금</button> <span style="color:var(--muted)">높이 변경이 실패해 핀이 빠진 채일 때 (비상정지 뒤에는 기준점 설정)</span></p>
+    <p class="row"><button id="reconnect">ESP32 재연결</button> <span style="color:var(--muted)">USB가 끊겼을 때. 재연결 뒤에는 기준점 설정이 필요</span></p>
+    <p style="color:var(--muted);margin:0">전원은 "전원 차단 가능"이 예이고 핀이 구멍에 들어간 것을 눈으로 본 뒤에만 끕니다.</p>
+  </section>
+</main>
+<script>
+const KEYMAP = { ArrowUp:"up", KeyW:"up", ArrowDown:"down", KeyS:"down", ArrowLeft:"left", KeyA:"left", ArrowRight:"right", KeyD:"right" };
+const held = new Set();
+let lastSent = "0,0", inflight = false, owner = "manual", stopGen = 0;
+const $ = (s) => document.querySelector(s);
+try { $("#token").value = sessionStorage.getItem("pbToken") || ""; } catch (e) {}
+$("#token").addEventListener("change", () => { try { sessionStorage.setItem("pbToken", $("#token").value); } catch (e) {} });
+
+async function call(method, path, body) {
+  const res = await fetch(path, { method, headers: { "Content-Type": "application/json", "X-Hardware-Token": $("#token").value },
+                                  body: body ? JSON.stringify(body) : undefined, signal: AbortSignal.timeout(3000) });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error((data.error || data.detail || res.statusText) + (data.operator_action ? " → " + data.operator_action : ""));
+  return data;
+}
+
+function command() {  // held keys -> (left, right) PWM
+  const v = +$("#speed").value, t = +$("#turn").value;
+  const f = (held.has("up") ? 1 : 0) - (held.has("down") ? 1 : 0);
+  const s = (held.has("right") ? 1 : 0) - (held.has("left") ? 1 : 0);
+  if (!f && !s) return [0, 0];
+  if (!f) return [s * t, -s * t];                          // spin in place
+  const base = f * v, k = s ? 0.5 : 1;                     // gentle arc while turning
+  return s > 0 ? [base, Math.round(base * k)] : [Math.round(base * k), base];
+}
+
+// 10 Hz while a key is held (firmware lease is 300 ms); one DRIVE 0 0 when released.
+setInterval(async () => {
+  if (inflight) return;                                    // never queue: a late command is a stale command
+  const [l, r] = command(), key = `${l},${r}`;
+  if (key === "0,0" && lastSent === "0,0") return;
+  inflight = true; const gen = stopGen;
+  try {
+    await call("POST", "/hw/drive", { left: l, right: r });
+    if (gen !== stopGen) { lastSent = "0,0"; return; }      // an emergency stop landed meanwhile: no trailing DRIVE 0 0
+    lastSent = key; $("#msg").textContent = key === "0,0" ? "정지" : `주행 ${l}, ${r}`;
+  } catch (e) {
+    // No retry loop: after a refusal the firmware 300 ms lease stops the wheels by itself.
+    held.clear(); lastSent = "0,0"; paint();
+    if (gen === stopGen) $("#msg").textContent = "운전 거부: " + e.message;   // keep the STOP message
+  } finally { inflight = false; }
+}, 100);
+
+function emergencyStop() {
+  held.clear(); lastSent = "0,0"; stopGen++; paint();
+  call("POST", "/hw/stop").then(() => ($("#msg").textContent = "비상정지 — 다시 움직이려면 핀 확인 후 기준점 설정"))
+    .catch((e) => ($("#msg").textContent = "STOP 전달 확인 실패: " + e.message));
+}
+
+function paint() { document.querySelectorAll(".pad button").forEach((b) => b.classList.toggle("on", held.has(b.dataset.dir))); }
+// Typing in the token box or moving the slot list / sliders must not drive the robot.
+function isEditing(el) {
+  if (!el || !el.tagName) return false;
+  if (el.isContentEditable || el.tagName === "TEXTAREA" || el.tagName === "SELECT") return true;
+  return el.tagName === "INPUT" && !["range", "checkbox", "radio", "button"].includes(el.type);
+}
+document.addEventListener("keydown", (e) => {
+  if (e.code === "Space") { e.preventDefault(); emergencyStop(); return; }   // STOP works everywhere
+  if (isEditing(e.target)) return;
+  const d = KEYMAP[e.code]; if (!d || owner !== "manual") return;
+  e.preventDefault(); held.add(d); paint();
+});
+document.addEventListener("keyup", (e) => { const d = KEYMAP[e.code]; if (d) { held.delete(d); paint(); } });
+window.addEventListener("blur", () => { held.clear(); paint(); });          // focus lost -> stop
+document.addEventListener("visibilitychange", () => { if (document.hidden) { held.clear(); paint(); } });
+document.querySelectorAll(".pad button").forEach((b) => {
+  b.addEventListener("pointerdown", () => { if (owner === "manual") { held.add(b.dataset.dir); paint(); } });
+  for (const ev of ["pointerup", "pointerleave", "pointercancel"]) b.addEventListener(ev, () => { held.delete(b.dataset.dir); paint(); });
+});
+$("#stop").addEventListener("click", emergencyStop);
+for (const id of ["speed", "turn"]) $("#" + id).addEventListener("input", () => ($(`#${id}v`).textContent = $("#" + id).value));
+$("#ref").addEventListener("click", () => {
+  if ($("#slot").value === "") { $("#msg").textContent = "핀이 꽂힌 슬롯을 먼저 고르세요"; return; }
+  const mm = +$("#slot").value;
+  if (!confirm(`잠금 핀이 ${mm} mm 슬롯 구멍에 손으로 꽂혀 있습니까?`)) return;
+  call("POST", "/hw/reference", { mm }).then(() => ($("#msg").textContent = `기준점 ${mm} mm`)).catch((e) => ($("#msg").textContent = "기준점 거부: " + e.message));
+});
+
+$("#relock").addEventListener("click", () => {
+  if (!confirm("캐리지가 슬롯 위치에 있고 핀이 구멍 앞에 있습니까? 현재 슬롯에서 다시 잠급니다.")) return;
+  call("POST", "/hw/lock").then(() => ($("#msg").textContent = "다시 잠금 완료 — 핀을 눈으로 확인하세요")).catch((e) => ($("#msg").textContent = "잠금 거부: " + e.message));
+});
+$("#reconnect").addEventListener("click", () => {
+  $("#msg").textContent = "재연결 중…";
+  call("POST", "/hw/reconnect").then((r) => ($("#msg").textContent = r.connected ? "재연결됨 — 핀 확인 후 기준점 설정" : "재연결 실패 — 케이블 확인"))
+    .catch((e) => ($("#msg").textContent = "재연결 실패: " + e.message));
+});
+
+$("#manual").addEventListener("click", () => {
+  if (!confirm("자동 촬영이 진행 중이 아닌지 확인했습니까? 수동으로 되돌리면 바퀴를 멈추고 노트북 운전을 허용합니다.")) return;
+  call("POST", "/hw/claim", { owner: "manual" }).then(() => ($("#msg").textContent = "수동 모드")).catch((e) => ($("#msg").textContent = "전환 거부: " + e.message));
+});
+
+const yes = (v) => (v === true ? '<span class="good">예</span>' : v === false ? '<span class="bad">아니오</span>' : "모름");
+const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+async function poll() {
+  try {
+    const s = await call("GET", "/hw/status");
+    owner = s.owner;
+    if (!$("#slot").options.length) { $("#slot").add(new Option("슬롯 선택", "")); for (const q of s.limits.z_slots_mm) $("#slot").add(new Option(q + " mm", q)); }
+    const b = $("#banner");
+    b.className = owner === "manual" && s.connected && !s.stopped ? "" : "show";
+    b.textContent = !s.connected ? "ESP32 연결 끊김" : s.stopped ? "비상정지 상태 — 핀 확인 후 기준점 설정" : owner !== "manual" ? "자동 촬영 중 — 운전 불가" : "";
+    if (owner !== "manual") { held.clear(); paint(); }
+    $("#takeback").hidden = owner === "manual";
+    $("#status").innerHTML = `<dt>모드</dt><dd>${s.mode} · ${s.owner}</dd><dt>연결</dt><dd>${yes(s.connected)}</dd>
+      <dt>기준점</dt><dd>${yes(s.referenced)}</dd><dt>잠금</dt><dd>${s.lock ?? "모름"}</dd><dt>바퀴 동작</dt><dd>${s.driving === true ? "도는 중" : s.driving === false ? "멈춤" : "모름"}</dd>
+      <dt>높이·팬·틸트</dt><dd>${s.z_mm ?? "-"} mm · ${s.pan ?? "-"}° · ${s.tilt ?? "-"}°</dd>
+      <dt>동작 중</dt><dd>${s.moving ? "예 (명령 처리 중)" : "아니오"}</dd>
+      <dt>마지막 오류</dt><dd>${s.last_error ? esc(s.last_error.code + " — " + (s.last_error.operator_action || s.last_error.error)) : "-"}</dd>
+      <dt>전원 차단 가능</dt><dd>${yes(s.power_off_safe)} ${s.power_off_note ? "— " + esc(s.power_off_note) : ""}</dd>` +
+      (s.sim_pose ? `<dt>모의 위치</dt><dd>x ${s.sim_pose.x_m.toFixed(2)} m · y ${s.sim_pose.y_m.toFixed(2)} m · ${s.sim_pose.heading_deg.toFixed(0)}°</dd>` : "");
+  } catch (e) { $("#banner").className = "show"; $("#banner").textContent = "상태 읽기 실패: " + e.message; }
+}
+setInterval(poll, 500); poll();
+</script>
+</body>
+</html>

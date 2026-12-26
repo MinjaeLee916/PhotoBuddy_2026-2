@@ -1,0 +1,22 @@
+{
+  "source_package": "PhotoBuddy_SW_Complete_Package_R20_3.zip",
+  "source_sha256": "ba47a187570c39b35c72211f501b56e643ffc24a91eb07b754364d45e0fd5b34",
+  "hardware_package": "PhotoBuddy_HW_Complete_Package_R21.zip",
+  "hardware_sha256": "4b48169f0d683427aa9b76ce036228568c7d6f5e1aa88cfe0fbd3178cab58a18",
+  "baseline_main": "26df89b8743ec774ecabae14da6c5a0d9f4a61d4",
+  "original_files": {
+    "framing.py": "e93fd1bbd33330313faa3ceaac3cfc2660b317bfc3989b0dae3761ae7c9cb4ef",
+    "app.py": "3feef49d26d45350681fab6cca4ca51ee571c33e26415c0e0e8e4a1340c55f47",
+    "camera.py": "3983cb7b2b96367c249f41d30f46599aae3804de1adfadc88a19099eab47cf7f",
+    "composer.py": "025d99fc21c47a17968570f9d2aba8f7e512a44799e733b2e552e53d19a4767e",
+    "README.md": "9273bf271763b0d3e93babb61451943309b44f5323052b38630a0f64af4312b9",
+    "requirements.txt": "f21ee265878fa1398d9f4f1ea1fda179c0260fd8e3deb9846d13fe083d601f36",
+    "printer.py": "546a556317a851b47fb71dfc26637d2be160c14e850c0ddf907f481e9660507f",
+    "templates/download.html": "8e32efa962f455452833ea2a61bda03b9c2c84acf7c8249f62da6de38f322487",
+    "templates/index.html": "4548b8aa6ace81d472d054ed042649ea9687b7545bd109399872039bfaca4a4c",
+    "esp32_firmware/photobuddy_esp32_r20_3.ino": "8b9e3d03d60b3b062aa598e51bb91922736c0bb2b63fe0693f5b9722d3b7e42e",
+    "static/style.css": "c4ce22c5d97552c56fe051c6822c19a8a7182ddbf7522280cf252aa784e4e0b9",
+    "static/app.js": "ebfb95d99059f3adf1712553ba97cb0cdf8d51342f254808a0c66dac7659278a",
+    "tests/smoke_test.py": "18b763a2e12667f1b548982ef6e9d9c4791eb1f065d41573ec4b25c0f8aa319b"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "hardware_revision": "R06-20261113",
+  "pan_limits_deg": [-45, 45],
+  "tilt_limits_deg": [-20, 30],
+  "lift_slots_mm": [0, 25, 50, 75, 100, 125, 150, 175, 200, 225, 250, 275, 300],
+  "lift_mm_per_rad": 120,
+  "lift_speed_mm_s": 20,
+  "head_speed_deg_s": 12,
+  "framing_enter_error": 0.035,
+  "framing_exit_error": 0.06,
+  "stable_seconds": 1.2,
+  "countdown_seconds": 3,
+  "frame_timeout_seconds": 0.6,
+  "alignment_timeout_seconds": 30,
+  "capture_timeout_seconds": 10,
+  "control_gain_deg_per_error_s": 30,
+  "modes": {
+    "full_body": {"center_x": 0.5, "center_y": 0.5, "height_min": 0.5, "height_max": 0.86},
+    "upper_body": {"center_x": 0.5, "center_y": 0.5, "height_min": 0.35, "height_max": 0.8}
+  }
+}

@@ -1,0 +1,1709 @@
+{
+  "objects": [
+    {
+      "name": "QC-U2_MG996R_Fit_Coupon",
+      "plate": "U0_Coupons_1.3mf",
+      "bbox_min": [
+        21.0,
+        5.0,
+        0.0
+      ],
+      "bbox_max": [
+        93.0,
+        45.0,
+        6.0
+      ],
+      "dims": [
+        72.0,
+        40.0,
+        6.0
+      ],
+      "tris": 25552,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 0.0,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "QC-U4_Cam3_Hole_Coupon",
+      "plate": "U0_Coupons_1.3mf",
+      "bbox_min": [
+        101.0,
+        5.0,
+        0.0
+      ],
+      "bbox_max": [
+        135.0,
+        39.0,
+        5.5
+      ],
+      "dims": [
+        34.0,
+        34.0,
+        5.5
+      ],
+      "tris": 29786,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 0.0,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "UM09_Horn_Adapter_1",
+      "plate": "U0_Coupons_1.3mf",
+      "bbox_min": [
+        143.0,
+        5.0,
+        0.0
+      ],
+      "bbox_max": [
+        177.0,
+        39.0,
+        6.0
+      ],
+      "dims": [
+        34.0,
+        34.0,
+        6.0
+      ],
+      "tris": 60776,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 390.6,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "UM09_Horn_Adapter_2",
+      "plate": "U0_Coupons_1.3mf",
+      "bbox_min": [
+        185.0,
+        5.0,
+        0.0
+      ],
+      "bbox_max": [
+        219.0,
+        39.0,
+        6.0
+      ],
+      "dims": [
+        34.0,
+        34.0,
+        6.0
+      ],
+      "tris": 60776,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 390.6,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "UM09_Horn_Adapter_3",
+      "plate": "U0_Coupons_1.3mf",
+      "bbox_min": [
+        21.0,
+        53.0,
+        0.0
+      ],
+      "bbox_max": [
+        55.0,
+        87.0,
+        6.0
+      ],
+      "dims": [
+        34.0,
+        34.0,
+        6.0
+      ],
+      "tris": 60776,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 390.6,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "QC-U1_Rod_Bushing_Coupon",
+      "plate": "U0_Coupons_1.3mf",
+      "bbox_min": [
+        63.0,
+        53.0,
+        0.0
+      ],
+      "bbox_max": [
+        159.0,
+        79.0,
+        16.0
+      ],
+      "dims": [
+        96.0,
+        26.0,
+        16.0
+      ],
+      "tris": 321178,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 0.0,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "UM01_Lift_Base_Block",
+      "plate": "U1_Base_1.3mf",
+      "bbox_min": [
+        21.0,
+        5.0,
+        0.0
+      ],
+      "bbox_max": [
+        157.0,
+        244.0,
+        30.0
+      ],
+      "dims": [
+        136.0,
+        239.0,
+        30.0
+      ],
+      "tris": 184378,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 258.8,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "UM02_Lift_Top_Block",
+      "plate": "U2_Top_1.3mf",
+      "bbox_min": [
+        21.0,
+        5.0,
+        0.0
+      ],
+      "bbox_max": [
+        157.0,
+        244.0,
+        30.0
+      ],
+      "dims": [
+        136.0,
+        239.0,
+        30.0
+      ],
+      "tris": 351294,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 204.3,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "UM16_Pulley_Bracket",
+      "plate": "U2_Top_1.3mf",
+      "bbox_min": [
+        165.0,
+        5.0,
+        0.0
+      ],
+      "bbox_max": [
+        225.0,
+        50.0,
+        53.0
+      ],
+      "dims": [
+        60.0,
+        45.0,
+        53.0
+      ],
+      "tris": 151266,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 34.1,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "UM03_Backbone_Lower",
+      "plate": "U3_Backbone_Lower_1.3mf",
+      "bbox_min": [
+        21.0,
+        5.0,
+        0.0
+      ],
+      "bbox_max": [
+        127.0,
+        90.0,
+        215.5
+      ],
+      "dims": [
+        106.0,
+        85.0,
+        215.5
+      ],
+      "tris": 624980,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 711.8,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "UM04_Backbone_Upper",
+      "plate": "U4_Backbone_Upper_1.3mf",
+      "bbox_min": [
+        21.0,
+        5.0,
+        0.0
+      ],
+      "bbox_max": [
+        127.0,
+        90.0,
+        190.5
+      ],
+      "dims": [
+        106.0,
+        85.0,
+        190.5
+      ],
+      "tris": 562882,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 740.7,
+      "near_bed_down_area_mm2": 0.2
+    },
+    {
+      "name": "UM08_Lift_Sector_Gear_m2_r80",
+      "plate": "U5_Rack_Gear_1.3mf",
+      "bbox_min": [
+        21.0,
+        5.0,
+        0.0
+      ],
+      "bbox_max": [
+        180.78,
+        108.011,
+        10.0
+      ],
+      "dims": [
+        159.78,
+        103.011,
+        10.0
+      ],
+      "tris": 376528,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 0.0,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "UM05_Rack_m2_244_EndStops",
+      "plate": "U5_Rack_Gear_1.3mf",
+      "bbox_min": [
+        188.78,
+        5.0,
+        0.0
+      ],
+      "bbox_max": [
+        206.795,
+        249.02,
+        38.0
+      ],
+      "dims": [
+        18.015,
+        244.02,
+        38.0
+      ],
+      "tris": 226388,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 682.3,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "UM06_Carriage",
+      "plate": "U6_Carriage_1.3mf",
+      "bbox_min": [
+        21.0,
+        5.0,
+        0.0
+      ],
+      "bbox_max": [
+        163.0,
+        191.0,
+        66.0
+      ],
+      "dims": [
+        142.0,
+        186.0,
+        66.0
+      ],
+      "tris": 553542,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 5376.9,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "UM10_Horn_Adapter_Lock_Finger",
+      "plate": "U6_Carriage_1.3mf",
+      "bbox_min": [
+        171.0,
+        5.0,
+        0.0
+      ],
+      "bbox_max": [
+        205.0,
+        39.0,
+        14.0
+      ],
+      "dims": [
+        34.0,
+        34.0,
+        14.0
+      ],
+      "tris": 63680,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 391.3,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "UM11_Lock_Pin_Carrier",
+      "plate": "U6_Carriage_1.3mf",
+      "bbox_min": [
+        213.0,
+        5.0,
+        0.0
+      ],
+      "bbox_max": [
+        231.0,
+        25.0,
+        11.4
+      ],
+      "dims": [
+        18.0,
+        20.0,
+        11.4
+      ],
+      "tris": 61454,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 124.8,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "UM07_Rod_Bushing_1",
+      "plate": "U6_Carriage_1.3mf",
+      "bbox_min": [
+        21.0,
+        199.0,
+        0.0
+      ],
+      "bbox_max": [
+        37.0,
+        214.974,
+        16.0
+      ],
+      "dims": [
+        16.0,
+        15.975,
+        16.0
+      ],
+      "tris": 21828,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 0.0,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "UM07_Rod_Bushing_2",
+      "plate": "U6_Carriage_1.3mf",
+      "bbox_min": [
+        45.0,
+        199.0,
+        0.0
+      ],
+      "bbox_max": [
+        61.0,
+        214.974,
+        16.0
+      ],
+      "dims": [
+        16.0,
+        15.975,
+        16.0
+      ],
+      "tris": 21828,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 0.0,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "UM07_Rod_Bushing_3",
+      "plate": "U6_Carriage_1.3mf",
+      "bbox_min": [
+        69.0,
+        199.0,
+        0.0
+      ],
+      "bbox_max": [
+        85.0,
+        214.974,
+        16.0
+      ],
+      "dims": [
+        16.0,
+        15.975,
+        16.0
+      ],
+      "tris": 21828,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 0.0,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "UM07_Rod_Bushing_4",
+      "plate": "U6_Carriage_1.3mf",
+      "bbox_min": [
+        93.0,
+        199.0,
+        0.0
+      ],
+      "bbox_max": [
+        108.999,
+        214.974,
+        16.0
+      ],
+      "dims": [
+        16.0,
+        15.975,
+        16.0
+      ],
+      "tris": 21828,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 0.0,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "UM12_Pan_Servo_Bracket",
+      "plate": "U7_Head_1.3mf",
+      "bbox_min": [
+        21.0,
+        5.0,
+        0.0
+      ],
+      "bbox_max": [
+        86.0,
+        89.6,
+        52.0
+      ],
+      "dims": [
+        65.0,
+        84.6,
+        52.0
+      ],
+      "tris": 200372,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 789.6,
+      "near_bed_down_area_mm2": 4.2
+    },
+    {
+      "name": "UM13_Pan_Yoke_Tilt_Mount",
+      "plate": "U7_Head_1.3mf",
+      "bbox_min": [
+        94.0,
+        5.0,
+        0.0
+      ],
+      "bbox_max": [
+        157.4,
+        41.0,
+        76.0
+      ],
+      "dims": [
+        63.4,
+        36.0,
+        76.0
+      ],
+      "tris": 179786,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 170.6,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "UM14_Camera_Tilt_Tray",
+      "plate": "U7_Head_1.3mf",
+      "bbox_min": [
+        165.4,
+        5.0,
+        0.0
+      ],
+      "bbox_max": [
+        199.4,
+        39.0,
+        36.0
+      ],
+      "dims": [
+        34.0,
+        34.0,
+        36.0
+      ],
+      "tris": 212206,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 81.7,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "UM15_Pulley",
+      "plate": "U8_Counterweight_Misc_1.3mf",
+      "bbox_min": [
+        21.0,
+        5.0,
+        0.0
+      ],
+      "bbox_max": [
+        89.0,
+        73.0,
+        11.0
+      ],
+      "dims": [
+        68.0,
+        68.0,
+        11.0
+      ],
+      "tris": 214358,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 1234.7,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "UM18_CW_Canister_Lid",
+      "plate": "U8_Counterweight_Misc_1.3mf",
+      "bbox_min": [
+        97.0,
+        5.0,
+        0.0
+      ],
+      "bbox_max": [
+        159.0,
+        67.0,
+        27.0
+      ],
+      "dims": [
+        62.0,
+        62.0,
+        27.0
+      ],
+      "tris": 38276,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 685.9,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "UM17_CW_Canister_Body",
+      "plate": "U8_Counterweight_Misc_1.3mf",
+      "bbox_min": [
+        167.0,
+        5.0,
+        0.0
+      ],
+      "bbox_max": [
+        229.0,
+        67.0,
+        110.0
+      ],
+      "dims": [
+        62.0,
+        62.0,
+        110.0
+      ],
+      "tris": 22286,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 10.2,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "UM19_Rod_Stop_Collar_1",
+      "plate": "U8_Counterweight_Misc_1.3mf",
+      "bbox_min": [
+        21.0,
+        81.0,
+        0.0
+      ],
+      "bbox_max": [
+        47.0,
+        115.0,
+        14.0
+      ],
+      "dims": [
+        26.0,
+        34.0,
+        14.0
+      ],
+      "tris": 15478,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 27.4,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "UM19_Rod_Stop_Collar_2",
+      "plate": "U8_Counterweight_Misc_1.3mf",
+      "bbox_min": [
+        55.0,
+        81.0,
+        0.0
+      ],
+      "bbox_max": [
+        81.0,
+        115.0,
+        14.0
+      ],
+      "dims": [
+        26.0,
+        34.0,
+        14.0
+      ],
+      "tris": 15478,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 27.4,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "UM19_Rod_Stop_Collar_3",
+      "plate": "U8_Counterweight_Misc_1.3mf",
+      "bbox_min": [
+        89.0,
+        81.0,
+        0.0
+      ],
+      "bbox_max": [
+        115.0,
+        115.0,
+        14.0
+      ],
+      "dims": [
+        26.0,
+        34.0,
+        14.0
+      ],
+      "tris": 15478,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 27.4,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "UM19_Rod_Stop_Collar_4",
+      "plate": "U8_Counterweight_Misc_1.3mf",
+      "bbox_min": [
+        123.0,
+        81.0,
+        0.0
+      ],
+      "bbox_max": [
+        149.0,
+        115.0,
+        14.0
+      ],
+      "dims": [
+        26.0,
+        34.0,
+        14.0
+      ],
+      "tris": 15478,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 27.4,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "UM20_FFC_Clip_Fixed",
+      "plate": "U8_Counterweight_Misc_1.3mf",
+      "bbox_min": [
+        157.0,
+        81.0,
+        0.0
+      ],
+      "bbox_max": [
+        204.0,
+        101.0,
+        7.2
+      ],
+      "dims": [
+        47.0,
+        20.0,
+        7.2
+      ],
+      "tris": 17584,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 204.2,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "UM21_FFC_Clip_Moving",
+      "plate": "U8_Counterweight_Misc_1.3mf",
+      "bbox_min": [
+        21.0,
+        123.0,
+        0.0
+      ],
+      "bbox_max": [
+        69.0,
+        143.0,
+        7.2
+      ],
+      "dims": [
+        48.0,
+        20.0,
+        7.2
+      ],
+      "tris": 12212,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 204.2,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "QC-L1_Bushing_Fit_Coupon",
+      "plate": "L0_Coupons_1.3mf",
+      "bbox_min": [
+        21.0,
+        5.0,
+        0.0
+      ],
+      "bbox_max": [
+        131.0,
+        57.0,
+        10.0
+      ],
+      "dims": [
+        110.0,
+        52.0,
+        10.0
+      ],
+      "tris": 97276,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 99.3,
+      "near_bed_down_area_mm2": 99.3
+    },
+    {
+      "name": "QC-L2_M8Hex_D6_Coupon",
+      "plate": "L0_Coupons_1.3mf",
+      "bbox_min": [
+        139.0,
+        5.0,
+        0.0
+      ],
+      "bbox_max": [
+        249.0,
+        51.0,
+        8.0
+      ],
+      "dims": [
+        110.0,
+        46.0,
+        8.0
+      ],
+      "tris": 106292,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 0.0,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "QC-L3_Motor_Face_Template",
+      "plate": "L0_Coupons_1.3mf",
+      "bbox_min": [
+        21.0,
+        65.0,
+        0.0
+      ],
+      "bbox_max": [
+        67.0,
+        110.934,
+        4.0
+      ],
+      "dims": [
+        46.0,
+        45.934,
+        4.0
+      ],
+      "tris": 21214,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 0.0,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "QC-L1b_Test_Sleeve_OD18",
+      "plate": "L0_Coupons_1.3mf",
+      "bbox_min": [
+        75.0,
+        65.0,
+        0.0
+      ],
+      "bbox_max": [
+        93.0,
+        83.0,
+        10.0
+      ],
+      "dims": [
+        18.0,
+        18.0,
+        10.0
+      ],
+      "tris": 18712,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 0.0,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "QC-L1c_Test_Tube_OD12",
+      "plate": "L0_Coupons_1.3mf",
+      "bbox_min": [
+        101.0,
+        65.0,
+        0.0
+      ],
+      "bbox_max": [
+        113.0,
+        77.0,
+        12.0
+      ],
+      "dims": [
+        12.0,
+        12.0,
+        12.0
+      ],
+      "tris": 11044,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 0.0,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "LD01_Deck_FL",
+      "plate": "L1_Deck_FL_1.3mf",
+      "bbox_min": [
+        21.0,
+        5.0,
+        0.0
+      ],
+      "bbox_max": [
+        186.85,
+        174.85,
+        10.0
+      ],
+      "dims": [
+        165.85,
+        169.85,
+        10.0
+      ],
+      "tris": 111650,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 0.0,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "LD02_Deck_FR",
+      "plate": "L2_Deck_FR_1.3mf",
+      "bbox_min": [
+        21.0,
+        5.0,
+        0.0
+      ],
+      "bbox_max": [
+        186.85,
+        174.85,
+        10.0
+      ],
+      "dims": [
+        165.85,
+        169.85,
+        10.0
+      ],
+      "tris": 115702,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 2929.2,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "LD03_Deck_RL",
+      "plate": "L3_Deck_RL_1.3mf",
+      "bbox_min": [
+        21.0,
+        5.0,
+        0.0
+      ],
+      "bbox_max": [
+        186.85,
+        154.85,
+        10.0
+      ],
+      "dims": [
+        165.85,
+        149.85,
+        10.0
+      ],
+      "tris": 100276,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 2852.3,
+      "near_bed_down_area_mm2": 0.1
+    },
+    {
+      "name": "LD04_Deck_RR",
+      "plate": "L4_Deck_RR_1.3mf",
+      "bbox_min": [
+        21.0,
+        5.0,
+        0.0
+      ],
+      "bbox_max": [
+        186.85,
+        154.85,
+        10.0
+      ],
+      "dims": [
+        165.85,
+        149.85,
+        10.0
+      ],
+      "tris": 102450,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 5361.9,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "LD05_Motor_Mount_R",
+      "plate": "L5_Drive_1.3mf",
+      "bbox_min": [
+        21.0,
+        5.0,
+        0.0
+      ],
+      "bbox_max": [
+        62.5,
+        73.0,
+        30.0
+      ],
+      "dims": [
+        41.5,
+        68.0,
+        30.0
+      ],
+      "tris": 63130,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 294.3,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "LD05_Motor_Mount_L",
+      "plate": "L5_Drive_1.3mf",
+      "bbox_min": [
+        70.5,
+        5.0,
+        0.0
+      ],
+      "bbox_max": [
+        112.0,
+        73.0,
+        30.0
+      ],
+      "dims": [
+        41.5,
+        68.0,
+        30.0
+      ],
+      "tris": 63130,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 294.3,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "LD06_Bushing_Block_1",
+      "plate": "L5_Drive_1.3mf",
+      "bbox_min": [
+        120.0,
+        5.0,
+        0.0
+      ],
+      "bbox_max": [
+        149.5,
+        67.0,
+        12.0
+      ],
+      "dims": [
+        29.5,
+        62.0,
+        12.0
+      ],
+      "tris": 32038,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 82.1,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "LD06_Bushing_Block_2",
+      "plate": "L5_Drive_1.3mf",
+      "bbox_min": [
+        157.5,
+        5.0,
+        0.0
+      ],
+      "bbox_max": [
+        187.0,
+        67.0,
+        12.0
+      ],
+      "dims": [
+        29.5,
+        62.0,
+        12.0
+      ],
+      "tris": 32038,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 82.1,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "LD06_Bushing_Block_3",
+      "plate": "L5_Drive_1.3mf",
+      "bbox_min": [
+        195.0,
+        5.0,
+        0.0
+      ],
+      "bbox_max": [
+        224.5,
+        67.0,
+        12.0
+      ],
+      "dims": [
+        29.5,
+        62.0,
+        12.0
+      ],
+      "tris": 32038,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 82.1,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "LD06_Bushing_Block_4",
+      "plate": "L5_Drive_1.3mf",
+      "bbox_min": [
+        21.0,
+        81.0,
+        0.0
+      ],
+      "bbox_max": [
+        50.5,
+        143.0,
+        12.0
+      ],
+      "dims": [
+        29.5,
+        62.0,
+        12.0
+      ],
+      "tris": 32038,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 82.1,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "LD10_Wheel_Hub_1",
+      "plate": "L5_Drive_1.3mf",
+      "bbox_min": [
+        58.5,
+        81.0,
+        0.0
+      ],
+      "bbox_max": [
+        104.5,
+        127.0,
+        60.4
+      ],
+      "dims": [
+        46.0,
+        46.0,
+        60.4
+      ],
+      "tris": 94056,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 1327.6,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "LD10_Wheel_Hub_2",
+      "plate": "L5_Drive_1.3mf",
+      "bbox_min": [
+        112.5,
+        81.0,
+        0.0
+      ],
+      "bbox_max": [
+        158.499,
+        127.0,
+        60.4
+      ],
+      "dims": [
+        46.0,
+        46.0,
+        60.4
+      ],
+      "tris": 94056,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 1327.6,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "LD09_Axle_Sleeve_OD18_1",
+      "plate": "L5_Drive_1.3mf",
+      "bbox_min": [
+        166.499,
+        81.0,
+        0.0
+      ],
+      "bbox_max": [
+        188.999,
+        105.0,
+        10.6
+      ],
+      "dims": [
+        22.5,
+        24.0,
+        10.6
+      ],
+      "tris": 51658,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 0.0,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "LD09_Axle_Sleeve_OD18_2",
+      "plate": "L5_Drive_1.3mf",
+      "bbox_min": [
+        196.999,
+        81.0,
+        0.0
+      ],
+      "bbox_max": [
+        219.499,
+        105.0,
+        10.6
+      ],
+      "dims": [
+        22.5,
+        24.0,
+        10.6
+      ],
+      "tris": 51658,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 0.0,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "LD09_Axle_Sleeve_OD18_3",
+      "plate": "L5_Drive_1.3mf",
+      "bbox_min": [
+        227.499,
+        81.0,
+        0.0
+      ],
+      "bbox_max": [
+        249.999,
+        105.0,
+        10.6
+      ],
+      "dims": [
+        22.5,
+        24.0,
+        10.6
+      ],
+      "tris": 51658,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 0.0,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "LD09_Axle_Sleeve_OD18_4",
+      "plate": "L5_Drive_1.3mf",
+      "bbox_min": [
+        21.0,
+        151.0,
+        0.0
+      ],
+      "bbox_max": [
+        43.5,
+        175.0,
+        10.6
+      ],
+      "dims": [
+        22.5,
+        24.0,
+        10.6
+      ],
+      "tris": 51658,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 0.0,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "LD07_Coupler_D6_M8Head_1",
+      "plate": "L5_Drive_1.3mf",
+      "bbox_min": [
+        51.5,
+        151.0,
+        0.0
+      ],
+      "bbox_max": [
+        73.5,
+        173.0,
+        25.6
+      ],
+      "dims": [
+        22.0,
+        22.0,
+        25.6
+      ],
+      "tris": 21094,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 117.4,
+      "near_bed_down_area_mm2": 1.1
+    },
+    {
+      "name": "LD07_Coupler_D6_M8Head_2",
+      "plate": "L5_Drive_1.3mf",
+      "bbox_min": [
+        81.5,
+        151.0,
+        0.0
+      ],
+      "bbox_max": [
+        103.5,
+        173.0,
+        25.6
+      ],
+      "dims": [
+        22.0,
+        22.0,
+        25.6
+      ],
+      "tris": 21094,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 117.4,
+      "near_bed_down_area_mm2": 1.1
+    },
+    {
+      "name": "LD08_Thrust_Collar_2p5_1",
+      "plate": "L5_Drive_1.3mf",
+      "bbox_min": [
+        111.5,
+        151.0,
+        0.0
+      ],
+      "bbox_max": [
+        127.499,
+        167.0,
+        2.5
+      ],
+      "dims": [
+        16.0,
+        16.0,
+        2.5
+      ],
+      "tris": 20002,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 0.0,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "LD08_Thrust_Collar_2p5_2",
+      "plate": "L5_Drive_1.3mf",
+      "bbox_min": [
+        135.499,
+        151.0,
+        0.0
+      ],
+      "bbox_max": [
+        151.499,
+        167.0,
+        2.5
+      ],
+      "dims": [
+        16.0,
+        16.0,
+        2.5
+      ],
+      "tris": 20002,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 0.0,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "LD19_Axle_Tube_35.1_1",
+      "plate": "L5_Drive_1.3mf",
+      "bbox_min": [
+        159.499,
+        151.0,
+        0.0
+      ],
+      "bbox_max": [
+        171.499,
+        163.0,
+        35.1
+      ],
+      "dims": [
+        12.0,
+        12.0,
+        35.1
+      ],
+      "tris": 11636,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 0.0,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "LD19_Axle_Tube_35.1_2",
+      "plate": "L5_Drive_1.3mf",
+      "bbox_min": [
+        179.499,
+        151.0,
+        0.0
+      ],
+      "bbox_max": [
+        191.499,
+        163.0,
+        35.1
+      ],
+      "dims": [
+        12.0,
+        12.0,
+        35.1
+      ],
+      "tris": 11636,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 0.0,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "LD15_Battery_Tray_ES7-12",
+      "plate": "L6_Caster_Battery_1.3mf",
+      "bbox_min": [
+        21.0,
+        5.0,
+        0.0
+      ],
+      "bbox_max": [
+        211.0,
+        79.6,
+        30.0
+      ],
+      "dims": [
+        190.0,
+        74.6,
+        30.0
+      ],
+      "tris": 351624,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 193.5,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "LD16_Battery_Terminal_Guard",
+      "plate": "L6_Caster_Battery_1.3mf",
+      "bbox_min": [
+        21.0,
+        87.6,
+        0.0
+      ],
+      "bbox_max": [
+        179.2,
+        160.2,
+        32.0
+      ],
+      "dims": [
+        158.2,
+        72.6,
+        32.0
+      ],
+      "tris": 522012,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 62.2,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "LD17_BTS7960_Plate_R",
+      "plate": "L6_Caster_Battery_1.3mf",
+      "bbox_min": [
+        21.0,
+        168.2,
+        0.0
+      ],
+      "bbox_max": [
+        89.0,
+        236.2,
+        10.0
+      ],
+      "dims": [
+        68.0,
+        68.0,
+        10.0
+      ],
+      "tris": 77822,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 0.0,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "LD17_BTS7960_Plate_L",
+      "plate": "L6_Caster_Battery_1.3mf",
+      "bbox_min": [
+        97.0,
+        168.2,
+        0.0
+      ],
+      "bbox_max": [
+        165.0,
+        236.2,
+        10.0
+      ],
+      "dims": [
+        68.0,
+        68.0,
+        10.0
+      ],
+      "tris": 77822,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 0.0,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "LD11_Caster_Base_Bushing",
+      "plate": "L6_Caster_Battery_1.3mf",
+      "bbox_min": [
+        173.0,
+        168.2,
+        0.0
+      ],
+      "bbox_max": [
+        229.0,
+        224.2,
+        11.0
+      ],
+      "dims": [
+        56.0,
+        56.0,
+        11.0
+      ],
+      "tris": 104848,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 14.3,
+      "near_bed_down_area_mm2": 14.3
+    },
+    {
+      "name": "LD12_Caster_Fork_Bushing",
+      "plate": "L6_Caster_Battery_2.3mf",
+      "bbox_min": [
+        21.0,
+        5.0,
+        0.0
+      ],
+      "bbox_max": [
+        50.0,
+        47.0,
+        38.8
+      ],
+      "dims": [
+        29.0,
+        42.0,
+        38.8
+      ],
+      "tris": 112130,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 47.2,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "LD13_Caster_Wheel_D32_Bushing",
+      "plate": "L6_Caster_Battery_2.3mf",
+      "bbox_min": [
+        58.0,
+        5.0,
+        0.0
+      ],
+      "bbox_max": [
+        90.0,
+        37.0,
+        18.6
+      ],
+      "dims": [
+        32.0,
+        32.0,
+        18.6
+      ],
+      "tris": 26228,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 0.0,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "LD14_Caster_Axle_Tube",
+      "plate": "L6_Caster_Battery_2.3mf",
+      "bbox_min": [
+        98.0,
+        5.0,
+        0.0
+      ],
+      "bbox_max": [
+        109.999,
+        17.0,
+        19.0
+      ],
+      "dims": [
+        12.0,
+        12.0,
+        19.0
+      ],
+      "tris": 15550,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 0.0,
+      "near_bed_down_area_mm2": 0.0
+    },
+    {
+      "name": "LD18_Caster_Pivot_Tube",
+      "plate": "L6_Caster_Battery_2.3mf",
+      "bbox_min": [
+        117.999,
+        5.0,
+        0.0
+      ],
+      "bbox_max": [
+        129.999,
+        17.0,
+        11.4
+      ],
+      "dims": [
+        12.0,
+        12.0,
+        11.4
+      ],
+      "tris": 14232,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "overhang_down_area_mm2": 0.0,
+      "near_bed_down_area_mm2": 0.0
+    }
+  ],
+  "quantities": {
+    "QC-U2_MG996R_Fit_Coupon": 1,
+    "QC-U4_Cam3_Hole_Coupon": 1,
+    "UM09_Horn_Adapter_1": 1,
+    "UM09_Horn_Adapter_2": 1,
+    "UM09_Horn_Adapter_3": 1,
+    "QC-U1_Rod_Bushing_Coupon": 1,
+    "UM01_Lift_Base_Block": 1,
+    "UM02_Lift_Top_Block": 1,
+    "UM16_Pulley_Bracket": 1,
+    "UM03_Backbone_Lower": 1,
+    "UM04_Backbone_Upper": 1,
+    "UM08_Lift_Sector_Gear_m2_r80": 1,
+    "UM05_Rack_m2_244_EndStops": 1,
+    "UM06_Carriage": 1,
+    "UM10_Horn_Adapter_Lock_Finger": 1,
+    "UM11_Lock_Pin_Carrier": 1,
+    "UM07_Rod_Bushing_1": 1,
+    "UM07_Rod_Bushing_2": 1,
+    "UM07_Rod_Bushing_3": 1,
+    "UM07_Rod_Bushing_4": 1,
+    "UM12_Pan_Servo_Bracket": 1,
+    "UM13_Pan_Yoke_Tilt_Mount": 1,
+    "UM14_Camera_Tilt_Tray": 1,
+    "UM15_Pulley": 1,
+    "UM18_CW_Canister_Lid": 1,
+    "UM17_CW_Canister_Body": 1,
+    "UM19_Rod_Stop_Collar_1": 1,
+    "UM19_Rod_Stop_Collar_2": 1,
+    "UM19_Rod_Stop_Collar_3": 1,
+    "UM19_Rod_Stop_Collar_4": 1,
+    "UM20_FFC_Clip_Fixed": 1,
+    "UM21_FFC_Clip_Moving": 1,
+    "QC-L1_Bushing_Fit_Coupon": 1,
+    "QC-L2_M8Hex_D6_Coupon": 1,
+    "QC-L3_Motor_Face_Template": 1,
+    "QC-L1b_Test_Sleeve_OD18": 1,
+    "QC-L1c_Test_Tube_OD12": 1,
+    "LD01_Deck_FL": 1,
+    "LD02_Deck_FR": 1,
+    "LD03_Deck_RL": 1,
+    "LD04_Deck_RR": 1,
+    "LD05_Motor_Mount_R": 1,
+    "LD05_Motor_Mount_L": 1,
+    "LD06_Bushing_Block_1": 1,
+    "LD06_Bushing_Block_2": 1,
+    "LD06_Bushing_Block_3": 1,
+    "LD06_Bushing_Block_4": 1,
+    "LD10_Wheel_Hub_1": 1,
+    "LD10_Wheel_Hub_2": 1,
+    "LD09_Axle_Sleeve_OD18_1": 1,
+    "LD09_Axle_Sleeve_OD18_2": 1,
+    "LD09_Axle_Sleeve_OD18_3": 1,
+    "LD09_Axle_Sleeve_OD18_4": 1,
+    "LD07_Coupler_D6_M8Head_1": 1,
+    "LD07_Coupler_D6_M8Head_2": 1,
+    "LD08_Thrust_Collar_2p5_1": 1,
+    "LD08_Thrust_Collar_2p5_2": 1,
+    "LD19_Axle_Tube_35.1_1": 1,
+    "LD19_Axle_Tube_35.1_2": 1,
+    "LD15_Battery_Tray_ES7-12": 1,
+    "LD16_Battery_Terminal_Guard": 1,
+    "LD17_BTS7960_Plate_R": 1,
+    "LD17_BTS7960_Plate_L": 1,
+    "LD11_Caster_Base_Bushing": 1,
+    "LD12_Caster_Fork_Bushing": 1,
+    "LD13_Caster_Wheel_D32_Bushing": 1,
+    "LD14_Caster_Axle_Tube": 1,
+    "LD18_Caster_Pivot_Tube": 1
+  },
+  "plate_count": 17,
+  "unique_objects": 68,
+  "elapsed_s": 41.5
+}

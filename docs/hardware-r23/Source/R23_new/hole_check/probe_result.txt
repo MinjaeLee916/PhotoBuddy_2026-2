@@ -1,0 +1,383 @@
+== LD21L_front_ext  (LD21L_Front_Extension_L.stl) rms=0.0000 mir=False
+  round  4.49 len 10.0 c=[-150.0, -67.0, 70.8] ax=[-0.0, -0.0, -1.0]
+      pos: passes-through={} blocked={}
+      neg: passes-through={} blocked={}
+  round  4.49 len 10.0 c=[-150.0, -111.0, 70.8] ax=[-0.0, -0.0, -1.0]
+      pos: passes-through={} blocked={}
+      neg: passes-through={} blocked={}
+  round  4.49 len 10.0 c=[-150.0, -155.0, 70.8] ax=[-0.0, -0.0, -1.0]
+      pos: passes-through={} blocked={}
+      neg: passes-through={} blocked={}
+  round  4.49 len 10.0 c=[-150.0, -199.0, 70.8] ax=[-0.0, -0.0, -1.0]
+      pos: passes-through={} blocked={}
+      neg: passes-through={} blocked={'col1F_front_L': [np.float64(5.2), np.float64(5.2)]}
+  round  4.49 len 10.0 c=[-147.2, -24.0, 70.8] ax=[-0.0, -0.0, -1.0]
+      pos: passes-through={'LD01_deck': [np.float64(4.8), np.float64(14.8)], 'LD06_block_outer_L': [np.float64(14.8), np.float64(20.8)]} blocked={}
+      neg: passes-through={'PB19-F_rod_foot_L': [np.float64(5.2), np.float64(11.2)]} blocked={}
+  round  4.49 len 10.0 c=[-132.0, -210.0, 70.8] ax=[-0.0, -0.0, -1.0]
+      pos: passes-through={} blocked={}
+      neg: passes-through={} blocked={'col1F_front_L': [np.float64(5.2), np.float64(5.2)]}
+  round  4.49 len 10.0 c=[-121.7, -24.0, 70.8] ax=[-0.0, -0.0, -1.0]
+      pos: passes-through={'LD06_block_inner_L': [np.float64(14.8), np.float64(20.8)], 'LD01_deck': [np.float64(4.8), np.float64(14.8)]} blocked={}
+      neg: passes-through={'PB19-F_rod_foot_L': [np.float64(5.2), np.float64(11.2)]} blocked={}
+  round  4.49 len 10.0 c=[-88.0, -210.0, 70.8] ax=[-0.0, -0.0, -1.0]
+      pos: passes-through={} blocked={}
+      neg: passes-through={} blocked={}
+  round  4.49 len 10.0 c=[-78.0, -27.0, 70.7] ax=[-0.0, -0.0, -1.0]
+      pos: passes-through={'LD01_deck': [np.float64(4.7), np.float64(14.7)], 'LD05_motor_mount_L': [np.float64(14.7), np.float64(56.2)]} blocked={}
+      neg: passes-through={} blocked={}
+  round  4.49 len 10.0 c=[-64.0, -27.0, 70.7] ax=[-0.0, -0.0, -1.0]
+      pos: passes-through={'LD01_deck': [np.float64(4.7), np.float64(14.7)], 'LD05_motor_mount_L': [np.float64(14.7), np.float64(20.7)]} blocked={}
+      neg: passes-through={} blocked={}
+  round  4.49 len 10.0 c=[-44.0, -210.0, 70.7] ax=[-0.0, -0.0, -1.0]
+      pos: passes-through={} blocked={}
+      neg: passes-through={} blocked={}
+  round  4.49 len 17.5 c=[-21.0, -159.0, 67.0] ax=[-0.0, -0.0, -1.0]
+      pos: passes-through={'LD11_caster_base_front': [np.float64(11.0), np.float64(16.0)]} blocked={}
+      neg: passes-through={} blocked={}
+  round  4.49 len 17.5 c=[-21.0, -201.0, 67.0] ax=[-0.0, -0.0, -1.0]
+      pos: passes-through={'LD11_caster_base_front': [np.float64(11.0), np.float64(16.0)]} blocked={}
+      neg: passes-through={} blocked={}
+  round  4.49 len  5.0 c=[-0.0, -28.0, 68.2] ax=[-0.0, -0.0, -1.0]
+      pos: passes-through={'LD01_deck': [np.float64(2.2), np.float64(12.2)], 'LD02_deck': [np.float64(2.2), np.float64(12.2)]} blocked={}
+      neg: passes-through={'LD21R_front_ext': [np.float64(2.8), np.float64(7.8)]} blocked={}
+  round  4.49 len  5.0 c=[-0.0, -60.0, 68.2] ax=[-0.0, -0.0, -1.0]
+      pos: passes-through={} blocked={}
+      neg: passes-through={'LD21R_front_ext': [np.float64(2.8), np.float64(7.8)]} blocked={}
+  round  4.49 len  5.0 c=[-0.0, -110.0, 68.2] ax=[-0.0, -0.0, -1.0]
+      pos: passes-through={} blocked={}
+      neg: passes-through={'LD21R_front_ext': [np.float64(2.8), np.float64(7.8)]} blocked={}
+  round  4.49 len  5.0 c=[-0.0, -210.0, 68.2] ax=[-0.0, -0.0, -1.0]
+      pos: passes-through={'LD11_caster_base_front': [np.float64(12.2), np.float64(17.2)], 'LD21R_front_ext': [np.float64(2.2), np.float64(9.7)]} blocked={}
+      neg: passes-through={'LD21R_front_ext': [np.float64(2.8), np.float64(7.8)]} blocked={}
+== LD21R_front_ext  (LD21R_Front_Extension_R.stl) rms=0.0000 mir=False
+  round  4.49 len  5.0 c=[-0.0, -28.0, 73.2] ax=[0.0, 0.0, -1.0]
+      pos: passes-through={'LD02_deck': [np.float64(7.2), np.float64(17.2)], 'LD21L_front_ext': [np.float64(2.2), np.float64(7.2)], 'LD01_deck': [np.float64(7.2), np.float64(17.2)]} blocked={}
+      neg: passes-through={} blocked={}
+  round  4.49 len  5.0 c=[-0.0, -60.0, 73.2] ax=[0.0, 0.0, -1.0]
+      pos: passes-through={'LD21L_front_ext': [np.float64(2.2), np.float64(7.2)]} blocked={}
+      neg: passes-through={} blocked={}
+  round  4.49 len  5.0 c=[-0.0, -110.0, 73.2] ax=[0.0, 0.0, -1.0]
+      pos: passes-through={'LD21L_front_ext': [np.float64(2.2), np.float64(7.2)]} blocked={}
+      neg: passes-through={} blocked={}
+  round  4.49 len  5.0 c=[-0.0, -210.0, 73.2] ax=[0.0, 0.0, -1.0]
+      pos: passes-through={'LD11_caster_base_front': [np.float64(17.2), np.float64(22.2)], 'LD21L_front_ext': [np.float64(2.2), np.float64(14.7)]} blocked={}
+      neg: passes-through={} blocked={}
+  round  4.49 len 17.5 c=[21.0, -159.0, 67.0] ax=[0.0, 0.0, -1.0]
+      pos: passes-through={'LD11_caster_base_front': [np.float64(11.0), np.float64(16.0)]} blocked={}
+      neg: passes-through={} blocked={}
+  round  4.49 len 17.5 c=[21.0, -201.0, 67.0] ax=[0.0, 0.0, -1.0]
+      pos: passes-through={'LD11_caster_base_front': [np.float64(11.0), np.float64(16.0)]} blocked={}
+      neg: passes-through={} blocked={}
+  round  4.49 len 10.0 c=[44.0, -210.0, 70.7] ax=[0.0, 0.0, -1.0]
+      pos: passes-through={} blocked={}
+      neg: passes-through={} blocked={}
+  round  4.49 len 10.0 c=[64.0, -27.0, 70.7] ax=[0.0, 0.0, -1.0]
+      pos: passes-through={'LD05_motor_mount_R': [np.float64(14.7), np.float64(20.7)], 'LD02_deck': [np.float64(4.7), np.float64(14.7)]} blocked={}
+      neg: passes-through={} blocked={}
+  round  4.49 len 10.0 c=[78.0, -27.0, 70.7] ax=[0.0, 0.0, -1.0]
+      pos: passes-through={'LD02_deck': [np.float64(4.7), np.float64(14.7)], 'LD05_motor_mount_R': [np.float64(14.7), np.float64(56.2)]} blocked={}
+      neg: passes-through={} blocked={}
+  round  4.49 len 10.0 c=[88.0, -210.0, 70.7] ax=[0.0, 0.0, -1.0]
+      pos: passes-through={} blocked={}
+      neg: passes-through={} blocked={}
+  round  4.49 len 10.0 c=[121.7, -24.0, 70.8] ax=[0.0, 0.0, -1.0]
+      pos: passes-through={'LD06_block_inner_R': [np.float64(14.8), np.float64(20.8)], 'LD02_deck': [np.float64(4.8), np.float64(14.8)]} blocked={}
+      neg: passes-through={'PB19-F_rod_foot_R': [np.float64(5.2), np.float64(11.2)]} blocked={}
+  round  4.49 len 10.0 c=[132.0, -210.0, 70.7] ax=[0.0, 0.0, -1.0]
+      pos: passes-through={} blocked={}
+      neg: passes-through={} blocked={'col1F_front_R': [np.float64(5.3), np.float64(5.3)]}
+  round  4.49 len 10.0 c=[147.2, -24.0, 70.8] ax=[0.0, 0.0, -1.0]
+      pos: passes-through={'LD02_deck': [np.float64(4.8), np.float64(14.8)], 'LD06_block_outer_R': [np.float64(14.8), np.float64(20.8)]} blocked={}
+      neg: passes-through={'PB19-F_rod_foot_R': [np.float64(5.2), np.float64(11.2)]} blocked={}
+  round  4.49 len 10.0 c=[150.0, -199.0, 70.7] ax=[0.0, 0.0, -1.0]
+      pos: passes-through={} blocked={}
+      neg: passes-through={} blocked={'col1F_front_R': [np.float64(5.3), np.float64(5.3)]}
+  round  4.49 len 10.0 c=[150.0, -155.0, 70.7] ax=[0.0, 0.0, -1.0]
+      pos: passes-through={} blocked={}
+      neg: passes-through={} blocked={}
+  round  4.49 len 10.0 c=[150.0, -111.0, 70.8] ax=[0.0, 0.0, -1.0]
+      pos: passes-through={} blocked={}
+      neg: passes-through={} blocked={}
+  round  4.49 len 10.0 c=[150.0, -67.0, 70.8] ax=[0.0, 0.0, -1.0]
+      pos: passes-through={} blocked={}
+      neg: passes-through={} blocked={}
+== PB19-F_rod_foot_L  (PB19-F_Rod_Foot_L.stl) rms=0.0000 mir=False
+  round  3.25 len  1.5 c=[-134.0, -41.0, 101.0] ax=[-0.0, 1.0, -0.0]
+      pos: passes-through={} blocked={'steel_rod_L': [np.float64(10.4), np.float64(21.8)]}
+      neg: passes-through={} blocked={}
+  round  3.25 len  1.5 c=[-134.0, -39.5, 101.4] ax=[-0.0, 1.0, -0.0]
+      pos: passes-through={} blocked={'steel_rod_L': [np.float64(8.8), np.float64(20.1)]}
+      neg: passes-through={} blocked={}
+  round  3.25 len  1.5 c=[-134.0, -38.0, 101.9] ax=[-0.0, 1.0, -0.0]
+      pos: passes-through={} blocked={'steel_rod_L': [np.float64(7.2), np.float64(18.5)]}
+      neg: passes-through={} blocked={}
+  round  3.25 len  1.5 c=[-134.0, -33.0, 103.4] ax=[-0.0, 1.0, -0.0]
+      pos: passes-through={} blocked={'steel_rod_L': [np.float64(1.7), np.float64(13.0)]}
+      neg: passes-through={} blocked={}
+  round  3.25 len  1.0 c=[-134.0, -31.8, 103.9] ax=[-0.0, 1.0, -0.0]
+      pos: passes-through={} blocked={'steel_rod_L': [np.float64(0.3), np.float64(11.6)]}
+      neg: passes-through={'steel_rod_L': [np.float64(0.4), np.float64(0.4)]} blocked={}
+  round  4.49 len  6.0 c=[-147.2, -24.0, 79.3] ax=[-0.0, 0.0, 1.0]
+      pos: passes-through={} blocked={}
+      neg: passes-through={'LD21L_front_ext': [np.float64(3.3), np.float64(13.3)], 'LD01_deck': [np.float64(13.3), np.float64(23.3)], 'LD06_block_outer_L': [np.float64(23.3), np.float64(29.3)]} blocked={}
+  round  4.49 len  6.0 c=[-121.7, -24.0, 79.3] ax=[-0.0, 0.0, 1.0]
+      pos: passes-through={} blocked={}
+      neg: passes-through={'LD21L_front_ext': [np.float64(3.3), np.float64(13.3)], 'LD01_deck': [np.float64(13.3), np.float64(23.3)], 'LD06_block_inner_L': [np.float64(23.3), np.float64(29.3)]} blocked={}
+== PB19-F_rod_foot_R  (PB19-F_Rod_Foot_R.stl) rms=0.0000 mir=False
+  round  3.25 len  1.5 c=[134.0, -41.0, 101.0] ax=[0.0, 1.0, -0.0]
+      pos: passes-through={} blocked={'steel_rod_R': [np.float64(10.4), np.float64(21.8)]}
+      neg: passes-through={} blocked={}
+  round  3.25 len  1.5 c=[134.0, -39.5, 101.4] ax=[0.0, 1.0, -0.0]
+      pos: passes-through={} blocked={'steel_rod_R': [np.float64(8.8), np.float64(20.1)]}
+      neg: passes-through={} blocked={}
+  round  3.25 len  1.5 c=[134.0, -38.0, 101.9] ax=[0.0, 1.0, -0.0]
+      pos: passes-through={} blocked={'steel_rod_R': [np.float64(7.2), np.float64(18.5)]}
+      neg: passes-through={} blocked={}
+  round  3.25 len  1.5 c=[134.0, -33.0, 103.4] ax=[0.0, 1.0, -0.0]
+      pos: passes-through={} blocked={'steel_rod_R': [np.float64(1.7), np.float64(13.0)]}
+      neg: passes-through={} blocked={}
+  round  3.25 len  1.0 c=[134.0, -31.8, 103.9] ax=[0.0, 1.0, -0.0]
+      pos: passes-through={} blocked={'steel_rod_R': [np.float64(0.3), np.float64(11.6)]}
+      neg: passes-through={'steel_rod_R': [np.float64(0.4), np.float64(0.4)]} blocked={}
+  round  4.49 len  6.0 c=[121.7, -24.0, 79.3] ax=[0.0, 0.0, 1.0]
+      pos: passes-through={} blocked={}
+      neg: passes-through={'LD06_block_inner_R': [np.float64(23.3), np.float64(29.3)], 'LD21R_front_ext': [np.float64(3.3), np.float64(13.3)], 'LD02_deck': [np.float64(13.3), np.float64(23.3)]} blocked={}
+  round  4.49 len  6.0 c=[147.2, -24.0, 79.3] ax=[0.0, 0.0, 1.0]
+      pos: passes-through={} blocked={}
+      neg: passes-through={'LD06_block_outer_R': [np.float64(23.3), np.float64(29.3)], 'LD02_deck': [np.float64(13.2), np.float64(23.3)], 'LD21R_front_ext': [np.float64(3.2), np.float64(13.3)]} blocked={}
+== PB19-T_rod_saddle_L  (PB19-T_Rod_Saddle_L.stl) rms=0.0000 mir=False
+  hex    7.30 len  3.5 c=[-124.0, -168.7, 591.9] ax=[0.0, -0.979, 0.204]
+  hex    7.30 len  3.5 c=[-144.0, -168.7, 591.9] ax=[0.0, -0.979, 0.204]
+  round  4.49 len  4.5 c=[-124.0, -172.7, 592.7] ax=[0.0, -0.979, 0.204]
+      pos: passes-through={'PB20-P_printer_shelf': [np.float64(2.4), np.float64(25.7)]} blocked={'front_wall_slant': [np.float64(19.1), np.float64(22.1)]}
+      neg: passes-through={} blocked={}
+  round  4.49 len  4.5 c=[-144.0, -172.7, 592.7] ax=[0.0, -0.979, 0.204]
+      pos: passes-through={'PB20-P_printer_shelf': [np.float64(2.4), np.float64(25.7)]} blocked={'front_wall_slant': [np.float64(19.1), np.float64(22.1)]}
+      neg: passes-through={} blocked={}
+  round  4.49 len  4.0 c=[-124.0, -183.2, 594.9] ax=[0.0, -0.979, 0.204]
+      pos: passes-through={'PB20-P_printer_shelf': [np.float64(7.2), np.float64(15.0)]} blocked={'front_wall_slant': [np.float64(8.4), np.float64(11.4)]}
+      neg: passes-through={'PB20-P_printer_shelf': [np.float64(2.3), np.float64(8.3)]} blocked={}
+  round  4.49 len  4.0 c=[-144.0, -183.2, 594.9] ax=[0.0, -0.979, 0.204]
+      pos: passes-through={'PB20-P_printer_shelf': [np.float64(7.2), np.float64(15.0)]} blocked={'front_wall_slant': [np.float64(8.4), np.float64(11.4)]}
+      neg: passes-through={'PB20-P_printer_shelf': [np.float64(2.3), np.float64(8.3)]} blocked={}
+== PB19-T_rod_saddle_R  (PB19-T_Rod_Saddle_R.stl) rms=0.0000 mir=False
+  hex    7.30 len  3.5 c=[144.0, -168.7, 591.9] ax=[-0.0, -0.979, 0.204]
+  hex    7.30 len  3.5 c=[124.0, -168.7, 591.9] ax=[-0.0, -0.979, 0.204]
+  round  4.49 len  4.5 c=[144.0, -172.7, 592.7] ax=[-0.0, -0.979, 0.204]
+      pos: passes-through={'PB20-M_monitor_cradle': [np.float64(2.4), np.float64(8.4)]} blocked={}
+      neg: passes-through={} blocked={}
+  round  4.49 len  4.5 c=[124.0, -172.7, 592.7] ax=[-0.0, -0.979, 0.204]
+      pos: passes-through={'PB20-M_monitor_cradle': [np.float64(2.4), np.float64(8.4)]} blocked={}
+      neg: passes-through={} blocked={}
+  round  4.49 len  4.0 c=[144.0, -183.2, 594.9] ax=[-0.0, -0.979, 0.204]
+      pos: passes-through={} blocked={}
+      neg: passes-through={'PB20-M_monitor_cradle': [np.float64(2.3), np.float64(8.3)]} blocked={}
+  round  4.49 len  4.0 c=[124.0, -183.2, 594.9] ax=[-0.0, -0.979, 0.204]
+      pos: passes-through={} blocked={}
+      neg: passes-through={'PB20-M_monitor_cradle': [np.float64(2.3), np.float64(8.3)]} blocked={}
+== PB20-M_monitor_cradle  (PB20-M_Monitor_Cradle_Portrait.stl) rms=0.0000 mir=False
+  round  4.49 len  6.0 c=[144.0, -178.2, 593.8] ax=[-0.0, -0.979, 0.204]
+      pos: passes-through={'PB19-T_rod_saddle_R': [np.float64(2.7), np.float64(6.8)]} blocked={}
+      neg: passes-through={'PB19-T_rod_saddle_R': [np.float64(3.7), np.float64(11.8)]} blocked={}
+  round  4.49 len  6.0 c=[124.0, -178.2, 593.8] ax=[-0.0, -0.979, 0.204]
+      pos: passes-through={'PB19-T_rod_saddle_R': [np.float64(2.7), np.float64(6.8)]} blocked={}
+      neg: passes-through={'PB19-T_rod_saddle_R': [np.float64(3.7), np.float64(11.8)]} blocked={}
+  round  4.49 len  6.0 c=[100.0, -133.9, 806.8] ax=[-0.0, -0.979, 0.204]
+      pos: passes-through={} blocked={'monitor': [np.float64(2.7), np.float64(12.8)]}
+      neg: passes-through={} blocked={}
+  round  4.49 len  6.0 c=[81.0, -137.7, 788.2] ax=[-0.0, -0.979, 0.204]
+      pos: passes-through={} blocked={'monitor': [np.float64(2.7), np.float64(12.8)]}
+      neg: passes-through={} blocked={}
+  round  4.49 len  6.0 c=[81.0, -153.0, 714.7] ax=[-0.0, -0.979, 0.204]
+      pos: passes-through={} blocked={'monitor': [np.float64(2.7), np.float64(12.8)]}
+      neg: passes-through={} blocked={}
+  round  4.49 len  6.0 c=[6.0, -137.7, 788.2] ax=[-0.0, -0.979, 0.204]
+      pos: passes-through={} blocked={'monitor': [np.float64(2.7), np.float64(12.8)]}
+      neg: passes-through={} blocked={}
+  round  4.49 len  6.0 c=[6.0, -153.0, 714.7] ax=[-0.0, -0.979, 0.204]
+      pos: passes-through={} blocked={'monitor': [np.float64(2.7), np.float64(12.8)]}
+      neg: passes-through={} blocked={}
+  round  4.49 len  6.0 c=[0.0, -133.9, 806.8] ax=[-0.0, -0.979, 0.204]
+      pos: passes-through={} blocked={'monitor': [np.float64(2.7), np.float64(12.8)]}
+      neg: passes-through={} blocked={}
+  round  4.49 len  6.0 c=[-42.0, -178.5, 592.4] ax=[-0.0, -0.979, 0.204]
+      pos: passes-through={} blocked={}
+      neg: passes-through={'PB18-W_washer_strip_(joint)': [np.float64(3.2), np.float64(5.7)]} blocked={}
+== PB20-P_printer_shelf  (PB20-P_Printer_Shelf.stl) rms=0.0000 mir=False
+  round  4.53 len  2.0 c=[-124.0, -176.7, 593.3] ax=[0.0, -1.0, -0.0]
+      pos: passes-through={} blocked={'PB19-T_rod_saddle_L': [np.float64(4.7), np.float64(8.9)], 'front_wall_slant': [np.float64(14.9), np.float64(18.8)]}
+      neg: passes-through={} blocked={'PB19-T_rod_saddle_L': [np.float64(2.9), np.float64(7.3)]}
+  round  4.53 len  2.0 c=[-144.0, -176.7, 593.3] ax=[0.0, -1.0, -0.0]
+      pos: passes-through={} blocked={'PB19-T_rod_saddle_L': [np.float64(4.7), np.float64(8.9)], 'front_wall_slant': [np.float64(14.9), np.float64(18.8)]}
+      neg: passes-through={} blocked={'PB19-T_rod_saddle_L': [np.float64(2.9), np.float64(7.3)]}
+  round  4.53 len  2.0 c=[-86.0, -177.2, 591.9] ax=[0.0, -1.0, -0.0]
+      pos: passes-through={} blocked={'front_wall_slant': [np.float64(14.7), np.float64(18.6)]}
+      neg: passes-through={} blocked={'PB18-W_washer_strip_(joint)': [np.float64(2.9), np.float64(4.8)]}
+  round  4.53 len  2.0 c=[-124.0, -178.7, 593.7] ax=[0.0, -1.0, -0.0]
+      pos: passes-through={} blocked={'PB19-T_rod_saddle_L': [np.float64(2.6), np.float64(6.8)], 'front_wall_slant': [np.float64(12.8), np.float64(16.7)]}
+      neg: passes-through={} blocked={'PB19-T_rod_saddle_L': [np.float64(4.6), np.float64(12.9)]}
+  round  4.53 len  2.0 c=[-144.0, -178.7, 593.7] ax=[0.0, -1.0, -0.0]
+      pos: passes-through={} blocked={'PB19-T_rod_saddle_L': [np.float64(2.6), np.float64(6.8)], 'front_wall_slant': [np.float64(12.8), np.float64(16.7)]}
+      neg: passes-through={} blocked={'PB19-T_rod_saddle_L': [np.float64(4.6), np.float64(12.9)]}
+  round  4.53 len  2.0 c=[-86.0, -179.2, 592.3] ax=[0.0, -1.0, -0.0]
+      pos: passes-through={} blocked={'front_wall_slant': [np.float64(12.6), np.float64(16.5)]}
+      neg: passes-through={} blocked={'PB18-W_washer_strip_(joint)': [np.float64(4.3), np.float64(6.9)]}
+  round  4.53 len  1.0 c=[-124.0, -180.2, 594.2] ax=[0.0, -1.0, -0.0]
+      pos: passes-through={} blocked={'PB19-T_rod_saddle_L': [np.float64(1.4), np.float64(5.2)], 'front_wall_slant': [np.float64(11.3), np.float64(15.1)]}
+      neg: passes-through={} blocked={'PB19-T_rod_saddle_L': [np.float64(6.2), np.float64(14.5)]}
+  round  4.53 len  1.0 c=[-144.0, -180.2, 594.2] ax=[0.0, -1.0, -0.0]
+      pos: passes-through={} blocked={'PB19-T_rod_saddle_L': [np.float64(1.4), np.float64(5.2)], 'front_wall_slant': [np.float64(11.3), np.float64(15.1)]}
+      neg: passes-through={} blocked={'PB19-T_rod_saddle_L': [np.float64(6.2), np.float64(14.5)]}
+  round  4.53 len  1.0 c=[-86.0, -180.7, 592.7] ax=[0.0, -1.0, -0.0]
+      pos: passes-through={} blocked={'front_wall_slant': [np.float64(11.1), np.float64(14.9)]}
+      neg: passes-through={} blocked={'PB18-W_washer_strip_(joint)': [np.float64(5.9), np.float64(8.5)]}
+  round  4.47 len  5.0 c=[-142.0, -120.0, 602.8] ax=[-0.0, 0.0, -1.0]
+      pos: passes-through={} blocked={}
+      neg: passes-through={} blocked={'printer_S1': [np.float64(3.2), np.float64(47.2)]}
+  round  4.47 len  5.0 c=[-78.0, -120.0, 602.7] ax=[-0.0, 0.0, -1.0]
+      pos: passes-through={} blocked={}
+      neg: passes-through={} blocked={'printer_S1': [np.float64(3.3), np.float64(47.3)]}
+== LD17b_BTS_stand_L  (LD17b_rev2_BTS7960_Stand_x2.stl) rms=0.0000 mir=False
+  round  4.49 len  1.5 c=[-98.0, 205.0, 67.0] ax=[0.0, 0.0, 1.0]
+      pos: passes-through={} blocked={'BTS7960_board_L': [np.float64(7.5), np.float64(52.0)]}
+      neg: passes-through={'LD03_deck': [np.float64(1.0), np.float64(11.0)]} blocked={}
+  round  4.49 len  1.5 c=[-138.0, 205.0, 67.0] ax=[0.0, 0.0, 1.0]
+      pos: passes-through={} blocked={'BTS7960_board_L': [np.float64(7.5), np.float64(52.0)]}
+      neg: passes-through={'LD03_deck': [np.float64(1.0), np.float64(11.0)]} blocked={}
+  hex    7.30 len  1.5 c=[-98.0, 205.0, 68.5] ax=[0.0, 0.0, 1.0]
+  hex    7.30 len  1.5 c=[-138.0, 205.0, 68.5] ax=[0.0, 0.0, 1.0]
+  hex    7.30 len  1.0 c=[-98.0, 205.0, 70.7] ax=[0.0, 0.0, 1.0]
+  hex    7.30 len  1.0 c=[-138.0, 205.0, 70.7] ax=[0.0, 0.0, 1.0]
+  round  2.49 len 28.0 c=[-98.0, 185.0, 89.2] ax=[0.0, 0.0, 1.0]
+      pos: passes-through={} blocked={'BTS7960_board_L': [np.float64(13.8), np.float64(15.3)]}
+      neg: passes-through={} blocked={'LD03_deck': [np.float64(33.2), np.float64(33.2)]}
+  round  2.49 len 28.0 c=[-98.0, 225.0, 89.2] ax=[0.0, 0.0, 1.0]
+      pos: passes-through={} blocked={'BTS7960_board_L': [np.float64(13.8), np.float64(15.3)]}
+      neg: passes-through={} blocked={'LD03_deck': [np.float64(23.2), np.float64(33.2)]}
+  round  2.49 len 28.0 c=[-138.0, 185.0, 89.2] ax=[0.0, 0.0, 1.0]
+      pos: passes-through={} blocked={'BTS7960_board_L': [np.float64(13.8), np.float64(15.3)]}
+      neg: passes-through={} blocked={'LD03_deck': [np.float64(23.2), np.float64(33.2)]}
+  round  2.49 len 28.0 c=[-138.0, 225.0, 89.2] ax=[0.0, 0.0, 1.0]
+      pos: passes-through={} blocked={'BTS7960_board_L': [np.float64(13.8), np.float64(15.3)]}
+      neg: passes-through={} blocked={'LD03_deck': [np.float64(33.2), np.float64(33.2)]}
+== LD17b_BTS_stand_R  (LD17b_rev2_BTS7960_Stand_x2.stl) rms=0.0000 mir=False
+  round  4.49 len  1.5 c=[138.0, 205.0, 67.0] ax=[-0.0, 0.0, 1.0]
+      pos: passes-through={} blocked={'BTS7960_board_R': [np.float64(7.5), np.float64(52.0)]}
+      neg: passes-through={'LD04_deck': [np.float64(1.0), np.float64(11.0)]} blocked={}
+  round  4.49 len  1.5 c=[98.0, 205.0, 67.0] ax=[-0.0, 0.0, 1.0]
+      pos: passes-through={} blocked={'BTS7960_board_R': [np.float64(7.5), np.float64(52.0)]}
+      neg: passes-through={'LD04_deck': [np.float64(1.0), np.float64(11.0)]} blocked={}
+  hex    7.30 len  1.5 c=[138.0, 205.0, 68.5] ax=[-0.0, 0.0, 1.0]
+  hex    7.30 len  1.5 c=[98.0, 205.0, 68.5] ax=[-0.0, 0.0, 1.0]
+  hex    7.30 len  1.0 c=[138.0, 205.0, 70.7] ax=[-0.0, 0.0, 1.0]
+  hex    7.30 len  1.0 c=[98.0, 205.0, 70.7] ax=[-0.0, 0.0, 1.0]
+  round  2.49 len 28.0 c=[138.0, 185.0, 89.2] ax=[-0.0, 0.0, 1.0]
+      pos: passes-through={} blocked={'BTS7960_board_R': [np.float64(13.8), np.float64(15.3)]}
+      neg: passes-through={} blocked={'LD04_deck': [np.float64(23.2), np.float64(33.2)]}
+  round  2.49 len 28.0 c=[138.0, 225.0, 89.2] ax=[-0.0, 0.0, 1.0]
+      pos: passes-through={} blocked={'BTS7960_board_R': [np.float64(13.8), np.float64(15.3)]}
+      neg: passes-through={} blocked={'LD04_deck': [np.float64(23.2), np.float64(33.2)]}
+  round  2.49 len 28.0 c=[98.0, 185.0, 89.2] ax=[-0.0, 0.0, 1.0]
+      pos: passes-through={} blocked={'BTS7960_board_R': [np.float64(13.8), np.float64(15.3)]}
+      neg: passes-through={} blocked={'LD04_deck': [np.float64(23.2), np.float64(33.2)]}
+  round  2.49 len 28.0 c=[98.0, 225.0, 89.2] ax=[-0.0, 0.0, 1.0]
+      pos: passes-through={} blocked={'BTS7960_board_R': [np.float64(13.8), np.float64(15.3)]}
+      neg: passes-through={} blocked={'LD04_deck': [np.float64(23.2), np.float64(33.2)]}
+== LD20A_shaft_L  (LD20A_Drive_Shaft_D6.stl) rms=0.0000 mir=True
+  round  3.29 len  2.5 c=[-92.3, -0.0, 38.0] ax=[0.0, -0.0, -1.0]
+      pos: passes-through={} blocked={}
+      neg: passes-through={} blocked={'LD01_deck': [np.float64(18.0), np.float64(28.0)]}
+  round  3.29 len  2.5 c=[-92.3, -0.0, 32.5] ax=[0.0, -0.0, -1.0]
+      pos: passes-through={} blocked={}
+      neg: passes-through={} blocked={'LD01_deck': [np.float64(23.5), np.float64(33.5)]}
+  round  3.29 len  9.0 c=[-158.0, 0.2, 42.5] ax=[-0.0, 1.0, -0.0]
+      pos: passes-through={'LD20B_hub_L': [np.float64(2.7), np.float64(8.8)]} blocked={'side_wall_L': [np.float64(11.7), np.float64(11.8)]}
+      neg: passes-through={'LD20B_hub_L': [np.float64(3.2), np.float64(9.2)]} blocked={'side_wall_L': [np.float64(12.2), np.float64(12.3)]}
+  round  3.29 len  2.5 c=[-92.3, 4.0, 42.5] ax=[-0.0, 1.0, -0.0]
+      pos: passes-through={} blocked={}
+      neg: passes-through={} blocked={}
+  round  3.29 len  3.0 c=[-92.3, 9.8, 42.5] ax=[-0.0, 1.0, -0.0]
+      pos: passes-through={} blocked={}
+      neg: passes-through={} blocked={}
+  round  6.18 len  1.5 c=[-90.3, 0.0, 42.5] ax=[-1.0, -0.0, -0.0]
+      pos: passes-through={} blocked={'LD20B_hub_L': [np.float64(74.2), np.float64(79.7)]}
+      neg: passes-through={} blocked={'motor_L': [np.float64(8.3), np.float64(65.3)]}
+  round  6.18 len  9.0 c=[-98.6, -0.1, 42.5] ax=[-1.0, -0.0, -0.0]
+      pos: passes-through={} blocked={'wheel_L': [np.float64(72.4), np.float64(72.4)], 'LD20B_hub_L': [np.float64(65.9), np.float64(71.4)]}
+      neg: passes-through={} blocked={'motor_L': [np.float64(16.6), np.float64(73.6)]}
+== LD20B_hub_L  (LD20B_Wheel_Hub_Hex12.stl) rms=0.0000 mir=True
+  hex    5.80 len  1.5 c=[-158.0, -7.5, 42.5] ax=[-0.0, 1.0, -0.0]
+  round  3.29 len  2.5 c=[-158.0, -5.5, 42.5] ax=[-0.0, 1.0, -0.0]
+      pos: passes-through={'LD20A_shaft_L': [np.float64(1.0), np.float64(10.0)]} blocked={'side_wall_L': [np.float64(17.5), np.float64(17.5)]}
+      neg: passes-through={} blocked={'side_wall_L': [np.float64(6.5), np.float64(6.5)]}
+  round  3.29 len  2.5 c=[-158.0, 6.0, 42.5] ax=[-0.0, 1.0, -0.0]
+      pos: passes-through={} blocked={'side_wall_L': [np.float64(6.0), np.float64(6.0)]}
+      neg: passes-through={'LD20A_shaft_L': [np.float64(1.5), np.float64(10.5)]} blocked={'side_wall_L': [np.float64(18.0), np.float64(18.0)]}
+  round  6.38 len  1.5 c=[-158.0, 8.0, 42.5] ax=[-0.0, 1.0, -0.0]
+      pos: passes-through={'LD06_block_outer_L': [np.float64(4.2), np.float64(8.0)]} blocked={'side_wall_L': [np.float64(4.0), np.float64(4.0)]}
+      neg: passes-through={'LD06_block_outer_L': [np.float64(20.2), np.float64(24.0)]} blocked={'LD20A_shaft_L': [np.float64(3.5), np.float64(12.5)], 'side_wall_L': [np.float64(20.0), np.float64(20.0)]}
+  hex    9.25 len  4.0 c=[-154.7, 0.0, 42.5] ax=[-1.0, -0.0, -0.0]
+  hex    9.25 len  2.5 c=[-161.0, 0.0, 42.5] ax=[-1.0, -0.0, -0.0]
+  hex    9.25 len  2.0 c=[-163.7, 0.0, 42.5] ax=[-1.0, -0.0, -0.0]
+  round  4.39 len 19.5 c=[-183.5, -0.0, 42.5] ax=[-1.0, -0.0, -0.0]
+      pos: passes-through={} blocked={'wheel_L': [np.float64(25.5), np.float64(25.5)]}
+      neg: passes-through={} blocked={'wheel_L': [np.float64(12.5), np.float64(12.5)], 'LD20A_shaft_L': [np.float64(19.5), np.float64(27.1)]}
+== LD20A_shaft_R  (LD20A_Drive_Shaft_D6.stl) rms=0.0000 mir=False
+  round  3.29 len  2.5 c=[92.3, -0.0, 38.0] ax=[-0.0, -0.0, -1.0]
+      pos: passes-through={} blocked={}
+      neg: passes-through={} blocked={'LD02_deck': [np.float64(18.0), np.float64(28.0)]}
+  round  3.29 len  2.5 c=[92.3, -0.0, 32.5] ax=[-0.0, -0.0, -1.0]
+      pos: passes-through={} blocked={}
+      neg: passes-through={} blocked={'LD02_deck': [np.float64(23.5), np.float64(33.5)]}
+  round  3.29 len  9.0 c=[158.0, 0.2, 42.5] ax=[0.0, 1.0, -0.0]
+      pos: passes-through={'LD20B_hub_R': [np.float64(2.7), np.float64(8.8)]} blocked={'side_wall_R': [np.float64(11.7), np.float64(11.8)]}
+      neg: passes-through={'LD20B_hub_R': [np.float64(3.2), np.float64(9.2)]} blocked={'side_wall_R': [np.float64(12.2), np.float64(12.3)]}
+  round  3.29 len  2.5 c=[92.3, 4.0, 42.5] ax=[0.0, 1.0, -0.0]
+      pos: passes-through={} blocked={}
+      neg: passes-through={} blocked={}
+  round  3.29 len  3.0 c=[92.3, 9.8, 42.5] ax=[0.0, 1.0, -0.0]
+      pos: passes-through={} blocked={}
+      neg: passes-through={} blocked={}
+  round  6.18 len  1.5 c=[90.3, 0.0, 42.5] ax=[1.0, -0.0, -0.0]
+      pos: passes-through={} blocked={'LD20B_hub_R': [np.float64(74.2), np.float64(79.7)]}
+      neg: passes-through={} blocked={'motor_R': [np.float64(8.3), np.float64(65.3)]}
+  round  6.18 len  9.0 c=[98.6, -0.1, 42.5] ax=[1.0, -0.0, -0.0]
+      pos: passes-through={} blocked={'wheel_R': [np.float64(72.4), np.float64(72.4)], 'LD20B_hub_R': [np.float64(65.9), np.float64(71.4)]}
+      neg: passes-through={} blocked={'motor_R': [np.float64(16.6), np.float64(73.6)]}
+== LD20B_hub_R  (LD20B_Wheel_Hub_Hex12.stl) rms=0.0012 mir=False
+  hex    5.80 len  1.5 c=[158.0, -7.5, 42.5] ax=[0.0, 1.0, 0.0]
+  round  3.29 len  2.5 c=[158.0, -5.5, 42.5] ax=[0.0, 1.0, 0.0]
+      pos: passes-through={'LD20A_shaft_R': [np.float64(1.0), np.float64(10.0)]} blocked={'side_wall_R': [np.float64(17.5), np.float64(17.5)]}
+      neg: passes-through={} blocked={'side_wall_R': [np.float64(6.5), np.float64(6.5)]}
+  round  3.29 len  2.5 c=[158.0, 6.0, 42.5] ax=[0.0, 1.0, 0.0]
+      pos: passes-through={} blocked={'side_wall_R': [np.float64(6.0), np.float64(6.0)]}
+      neg: passes-through={'LD20A_shaft_R': [np.float64(1.5), np.float64(10.5)]} blocked={'side_wall_R': [np.float64(18.0), np.float64(18.0)]}
+  round  6.38 len  1.5 c=[158.0, 8.0, 42.5] ax=[0.0, 1.0, 0.0]
+      pos: passes-through={'LD06_block_outer_R': [np.float64(4.2), np.float64(8.0)]} blocked={'side_wall_R': [np.float64(4.0), np.float64(4.0)]}
+      neg: passes-through={'LD06_block_outer_R': [np.float64(20.2), np.float64(24.0)]} blocked={'LD20A_shaft_R': [np.float64(3.5), np.float64(12.5)], 'side_wall_R': [np.float64(20.0), np.float64(20.0)]}
+  hex    9.25 len  4.0 c=[154.8, -0.0, 42.5] ax=[1.0, -0.0, -0.0]
+  hex    9.25 len  2.5 c=[161.0, -0.0, 42.5] ax=[1.0, -0.0, -0.0]
+  hex    9.25 len  2.0 c=[163.8, -0.0, 42.5] ax=[1.0, -0.0, -0.0]
+  round  4.39 len 19.5 c=[183.5, -0.0, 42.5] ax=[1.0, -0.0, -0.0]
+      pos: passes-through={} blocked={'wheel_R': [np.float64(25.5), np.float64(25.5)]}
+      neg: passes-through={} blocked={'LD20A_shaft_R': [np.float64(19.5), np.float64(27.1)], 'wheel_R': [np.float64(12.5), np.float64(12.5)]}
+Traceback (most recent call last):
+  File "/tmp/r23/work/hc_probe.py", line 113, in <module>
+    json.dump(report, open('/tmp/r23/holes/probe.json', 'w'), indent=1)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/json/__init__.py", line 181, in dump
+    for chunk in iterable:
+                 ^^^^^^^^
+  File "/usr/local/lib/python3.13/json/encoder.py", line 435, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/usr/local/lib/python3.13/json/encoder.py", line 409, in _iterencode_dict
+    yield from chunks
+  File "/usr/local/lib/python3.13/json/encoder.py", line 409, in _iterencode_dict
+    yield from chunks
+  File "/usr/local/lib/python3.13/json/encoder.py", line 442, in _iterencode
+    o = _default(o)
+  File "/usr/local/lib/python3.13/json/encoder.py", line 182, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+                    f'is not JSON serializable')
+TypeError: Object of type bool is not JSON serializable

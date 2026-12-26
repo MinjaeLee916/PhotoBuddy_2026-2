@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>PhotoBuddy R22.3</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body data-token="{{ csrf }}" data-shots="{{ shots }}" data-first-countdown="{{ first_countdown }}" data-countdown="{{ countdown }}" data-settle="{{ timing.settle_s }}" data-wait-limit="{{ timing.wait_limit_s }}" data-max-reframes="{{ timing.max_reframes_per_shot }}" data-review="{{ timing.review_s }}" data-max-retakes="{{ timing.max_retakes_per_shot }}">
+
+  <!-- 1. 시작 화면 -->
+  <section id="screen-home" class="screen active">
+    <h1 class="logo">PhotoBuddy</h1>
+    <p class="sub">풍경과 함께 네컷 사진을 찍어보세요</p>
+    <button class="big" id="btn-start">촬영 시작</button>
+    <p class="debug" id="debug"></p>
+  </section>
+
+  <!-- 1-1. 촬영 동의 -->
+  <section id="screen-consent" class="screen">
+    <h2>촬영 전에 확인해 주세요</h2>
+    <ul class="consent">
+      <li>카메라가 얼굴 위치를 분석해 구도를 맞추고, 필요하면 카메라 방향이 움직입니다.</li>
+      <li>찍은 사진은 이 기기에 저장되고 QR로 받을 수 있어요. 오래된 사진부터 자동으로 지워집니다.</li>
+      <li>얼굴 분석 결과는 구도 판단에만 쓰고 따로 저장하지 않습니다.</li>
+    </ul>
+    <div class="row">
+      <button class="ghost" data-go="home">취소</button>
+      <button class="big" id="btn-consent">동의하고 시작</button>
+    </div>
+  </section>
+
+  <!-- 2. 촬영 모드 + 프레임 선택 -->
+  <section id="screen-layout" class="screen">
+    <h2>촬영 모드와 프레임을 골라주세요</h2>
+    <div class="options" id="mode-options">
+      {% for key, label in modes.items() %}
+      <button class="option {% if loop.first %}selected{% endif %}" data-mode="{{ key }}">{{ label }}</button>
+      {% endfor %}
+    </div>
+    <div class="options" id="layout-options">
+      {% for key, l in layouts.items() %}
+      <button class="option {% if loop.first %}selected{% endif %}" data-layout="{{ key }}">
+        <span class="mini mini-{{ key }}">{% for _ in range(4) %}<i></i>{% endfor %}</span>
+        {{ l.label }}
+      </button>
+      {% endfor %}
+    </div>
+    <div class="options" id="color-options">
+      {% for key, c in colors.items() %}
+      <button class="swatch {% if loop.first %}selected{% endif %}" data-color="{{ key }}"
+              style="background: rgb{{ c.bg }}; color: rgb{{ c.text }}">{{ c.label }}</button>
+      {% endfor %}
+    </div>
+    <div class="row">
+      <button class="ghost" data-go="consent">뒤로</button>
+      <button class="big" id="btn-shoot">이걸로 찍기</button>
+    </div>
+  </section>
+
+  <!-- 3. 촬영 -->
+  <section id="screen-shoot" class="screen">
+    <div class="preview-wrap">
+      <img id="live" class="mirror" alt="미리보기">
+      <p id="camera-health" role="status" style="position:absolute;bottom:0;background:#000;color:#fff"></p>
+      <div id="framing-badge" class="framing-badge"></div>
+      <div id="countdown"></div>
+      <div id="flash"></div>
+      <div id="shot-count"></div>
+      <div id="review" class="review" hidden>
+        <img id="review-img" alt="방금 찍은 사진">
+        <div class="row">
+          <button class="ghost" id="btn-retake">다시 찍기</button>
+          <button class="big" id="btn-accept">좋아요 <span id="review-left"></span></button>
+        </div>
+      </div>
+    </div>
+    <div id="thumbs"></div><button id="btn-cancel">촬영 취소</button>
+  </section>
+
+  <!-- 4. 합성 중 -->
+  <section id="screen-processing" class="screen">
+    <div class="spinner"></div>
+    <h2>사진을 만들고 있어요</h2>
+  </section>
+
+  <!-- 5. 결과 + QR + 58mm 영수증 인쇄 -->
+  <section id="screen-result" class="screen">
+    <div class="result">
+      <img id="final" alt="완성 사진">
+      <div class="qr-box">
+        <img id="qr" alt="QR 코드">
+        <p>휴대폰 카메라로 QR을 찍으면<br>컬러 사진을 받을 수 있어요</p>
+        <p class="hint">같은 와이파이에 연결돼 있어야 해요</p>
+        <button class="print-btn" id="btn-print">영수증 사진 인쇄 (58mm)</button>
+        <p id="print-status" class="print-status"></p>
+        <button class="big" data-go="home">처음으로 <span id="auto-home"></span></button>
+      </div>
+    </div>
+  </section>
+
+  <p id="error" class="error"></p>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

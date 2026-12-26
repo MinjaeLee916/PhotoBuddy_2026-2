@@ -1,0 +1,484 @@
+{
+ "mesh_checks": {
+  "LD05_Motor_Mount_R": {
+   "tris": 63130,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "bad_orient": 0,
+   "shells": 1,
+   "volume_cm3": 20.123
+  },
+  "LD07_Coupler_D6_M8Head": {
+   "tris": 21094,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "bad_orient": 0,
+   "shells": 1,
+   "volume_cm3": 7.843
+  },
+  "LD10_Wheel_Hub": {
+   "tris": 89968,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "bad_orient": 0,
+   "shells": 1,
+   "volume_cm3": 24.272
+  },
+  "QC-L2_M8Hex_D6_Coupon": {
+   "tris": 106292,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "bad_orient": 0,
+   "shells": 1,
+   "volume_cm3": 35.9
+  },
+  "QC-L3_Motor_Face_Template": {
+   "tris": 21214,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "bad_orient": 0,
+   "shells": 1,
+   "volume_cm3": 5.724
+  },
+  "LD01_Deck_FL": {
+   "tris": 111650,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "bad_orient": 0,
+   "shells": 1,
+   "volume_cm3": 247.95
+  },
+  "LD02_Deck_FR": {
+   "tris": 115702,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "bad_orient": 0,
+   "shells": 1,
+   "volume_cm3": 246.019
+  },
+  "LD03_Deck_RL": {
+   "tris": 100276,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "bad_orient": 0,
+   "shells": 1,
+   "volume_cm3": 209.734
+  },
+  "LD04_Deck_RR": {
+   "tris": 102450,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "bad_orient": 0,
+   "shells": 1,
+   "volume_cm3": 211.651
+  },
+  "LD15_Battery_Tray_ES7-12": {
+   "tris": 351624,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "bad_orient": 0,
+   "shells": 1,
+   "volume_cm3": 82.281
+  },
+  "LD16_Battery_Terminal_Guard": {
+   "tris": 522012,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "bad_orient": 0,
+   "shells": 1,
+   "volume_cm3": 70.746
+  },
+  "LD17_BTS7960_Plate": {
+   "tris": 77822,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "bad_orient": 0,
+   "shells": 1,
+   "volume_cm3": 21.799
+  },
+  "LD08_Thrust_Collar_2p5": {
+   "tris": 20002,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "bad_orient": 0,
+   "shells": 1,
+   "volume_cm3": 0.363
+  },
+  "LD06_Bushing_Block": {
+   "tris": 32038,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "bad_orient": 0,
+   "shells": 1,
+   "volume_cm3": 8.663
+  },
+  "LD11_Caster_Base_Bushing": {
+   "tris": 104848,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "bad_orient": 0,
+   "shells": 1,
+   "volume_cm3": 19.373
+  },
+  "LD12_Caster_Fork_Bushing": {
+   "tris": 112130,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "bad_orient": 0,
+   "shells": 1,
+   "volume_cm3": 16.202
+  },
+  "LD18_Caster_Pivot_Tube": {
+   "tris": 14232,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "bad_orient": 0,
+   "shells": 1,
+   "volume_cm3": 0.657
+  },
+  "LD13_Caster_Wheel_D32_Bushing": {
+   "tris": 26228,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "bad_orient": 0,
+   "shells": 1,
+   "volume_cm3": 12.707
+  },
+  "LD14_Caster_Axle_Tube": {
+   "tris": 15550,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "bad_orient": 0,
+   "shells": 1,
+   "volume_cm3": 1.096
+  },
+  "QC-L1_Bushing_Fit_Coupon": {
+   "tris": 97276,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "bad_orient": 0,
+   "shells": 1,
+   "volume_cm3": 43.042
+  },
+  "QC-L1c_Test_Tube_OD12": {
+   "tris": 11044,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "bad_orient": 0,
+   "shells": 1,
+   "volume_cm3": 0.692
+  },
+  "LD19_Axle_Tube_35.1": {
+   "tris": 11636,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "bad_orient": 0,
+   "shells": 1,
+   "volume_cm3": 2.024
+  },
+  "QC-L1b_Test_Sleeve_OD18": {
+   "tris": 18712,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "bad_orient": 0,
+   "shells": 1,
+   "volume_cm3": 1.337
+  },
+  "LD09_Axle_Sleeve_OD18": {
+   "tris": 51658,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "bad_orient": 0,
+   "shells": 1,
+   "volume_cm3": 1.685
+  },
+  "UM01_Lift_Base_Block": {
+   "tris": 184378,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "bad_orient": 0,
+   "shells": 1,
+   "volume_cm3": 679.174
+  },
+  "UM02_Lift_Top_Block": {
+   "tris": 351294,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "bad_orient": 0,
+   "shells": 1,
+   "volume_cm3": 680.656
+  },
+  "UM03_Backbone_Lower": {
+   "tris": 624980,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "bad_orient": 0,
+   "shells": 1,
+   "volume_cm3": 344.661
+  },
+  "UM04_Backbone_Upper": {
+   "tris": 562882,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "bad_orient": 0,
+   "shells": 1,
+   "volume_cm3": 307.615
+  },
+  "UM06_Carriage": {
+   "tris": 553542,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "bad_orient": 0,
+   "shells": 1,
+   "volume_cm3": 262.216
+  },
+  "UM07_Rod_Bushing": {
+   "tris": 21828,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "bad_orient": 0,
+   "shells": 1,
+   "volume_cm3": 1.819
+  },
+  "UM08_Lift_Sector_Gear_m2_r80": {
+   "tris": 376528,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "bad_orient": 0,
+   "shells": 1,
+   "volume_cm3": 49.437
+  },
+  "UM09_Horn_Adapter": {
+   "tris": 60776,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "bad_orient": 0,
+   "shells": 1,
+   "volume_cm3": 4.019
+  },
+  "UM10_Horn_Adapter_Lock_Finger": {
+   "tris": 63680,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "bad_orient": 0,
+   "shells": 1,
+   "volume_cm3": 4.176
+  },
+  "UM11_Lock_Pin_Carrier": {
+   "tris": 61454,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "bad_orient": 0,
+   "shells": 1,
+   "volume_cm3": 3.045
+  },
+  "UM12_Pan_Servo_Bracket": {
+   "tris": 200372,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "bad_orient": 0,
+   "shells": 1,
+   "volume_cm3": 46.015
+  },
+  "UM13_Pan_Yoke_Tilt_Mount": {
+   "tris": 179786,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "bad_orient": 0,
+   "shells": 1,
+   "volume_cm3": 25.259
+  },
+  "UM14_Camera_Tilt_Tray": {
+   "tris": 212206,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "bad_orient": 0,
+   "shells": 1,
+   "volume_cm3": 6.95
+  },
+  "UM15_Pulley": {
+   "tris": 214358,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "bad_orient": 0,
+   "shells": 1,
+   "volume_cm3": 25.792
+  },
+  "UM16_Pulley_Bracket": {
+   "tris": 151266,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "bad_orient": 0,
+   "shells": 1,
+   "volume_cm3": 29.616
+  },
+  "UM17_CW_Canister_Body": {
+   "tris": 22286,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "bad_orient": 0,
+   "shells": 1,
+   "volume_cm3": 68.496
+  },
+  "UM18_CW_Canister_Lid": {
+   "tris": 36912,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "bad_orient": 0,
+   "shells": 1,
+   "volume_cm3": 32.383
+  },
+  "UM19_Rod_Stop_Collar": {
+   "tris": 15478,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "bad_orient": 0,
+   "shells": 1,
+   "volume_cm3": 7.143
+  },
+  "QC-U1_Rod_Bushing_Coupon": {
+   "tris": 321178,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "bad_orient": 0,
+   "shells": 1,
+   "volume_cm3": 34.464
+  },
+  "QC-U2_MG996R_Fit_Coupon": {
+   "tris": 25552,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "bad_orient": 0,
+   "shells": 1,
+   "volume_cm3": 11.761
+  },
+  "QC-U4_Cam3_Hole_Coupon": {
+   "tris": 29786,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "bad_orient": 0,
+   "shells": 1,
+   "volume_cm3": 3.018
+  },
+  "UM05_Rack_m2_244_EndStops": {
+   "tris": 226388,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "bad_orient": 0,
+   "shells": 1,
+   "volume_cm3": 80.286
+  },
+  "UM20_FFC_Clip_Fixed": {
+   "tris": 17584,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "bad_orient": 0,
+   "shells": 1,
+   "volume_cm3": 3.718
+  },
+  "UM21_FFC_Clip_Moving": {
+   "tris": 12212,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "bad_orient": 0,
+   "shells": 1,
+   "volume_cm3": 3.538
+  }
+ },
+ "assembly_checks": {
+  "lower_R22_bushing": [
+   "static + wheel axle rotation (30 deg steps, both sides) + caster swivel (30 deg steps), 0.25 mm voxels: interfering pairs = 0",
+   "control: axle tube shifted 0.6 mm into sleeve -> overlap detected (37 voxels)"
+  ],
+  "upper_endstops_R21_4": [
+   "stop q -2.6 carriage-rack overlap mm3 0.0 None",
+   "stop q -3.4 carriage-rack overlap mm3 19.59 ([-5.9, 129.1, 112.7], [0.9, 135.9, 112.9])",
+   "stop q 0 carriage-rack overlap mm3 0.0 None",
+   "stop q 100 carriage-rack overlap mm3 0.0 None",
+   "stop q 200 carriage-rack overlap mm3 0.0 None",
+   "stop q 202.6 carriage-rack overlap mm3 0.0 None",
+   "stop q 203.4 carriage-rack overlap mm3 19.6 ([-5.9, 129.1, 337.1], [0.9, 135.9, 337.3])",
+   "pose -3 hits so far 1 43",
+   "pose 0 hits so far 1 70",
+   "pose 25 hits so far 1 97",
+   "pose 50 hits so far 1 127",
+   "pose 75 hits so far 1 154",
+   "pose 100 hits so far 1 183",
+   "pose 125 hits so far 1 212",
+   "pose 150 hits so far 1 240",
+   "pose 175 hits so far 1 267",
+   "pose 200 hits so far 1 295",
+   "pose 203 hits so far 2 322",
+   "HIT (-3, True, 'pin', 'bbL', 121.96, ([-64.8, 145.1, 144.2], [-59.1, 152.9, 147.8]))",
+   "HIT (203, True, 'pin', 'bbU', 121.96, ([-64.8, 145.1, 352.3], [-59.1, 152.9, 355.9]))",
+   "DONE 2"
+  ],
+  "upper_sweep_R22": [
+   "pose 0 0 0 True issues 0 95",
+   "pose 0 0 0 False issues 0 188",
+   "pose 25 0 0 True issues 0 279",
+   "pose 25 0 0 False issues 0 371",
+   "pose 50 0 0 True issues 0 468",
+   "pose 50 0 0 False issues 0 569",
+   "pose 75 0 0 True issues 0 668",
+   "pose 75 0 0 False issues 0 770",
+   "pose 100 0 0 True issues 0 870",
+   "pose 100 0 0 False issues 0 967",
+   "pose 125 0 0 True issues 0 1061",
+   "pose 125 0 0 False issues 0 1156",
+   "pose 150 0 0 True issues 0 1287",
+   "pose 150 0 0 False issues 0 1385",
+   "pose 175 0 0 True issues 0 1483",
+   "pose 175 0 0 False issues 0 1576",
+   "pose 200 0 0 True issues 0 1670",
+   "pose 200 0 0 False issues 0 1765",
+   "pose 200 -45 30 True issues 0 1778"
+  ],
+  "upper_sweep_R22_2026-12-04": {
+   "poses": "q 0..200 step 25 x pan -45/0/45 x tilt -20/0/30 locked (81) + unlocked at pan 0, tilt 0 (9); FFC clips UM20/UM21 in the model; lock stroke 10.7 mm; 0.3 mm voxels",
+   "result": [
+    "poses 90 (locked 81, unlocked 9), interfering pairs > 0.3 mm3: 0"
+   ]
+  }
+ },
+ "fastener_checks_R22": {
+  "bolts": 113,
+  "misaligned": 0,
+  "single_part_by_design": [
+   "베이스 봉 클램프",
+   "베이스-기둥(PB00) M5",
+   "탑 봉 클램프"
+  ],
+  "grip_mm": {
+   "LD06 블록-데크": 15.8,
+   "LD05 마운트-데크": 17.8,
+   "LD15 트레이-데크": 15.8,
+   "LD17 BTS판-데크": 13.8,
+   "LD11 캐스터 베이스-데크": 14.8,
+   "데크 겹침(가운데 세로)": 9.8,
+   "데크 겹침(가로)": 9.8,
+   "데크 겹침(모서리)": 9.8,
+   "캐스터 피벗 M8×25": 13.6,
+   "캐스터 바퀴축 M8×40": 28.8,
+   "랙-백본(오른쪽 줄) 탭핑": 12.3,
+   "랙 끝 턱-백본 탭핑": 22.8,
+   "백본 하·상 결합": 27.8,
+   "베이스 블록-백본 가로 탭핑": 18.0,
+   "탑 블록-백본 가로 탭핑": 18.0,
+   "베이스 봉 클램프": 27.8,
+   "탑 봉 클램프": 27.8,
+   "도르래 브래킷 탭핑": 19.8,
+   "도르래 축 M5": 24.8,
+   "베이스-기둥(PB00) M5": 29.8,
+   "승강 서보 귀-캐리지": 8.3,
+   "잠금 서보 귀-캐리지": 8.3,
+   "팬 서보 귀-팬 브래킷": 8.3,
+   "틸트 서보 귀-요크": 8.3,
+   "팬 브래킷-캐리지 앞보": 19.8,
+   "혼 어댑터-섹터기어": 15.8,
+   "혼 어댑터-팬 요크": 11.8,
+   "혼 어댑터-카메라 트레이": 9.8,
+   "카메라 보드 M2 탭핑": 4.8
+  }
+ }
+}

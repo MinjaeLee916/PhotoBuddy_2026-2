@@ -1,0 +1,5 @@
+pyserial>=3.5
+# drive page and its tests only
+fastapi>=0.110
+uvicorn>=0.29
+httpx>=0.27

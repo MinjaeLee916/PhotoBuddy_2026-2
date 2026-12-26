@@ -1,0 +1,9 @@
+flask>=2.3
+pillow>=10.1
+qrcode>=7.4
+pyserial>=3.5
+# 선택(라즈베리파이 USB 직접 제어 시; 기본 printer.py는 /dev/usb/lp0 및 TTL 시리얼을 직접 지원)
+# python-escpos>=3.1
+# 노트북 웹캠 또는 구도 AI(OpenCV 얼굴 검출) 활성화 시. 5.x에는 Haar CascadeClassifier가 없어
+# 감지기가 꺼진다(구도 정렬 불가) — 반드시 4.x를 쓴다.
+# opencv-python>=4.8,<5

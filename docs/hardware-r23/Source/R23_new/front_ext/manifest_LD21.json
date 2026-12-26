@@ -1,0 +1,286 @@
+{
+ "params": {
+  "x": 157.0,
+  "y0": -222.0,
+  "y1": -10.0,
+  "z0": 66.0,
+  "t": 10.0,
+  "lap": 10.0,
+  "rc": 6.0,
+  "pad": 60.0,
+  "pad_h": 7.5,
+  "cy": -180.0,
+  "m4": 4.5,
+  "piv": 24.0
+ },
+ "holes": [
+  {
+   "d": 4.5,
+   "x": 121.7,
+   "y": -24,
+   "use": "deck: LD06 block bolt (longer M4), rod foot"
+  },
+  {
+   "d": 4.5,
+   "x": 147.2,
+   "y": -24,
+   "use": "deck: LD06 block bolt (longer M4), rod foot"
+  },
+  {
+   "d": 4.5,
+   "x": 64.0,
+   "y": -27,
+   "use": "deck: LD05 motor mount bolt (longer M4)"
+  },
+  {
+   "d": 4.5,
+   "x": 78.0,
+   "y": -27,
+   "use": "deck: LD05 motor mount bolt (longer M4)"
+  },
+  {
+   "d": 4.5,
+   "x": 21,
+   "y": -201.0,
+   "use": "front caster base M4"
+  },
+  {
+   "d": 4.5,
+   "x": 21,
+   "y": -159.0,
+   "use": "front caster base M4"
+  },
+  {
+   "d": 4.5,
+   "x": 44,
+   "y": -210,
+   "use": "front edge: skin/column brackets"
+  },
+  {
+   "d": 4.5,
+   "x": 88,
+   "y": -210,
+   "use": "front edge: skin/column brackets"
+  },
+  {
+   "d": 4.5,
+   "x": 132,
+   "y": -210,
+   "use": "front edge: skin/column brackets"
+  },
+  {
+   "d": 4.5,
+   "x": 150,
+   "y": -199,
+   "use": "side edge: skin/column brackets"
+  },
+  {
+   "d": 4.5,
+   "x": 150,
+   "y": -155,
+   "use": "side edge: skin/column brackets"
+  },
+  {
+   "d": 4.5,
+   "x": 150,
+   "y": -111,
+   "use": "side edge: skin/column brackets"
+  },
+  {
+   "d": 4.5,
+   "x": 150,
+   "y": -67,
+   "use": "side edge: skin/column brackets"
+  },
+  {
+   "d": 4.5,
+   "x": 60,
+   "y": -203.5,
+   "use": "12/16 PB18-L bracket to front wall"
+  },
+  {
+   "d": 4.5,
+   "x": 104,
+   "y": -203.5,
+   "use": "12/16 PB18-L bracket to front wall"
+  },
+  {
+   "d": 4.5,
+   "x": 138.5,
+   "y": -155,
+   "use": "12/16 PB18-L bracket to side wall"
+  },
+  {
+   "d": 4.5,
+   "x": 138.5,
+   "y": -111,
+   "use": "12/16 PB18-L bracket to side wall"
+  },
+  {
+   "d": 4.5,
+   "x": -121.7,
+   "y": -24,
+   "use": "deck: LD06 block bolt (longer M4), rod foot"
+  },
+  {
+   "d": 4.5,
+   "x": -147.2,
+   "y": -24,
+   "use": "deck: LD06 block bolt (longer M4), rod foot"
+  },
+  {
+   "d": 4.5,
+   "x": -64.0,
+   "y": -27,
+   "use": "deck: LD05 motor mount bolt (longer M4)"
+  },
+  {
+   "d": 4.5,
+   "x": -78.0,
+   "y": -27,
+   "use": "deck: LD05 motor mount bolt (longer M4)"
+  },
+  {
+   "d": 4.5,
+   "x": -21,
+   "y": -201.0,
+   "use": "front caster base M4"
+  },
+  {
+   "d": 4.5,
+   "x": -21,
+   "y": -159.0,
+   "use": "front caster base M4"
+  },
+  {
+   "d": 4.5,
+   "x": -44,
+   "y": -210,
+   "use": "front edge: skin/column brackets"
+  },
+  {
+   "d": 4.5,
+   "x": -88,
+   "y": -210,
+   "use": "front edge: skin/column brackets"
+  },
+  {
+   "d": 4.5,
+   "x": -132,
+   "y": -210,
+   "use": "front edge: skin/column brackets"
+  },
+  {
+   "d": 4.5,
+   "x": -150,
+   "y": -199,
+   "use": "side edge: skin/column brackets"
+  },
+  {
+   "d": 4.5,
+   "x": -150,
+   "y": -155,
+   "use": "side edge: skin/column brackets"
+  },
+  {
+   "d": 4.5,
+   "x": -150,
+   "y": -111,
+   "use": "side edge: skin/column brackets"
+  },
+  {
+   "d": 4.5,
+   "x": -150,
+   "y": -67,
+   "use": "side edge: skin/column brackets"
+  },
+  {
+   "d": 4.5,
+   "x": -60,
+   "y": -203.5,
+   "use": "12/16 PB18-L bracket to front wall"
+  },
+  {
+   "d": 4.5,
+   "x": -104,
+   "y": -203.5,
+   "use": "12/16 PB18-L bracket to front wall"
+  },
+  {
+   "d": 4.5,
+   "x": -138.5,
+   "y": -155,
+   "use": "12/16 PB18-L bracket to side wall"
+  },
+  {
+   "d": 4.5,
+   "x": -138.5,
+   "y": -111,
+   "use": "12/16 PB18-L bracket to side wall"
+  },
+  {
+   "d": 4.5,
+   "x": 0,
+   "y": -28,
+   "use": "deck: lap bolt (longer M4)"
+  },
+  {
+   "d": 4.5,
+   "x": 0,
+   "y": -60,
+   "use": "lap joint L/R"
+  },
+  {
+   "d": 4.5,
+   "x": 0,
+   "y": -110,
+   "use": "lap joint L/R"
+  },
+  {
+   "d": 4.5,
+   "x": 0,
+   "y": -210,
+   "use": "lap joint L/R"
+  },
+  {
+   "d": 24.0,
+   "x": 0,
+   "y": -180.0,
+   "use": "caster pivot M8 head clearance"
+  }
+ ],
+ "parts": {
+  "LD21L_Front_Extension_L": {
+   "watertight": true,
+   "volume_cm3": 339.1,
+   "bbox": [
+    [
+     -157.0,
+     -222.0,
+     58.5
+    ],
+    [
+     10.0,
+     -10.0,
+     76.0
+    ]
+   ]
+  },
+  "LD21R_Front_Extension_R": {
+   "watertight": true,
+   "volume_cm3": 339.1,
+   "bbox": [
+    [
+     -10.0,
+     -222.0,
+     58.5
+    ],
+    [
+     157.0,
+     -10.0,
+     76.0
+    ]
+   ]
+  }
+ }
+}
