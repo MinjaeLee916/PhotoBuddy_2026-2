@@ -1,5 +1,7 @@
 # 검증 기록
 
+> **Historical R06 development-console reference.** Not R23 hardware, R22.3 booth or the final team application. See [current verification](VERIFICATION.md).
+
 2026-11-15 / Linux 개발 환경 / Python 3.12.14 / Pillow 13.0.0
 
 | 항목 | 결과 |

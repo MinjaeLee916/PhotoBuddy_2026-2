@@ -6,7 +6,7 @@ R22 + 12/12 변경을 하나로 합친 하드웨어 패키지입니다. 무엇�
 
 ## 최종 로봇과 다른 점 (12/18 시연 기준)
 
-이 패키지는 12/16 설계입니다. 실제 시연 로봇은 아래가 다릅니다.
+이 패키지는 12/16 정정 설계입니다. [설계 프로파일](design-profile-r23.json)과 [실제 제작·시연 프로파일](as-built-2026-12-18.json)을 구분합니다. 설계 문서와 출력 권장값은 실물 제작·운전 승인이나 실제 적용값이 아닙니다.
 
 | 항목 | R23 설계 | 최종 로봇 |
 |---|---|---|
@@ -17,9 +17,9 @@ R22 + 12/12 변경을 하나로 합친 하드웨어 패키지입니다. 무엇�
 | 평형추 | 0.50~0.55 kg | 달지 않음 |
 | 서보 전원 | XL4015 2개 | 2개 모두 설치, 시연에는 팬·틸트용 1개만 사용 |
 
-시연에서 승강은 움직이지 않았고, 주행은 행사 전 시험만 했습니다.
+시연에서 승강은 움직이지 않았고, 주행은 행사 전 시험만 했으며 현장 정상 주행 문제는 미해결이었습니다.
 
-배선도 설계와 다릅니다. **실제 배선은 [Wiring/AS_BUILT_WIRING.md](Wiring/AS_BUILT_WIRING.md)를 보세요.**
+배선도 설계와 다릅니다. **실제 배선은 [Wiring/AS_BUILT_WIRING.md](Wiring/AS_BUILT_WIRING.md)에 기록했습니다. 재제작 지침은 아닙니다.**
 
 > **깃허브에 없는 것:** 용량 때문에 R22에서 바뀌지 않은 부품 STL(`Camera_Lift/STL`, `Lower_Drive/STL`, 약 315MB), P1S 출력판(`*/P1S_Plates`, .3mf), CAD 계산 캐시(`Source/out`), 옛 설명서(`Manual/Archive`), 카메라 승강부 원본 조립 `Camera_Lift_Assembly_q100.3mf`(53MB)는 올리지 않았습니다. 전부 들어 있는 원본 zip은 제작자가 따로 보관합니다. 조립 모델은 이 폴더의 [`Assembly/`](Assembly/README.md)에 있습니다.
 
@@ -47,8 +47,8 @@ R22 + 12/12 변경을 하나로 합친 하드웨어 패키지입니다. 무엇�
 | `Body/PB17_S1_Cradle` | 인화기 받침 (R22 그대로) |
 | `Body/Drawings` | 단프라 재단도 |
 | `Wiring` | 실제 배선 문서, 설계 배선표 CSV, 결선 그림 |
-| `Firmware`, `Budget`, `Review`, `Manual/Records`, `Manual/Archive`(깃허브에 없음) | R22 그대로 (+ 12/12 구매 대조) |
-| `Source` | R22 CAD 코드, `Source/R23_new`에 12/12 부품·조립 검사·설명서 만드는 코드 |
+| [Firmware](Firmware/README.md), [Budget](Budget/README.md), `Review`, `Manual/Records` | 펌웨어 원본 링크, 구매 집계, 과거 CAD 검토 및 R23 기록표. R22 원본 설명서·기록표는 [이전 설계 폴더](../hardware-current/README.md)에 일원화 |
+| [Source](Source/README.md) | R22/R23 CAD 생성·검사·설명서 코드 및 재현 범위 |
 | `Obsolete.md` | 이제 쓰지 않는 부품 목록 (파일은 R22 폴더에만 있음) |
 
 ## 출력 목록 (요약)

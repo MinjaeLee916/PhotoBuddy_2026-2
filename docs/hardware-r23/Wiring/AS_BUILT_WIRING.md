@@ -1,90 +1,62 @@
-# 실제 배선 (최종 로봇)
+# As-built wiring record — December 2026
 
-12/15부터 조립한 최종 로봇의 배선입니다. 새로 만들 때는 이 문서를 따르세요. [R23 결선도](../Manual/R23_Wiring_Diagram.pdf)와 [배선표 70선](PhotoBuddy_Wire_List_R23.csv)은 12/12 **설계**이고, 다른 점은 [맨 아래](#r23-설계와-다른-점)에 있습니다.
+**실제 제작 기록이며 재제작·통전 승인 지침이 아니다.** R23 [설계 결선도](../Manual/R23_Wiring_Diagram.pdf) 및 [70항목 배선표](PhotoBuddy_Wire_List_R23.csv)와 구분한다. 최종 시연 당시 모든 전압·전류·보호 정격을 측정한 기록은 확보되지 않았다.
 
-## 한눈에 보기
+## Electrical topology (reported build)
+
+The diagram shows the electrical relationship, not physical cable order or an approved schematic. The loads were wired in parallel; the prototype used module input terminals as physical pass-through points.
 
 ```mermaid
-flowchart LR
-  BAT["배터리 12V 7Ah"] --> F["퓨즈 10A"] --> SW["토글 스위치"] --> BL["BTS7960 왼쪽"] --> BR["BTS7960 오른쪽"] --> X1["XL4015 #1<br/>5.0V"] --> X2["XL4015 #2<br/>5.0V"] --> C5["5V 컨버터"]
-  BL --> ML["왼쪽 모터"]
-  BR --> MR["오른쪽 모터"]
-  X1 --> S1["승강·잠금 서보"]
-  X2 --> S2["팬·틸트 서보"]
-  C5 --> PI["Raspberry Pi 4"]
-  PI -->|USB| ESP["ESP32"]
-  PI -->|FFC 60cm| CAM["카메라"]
-  PI -.->|블루투스| PR["인화기 S1"]
-  ESP -->|브레드보드| SIG["BTS 신호 · 서보 신호"]
+flowchart TD
+    BAT["12 V battery (design)"] --> F["Main fuse installed; rating unverified"]
+    F --> SW["Switch / 12 V distribution"]
+    SW --> BL["BTS7960 L"]
+    SW --> BR["BTS7960 R"]
+    SW --> X1["XL4015 A"]
+    SW --> X2["XL4015 B"]
+    SW --> DC["5 V converter (tested route)"]
+    BL --> ML["Left DC motor"]
+    BR --> MR["Right DC motor"]
+    X1 --> SL["Lift / lock servos"]
+    X2 --> SP["Pan / tilt servos"]
+    DC -.-> PI["Pi 4: final supply route unverified"]
+    ALT["External supply / power bank tested"] -.-> PI
+    PI -->|USB| ESP["ESP32 (reported)"]
+    PI -->|FFC| CAM["Camera"]
+    PI -.->|Bluetooth, reported team workflow| PR["S1 printer, internal battery"]
+    ESP --> SIG["Signal distribution / breadboard"]
 ```
 
-- 직접 만든 배선은 신호선까지 모두 **16 AWG**입니다. 빨강은 +, 검정은 −입니다.
-- 화면은 iPad라서 로봇 안에 모니터 배선이 없습니다.
-- 시연에서는 XL4015 두 개 중 **팬·틸트용만** 썼습니다.
+Common signal ground was intended; the two converter positive outputs were not joined. The graphic does not confirm the final Pi supply path or every connection.
 
-## 1. 전원 (12V)
+| Item | R23 design | Reported final build |
+| --- | --- | --- |
+| 12 V distribution | T+/T− terminals | Module input-terminal daisy chain (electrical parallel) |
+| Servo rails | XL4015 A/B, nominal 5 V, TS-A/TS-B | Two converters installed; pan/tilt branch demonstrated live |
+| Signal distribution | LAN harness | Breadboard |
+| BTS logic VCC | Converter D1 | ESP32 5 V via breadboard, as recorded; capability unverified |
+| Hand-made wires | Mixed AWG / LAN | All hand-made power and signal wires 16 AWG; factory leads not measured |
+| Display | 14-inch monitor | iPad |
+| Printer | Pi USB in design | Bluetooth thermal printing demonstrated by team; exact implementation not audited |
+| Protection | 10 A main fuse in R23 design | Main fuse installed; actual rating unverified |
 
-12V는 단자대 없이 **모듈의 나사 단자에서 다음 모듈로 이어 겁니다.**
+## Personal firmware pin contract (R21.4)
 
-| 선 | 순서 |
-|---|---|
-| + | 배터리 + → 퓨즈 10A → 토글 → BTS 왼쪽 B+ → BTS 오른쪽 B+ → XL4015 #1 IN+ → XL4015 #2 IN+ → 5V 컨버터 IN+ |
-| − | 배터리 − → BTS 왼쪽 B− → BTS 오른쪽 B− → XL4015 #1 IN− → XL4015 #2 IN− → 5V 컨버터 IN− |
+| Function | GPIO |
+| --- | --- |
+| Left RPWM / LPWM | 16 / 17 |
+| Right RPWM / LPWM | 18 / 19 |
+| Common motor enable | 21 |
+| Lift / lock | 13 / 14 |
+| Pan / tilt | 26 / 27 |
 
-- 퓨즈는 배터리 +에 가장 가깝게 둡니다.
-- 모터 전류가 가장 크므로 BTS를 맨 앞에 둡니다.
-- 한 칸에 들어오는 선과 나가는 선을 꼬아 함께 조이고, 하나씩 당겨 확인합니다. 앞쪽 단자가 풀리면 뒤쪽이 모두 꺼집니다.
-- 배터리와 토글 탭은 암 단자로 끼우고, 모터 탭 4곳은 납땜합니다.
-- 12V는 브레드보드에 꽂지 않습니다.
+The personal firmware and design pin map agree. The exact revision flashed to the final robot is not established.
 
-## 2. 5V
+## Unverified safety limits
 
-| 전원 | 어디로 | 메모 |
-|---|---|---|
-| XL4015 #1 (5.0V) | 승강·잠금 서보 | 시연에서는 쓰지 않음 |
-| XL4015 #2 (5.0V) | 팬·틸트 서보 | 시연에 사용 |
-| 5V 컨버터 | Pi 4 | USB 출력 → USB-C. 전용 전원과 보조배터리도 시험했고, 시연 때 어느 쪽을 썼는지는 기록이 없음 |
-| ESP32 5V 핀 | BTS 두 개의 VCC | 브레드보드 + 줄을 거침. 3V3 핀이 아님 |
-| 자체 배터리 | 인화기 S1 | 원래 충전기로 충전 |
+- Pass-through terminals and multiple-conductor terminations need component-rated connections, strain relief, insulation and cumulative-current review. Wire gauge alone does not establish terminal or breadboard ratings.
+- Servo rail load, converter thermal capacity, main/branch protection, common-ground paths and USB/VBUS backfeed require measurement and review.
+- The lift lacks physical lock feedback and independent fall protection. It used a printed pin of unverified strength; the counterweight was omitted. The loaded carriage must be mechanically supported before work or power changes. A logical lock status cannot verify pin engagement.
+- STOP disables drive output upon firmware processing and retains the last servo PWM commands; it is not a hard emergency-stop or a general authorization to remove power.
 
-- 서보의 빨강·갈색 선은 브레드보드를 거치지 않고 **XL4015 OUT 나사 단자에 바로** 조입니다.
-- 브레드보드의 5V(ESP32)와 XL4015의 5V는 **절대 잇지 않습니다.** −끼리만 잇습니다.
-
-## 3. 신호 (ESP32 → 브레드보드)
-
-| ESP32 핀 | 연결 |
-|---|---|
-| GPIO16 / GPIO17 | BTS 왼쪽 RPWM / LPWM |
-| GPIO18 / GPIO19 | BTS 오른쪽 RPWM / LPWM |
-| GPIO21 | 두 BTS의 R_EN·L_EN 4곳. 10kΩ으로 GND에 연결 |
-| GPIO13 / GPIO14 | 승강 / 잠금 서보 신호 |
-| GPIO26 / GPIO27 | 팬 / 틸트 서보 신호 |
-| 5V | BTS VCC 2곳 |
-| GND | 브레드보드 − 줄: BTS GND 2곳, XL4015 OUT−와 공통 |
-
-BTS의 R_IS와 L_IS, ESP32의 GPIO12와 3V3은 비워 둡니다. ESP32는 USB 선 하나로 Pi와 통신하고 전원도 받습니다.
-
-## 4. 처음 전원을 넣을 때
-
-1. 배터리를 뺀 채로 12V +와 −, BTS B+와 B−, 컨버터 IN+와 IN−가 쇼트가 아닌지 멀티미터로 잽니다.
-2. 토글 OFF, 퓨즈를 뺀 상태에서 배터리를 연결합니다. 배터리는 12.4~13.0V면 정상입니다.
-3. 컨버터 출력에 아무것도 꽂지 않고 퓨즈를 끼운 뒤 토글을 켭니다. XL4015 두 개를 **5.0V**로 맞추고 끕니다.
-4. 혼과 팔을 뺀 서보를 연결하고 하나씩 움직여 봅니다: `REFERENCE 100` → `PAN 0` → `TILT 0`. 떨리며 버티면 바로 `STOP` 또는 토글 OFF.
-5. 서보를 빼고 바퀴를 공중에 띄운 뒤 `REFERENCE 100` → `DRIVE 40 40`. 방향이 반대면 그 모터의 M+와 M−만 바꿉니다.
-6. 끝나면 `STOP` → 토글 OFF → 배터리를 뺍니다.
-
-승강부를 조립한 뒤에는 [전원 끄기 조건](../../../README.md#실물을-움직이기-전에)도 지켜야 합니다.
-
-## R23 설계와 다른 점
-
-| 항목 | R23 설계 | 실제 |
-|---|---|---|
-| 12V 나누기 | 전원판의 T+·T− 단자대 | 모듈 나사 단자끼리 이어 걸기 |
-| 서보 전원 | 단자대 TS-A·TS-B와 콘덴서를 거침 | XL4015 OUT에 바로 연결 |
-| 모터 드라이버 신호 | LAN선 묶음 | 브레드보드 |
-| BTS VCC | 5V 컨버터 D1 | ESP32 5V 핀 |
-| 전선 | 16·18·22 AWG와 LAN선 | 모두 16 AWG |
-| 화면 전원 | 5V 컨버터 D2 → 14인치 모니터 | 없음 (iPad) |
-| 인화기 | Pi USB 선 (U04) | 블루투스 |
-
-ESP32 핀 배치와 펌웨어는 설계와 같습니다.
+See [as-built profile](../as-built-2026-12-18.json), [measurement plan](../../measurement-plan-r21_4.md), and [verification summary](../../VERIFICATION.md).

@@ -1,0 +1,67 @@
+{
+  "scope": "Contributor-reported fabrication and demonstration, not measured acceptance",
+  "date": "2026-12-18",
+  "design_baseline": "R23 corrected design",
+  "mechanical": {
+    "shaft_hub": "final revised LD20A/LD20B CAD applied",
+    "drive_wheels": 2,
+    "ball_casters": 2,
+    "printed_casters": "preliminary testing only",
+    "LD21_installed": false,
+    "lock_pin": "printed",
+    "counterweight_installed_at_demo": false,
+    "lift_assembled": true,
+    "lift_motion_demonstrated": false,
+    "display": "iPad",
+    "actual_print_material": null,
+    "actual_slicer_settings": null,
+    "coupon_measurements": null
+  },
+  "electrical": {
+    "handmade_wire_awg": 16,
+    "servo_converters_installed": 2,
+    "live_servo_branch": "pan/tilt only",
+    "main_fuse_installed": true,
+    "main_fuse_actual_rating_a": null,
+    "pi_supply_methods_tested": [
+      "external power supply",
+      "power bank"
+    ],
+    "final_pi_supply_route": null,
+    "measured_branch_currents_a": null
+  },
+  "software": {
+    "personal_firmware_baseline": "R21.4",
+    "personal_application": "R22.3",
+    "final_team_application_in_repository": false,
+    "exact_flashed_revision": null
+  },
+  "demonstration": {
+    "live": [
+      "manual pan/tilt",
+      "TTS voice guidance",
+      "eight-shot automatic capture",
+      "four-photo selection/composition",
+      "QR and photo download",
+      "thermal printing",
+      "advertising and tourism information"
+    ],
+    "pre_event_only": [
+      "laptop-controlled chassis movement",
+      "person-detection automatic pan/tilt"
+    ],
+    "unresolved": [
+      "reliable chassis movement",
+      "lift validation"
+    ],
+    "not_implemented": [
+      "autonomous driving"
+    ],
+    "recorded_workflow_video": {
+      "after_live_session": true,
+      "approximate_seconds": 80,
+      "runs": 1
+    }
+  },
+  "final_expenditure_krw": null
+}

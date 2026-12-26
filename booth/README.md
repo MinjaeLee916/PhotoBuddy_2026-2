@@ -1,6 +1,6 @@
 # PhotoBuddy 네컷 부스 실행 안내
 
-현재 소프트웨어는 **R22.3**(펌웨어 R21.4)이고, 하드웨어 기준은 [R23](../docs/hardware-r23/README.md)입니다. 핀과 펌웨어 동작은 R22와 R23이 같습니다. 이 부스 앱은 개인 개발본이며, 12/18 시연에는 팀 앱을 썼습니다. 구형 R21.2의 스위치 기반 기준점 절차는 사용하지 않습니다. 폴더 `photobuddy_r21`은 Arduino 빌드 경로이며 내부 펌웨어 버전은 `READY_R21_4`입니다.
+현재 소프트웨어는 **R22.3**(펌웨어 R21.4)이고, 하드웨어 기준은 [R23](../docs/hardware-r23/README.md)입니다. 개인 R21.4 핀/명령 계약은 R23 설계에서 유지했습니다. 실제 플래싱 버전은 미확인입니다. 이 부스 앱은 개인 개발본이며, 12/18 시연에는 팀 앱을 썼습니다. 구형 R21.2의 스위치 기반 기준점 절차는 사용하지 않습니다. 폴더 `photobuddy_r21`은 Arduino 빌드 경로이며 내부 펌웨어 버전은 `READY_R21_4`입니다.
 
 ## 모의 실행
 
@@ -13,6 +13,8 @@ PB_CAMERA=mock PB_PRINTER=mock PB_ESP32_PORT=mock PB_FRAMING_MODE=mock python ap
 ```
 
 http://127.0.0.1:5000 에 접속합니다. 기본 카메라·프린터는 mock이며 실제 장치는 명시적으로 선택합니다. 얼굴 검출을 모의로 통과시키려면 PB_FRAMING_MODE=mock도 필요합니다.
+
+> **범위:** 모의 실행이 기본입니다. 실물 운전에는 독립적인 전장·기구 검증과 안전조치가 필요합니다. [설계 프로파일](../docs/hardware-r23/design-profile-r23.json)과 [실물 기록](../docs/hardware-r23/as-built-2026-12-18.json)은 런타임 제어 설정의 대체 파일이 아닙니다.
 
 ## 실제 카메라와 결과 다운로드
 
@@ -74,7 +76,7 @@ curl -X POST http://127.0.0.1:5000/api/hw/reference \
 - 펌웨어의 1줄 거부(`ERR_INTERLOCK`, `ERR_STOPPED`, `ERR_BUSY`, `ERR_LOCK_REQUIRED`, `ERR_*_ARGS`, `ERR_UNKNOWN`, `ERR_REFERENCE_MISMATCH`)는 연결을 유지하고 오류만 돌려줍니다. 시간 초과·형식이 틀린 STATUS·`ERR_HARDWARE`처럼 상태를 알 수 없는 응답은 포트를 닫고, `/api/hw/reconnect`로 다시 엽니다.
 - 높이 변경(`/api/hw/z`)이 해제 뒤 실패하면 오류 메시지에 핀이 빠져 있을 수 있다는 경고가 붙습니다. 정지 상태가 아니면 `/api/hw/lock`으로 다시 잠그고, STOP 뒤라면 현재 슬롯으로 `REFERENCE`하거나(슬롯에 있을 때) 캐리지를 받치고 위 리셋 절차를 따릅니다.
 - `/api/hw/z`는 해제 전에 lift·lock 축 확인을 먼저 검사합니다. 이전에는 lock만 확인된 상태에서 핀을 뺀 뒤 Z를 거부해 풀린 채 남을 수 있었습니다.
-- 첫 통전 전 [통전 전 승인표](../docs/hardware-current/PhotoBuddy_PrePower_Approval_R22.csv) 17항목을 통과하고, 결과는 [조립·시험 기록표](../docs/hardware-current/PhotoBuddy_Assembly_Test_Record_R22.csv)에 남깁니다. 소프트웨어는 이 표의 서명 여부를 확인하지 않습니다.
+- 기존 [통전 전 승인표](../docs/hardware-current/PhotoBuddy_PrePower_Approval_R22.csv) 17항목은 과거 시험 계획이다. 실물에 맞게 재검토하고 결과는 [조립·시험 기록표](../docs/hardware-current/PhotoBuddy_Assembly_Test_Record_R22.csv)에 남깁니다. 소프트웨어는 이 표의 서명 여부를 확인하지 않습니다.
 
 GPIO는 lift13/lock14/pan26/tilt27, 모터16/17·18/19, EN21입니다. GPIO32·33·25·23은 미사용입니다. 출력물 끝 턱 q=-3/203mm와 명령0~200mm는 다른 경계이며 끝 턱은 감지·전류 차단 장치가 아닙니다.
 
@@ -140,7 +142,7 @@ GPIO는 lift13/lock14/pan26/tilt27, 모터16/17·18/19, EN21입니다. GPIO32·3
 | `PB_DETECT_MAX_WIDTH` | `640` | 얼굴 검출 전에 줄이는 폭(px). Pi 4 부하 감소 |
 | `PB_STREAM_RETRY_COUNT` | `25` | `/stream`이 프레임 없음을 몇 번(0.1초 간격) 견딘 뒤 끊을지 |
 
-인원이 모드와 맞지 않으면(`too_many`·`too_few`) 팬·틸트를 움직이지 않습니다. 지나가는 사람을 따라가지 않게 하기 위함입니다. 패치 내역 원문은 [docs/sw-patches](../docs/sw-patches/)에 있습니다.
+인원이 모드와 맞지 않으면(`too_many`·`too_few`) 팬·틸트를 움직이지 않습니다. 지나가는 사람을 따라가지 않게 하기 위함입니다. 패치 내역 원문은 [공개 검증 및 범위 요약](../docs/VERIFICATION.md)에 있습니다.
 
 ## 검사와 문서
 
@@ -149,4 +151,4 @@ python -m unittest discover -s booth/tests -p 'test_*.py' -v
 node booth/tests/ui-contract.cjs
 ```
 
-API 의존성이 없으면 skip되므로 skip 수를 확인합니다. [현재 하드웨어](../docs/hardware-current/README.md) · [실측 보완](../docs/measurement-plan-r21_4.md) · [검사 기록](../docs/validation/r21_4-cleanup/README.md) · [과거 R21 분석](../docs/r21-integration-analysis.md).
+API 의존성이 없으면 skip되므로 skip 수를 확인합니다. [현재 하드웨어](../docs/hardware-current/README.md) · [실측 보완](../docs/measurement-plan-r21_4.md) · [공개 검증 및 범위 요약](../docs/VERIFICATION.md) · [공개 검증 및 범위 요약](../docs/VERIFICATION.md).

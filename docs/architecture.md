@@ -1,5 +1,7 @@
 # 구현 구조와 개발 순서
 
+> **Historical R06 development-console reference.** Not R23 hardware, R22.3 booth or the final team application. See [current verification](VERIFICATION.md).
+
 ## 한 번에 검증할 수 있는 최소 구조
 
 Pi 또는 PC 한 대에서 Python 프로세스 하나를 실행합니다. 비전 입력, 촬영 상태 머신, 파일 출력은 별도 경계를 가지지만 초기 버전에 ROS·메시지 브로커·DB·클라우드를 도입하지 않습니다. 웹 화면은 상태를 조회하고 명령을 보내며 판단은 서버에서 합니다.

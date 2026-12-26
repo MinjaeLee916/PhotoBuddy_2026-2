@@ -3,7 +3,7 @@
 > **MECHANICAL DESIGN · EMBEDDED CONTROL · ROBOTICS**  
 > **Minjae Lee** · Seoul National University · Fall 2026 — Mechatronics Engineering Project (Team 2, four members)  
 > **Period**: Fall 2026 course; PhotoBuddy concept development documented from October 11 to December 18 (simulator, fabrication, and integration concentrated between November 15 and December 18)  
-> **Portfolio revision**: R8 — December 27, 2026  
+> **Portfolio revision**: R8 — December 27, 2026 (public Markdown clarifications; the PDF remains the original dated R8 snapshot)  
 > **Development repository**: [github.com/MinjaeLee916/PhotoBuddy_2026-2](https://github.com/MinjaeLee916/PhotoBuddy_2026-2)
 
 | Baseline Category | Version / Scope |
@@ -48,7 +48,7 @@ The upper perception and service layer (Raspberry Pi 4) and the embedded motion-
 
 | Layer | Components | Role and Interface |
 | :--- | :--- | :--- |
-| **Upper computing (Pi 4)** | Raspberry Pi 4B (4 GB), Camera Module 3 (CSI/FFC), iPad touch screen (demo), THOUSTA S1 Bluetooth thermal printer | Capture session, face detection (OpenCV YuNet) and framing evaluation, four-photo strip composition, QR gallery, thermal print, ad UI |
+| **Upper computing (Pi 4)** | Raspberry Pi 4B (4 GB), Camera Module 3 (CSI/FFC), iPad touch screen (demo), THOUSTA S1 Bluetooth thermal printer | Capture session, face detection/framing evaluation (YuNet reported for team development, exact final implementation unverified), four-photo strip composition, QR gallery, thermal print, ad UI |
 | **Embedded motion control (ESP32)** | ESP32 DevKitC WROOM-32D (R21.4 personal firmware baseline) | Control of four servo channels (MG996R: lift, lock, pan, tilt), differential drive (two 12 V 1/90 gear motors + two BTS7960), command interlocks |
 | **Power distribution** | 12 V 7 Ah lead-acid battery (ES7-12) design baseline; two XL4015 servo converters; installed fuse | Direct 12 V motor branch and separate 5 V servo/compute rails in the design. Two XL4015 converters were installed; only the pan/tilt branch was used in the live demo (Section 7.1). |
 
@@ -71,7 +71,7 @@ The upper perception and service layer (Raspberry Pi 4) and the embedded motion-
 | **Electronics & procurement** | 12 V→5 V rail separation, signal wiring (earlier switch-removal and 64-wire layout checks; R23 70-entry wiring schedule), Dec 4 procurement baseline (KRW 489,281 / 500,000 cap) | Dec 15 wiring guidebook distributed, swapped limit-switch pins corrected in the earlier revision; all manually installed wiring used 16 AWG; split servo supplies and main fuse installed |
 | **Embedded firmware & control** | ESP32 R21.4 firmware (9 commands, 300 ms drive lease, interlocks), Python `hw_link` API, FastAPI driving page, `FakeHW` simulation | 43 automated regression tests (`hw_link`); firmware shared with the team |
 
-> UI, vision, photo composition, and business planning were shared with three teammates. I supplied the ESP32 firmware and Python control interface. In the team repository (as of December 17), a teammate had rewritten the control module for the team app while keeping its nine public function names; the R21.4 firmware file is identical to mine.
+> UI, vision, photo composition, and business planning were shared with three teammates. I supplied the ESP32 firmware and Python control interface. The project handoff record reports a teammate's adaptation of the interface for the team app. Final team repository contents, exact API equivalence and flashed firmware were not independently verified for this public release.
 
 ---
 
@@ -301,6 +301,7 @@ Seven functions were demonstrated live and two were tested before the event only
 | [Personal hw_link design record](https://github.com/MinjaeLee916/PhotoBuddy_2026-2/blob/main/team/C_hw_link/docs/hw_link_design.md) | Interface design, simulated firmware model, and documented 43-test regression suite. |
 | December 8 assembly photos and December 15–18 team integration records | Physical assembly and troubleshooting history. |
 | Demonstration video (filmed after the live session) | One complete workflow, about 80 s. |
-| [Automated tests on GitHub Actions](https://github.com/MinjaeLee916/PhotoBuddy_2026-2/actions/workflows/tests.yml) | Successful automated jobs for the personal development baseline; no physical device test or separate final-team-app validation implied. |
+| [Public CI run #51973590028](https://github.com/MinjaeLee916/PhotoBuddy_2026-2/actions/runs/51973590028) and [verification summary](../docs/VERIFICATION.md) | Seven successful jobs; 43 hw_link, 110 booth, 32 initial-console tests per environment; no physical or final-team-app validation implied. |
+| [As-built wiring](../docs/hardware-r23/Wiring/AS_BUILT_WIRING.md) and [as-built profile](../docs/hardware-r23/as-built-2026-12-18.json) | Contributor-reported fabrication and demonstration, distinguished from R23 design. |
 
 Repository links point to my personal development repository, not the team application.

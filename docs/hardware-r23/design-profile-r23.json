@@ -1,0 +1,58 @@
+{
+  "scope": "R23 design, not physical acceptance",
+  "revision": "R23",
+  "release_date": "2026-12-12",
+  "correction_date": "2026-12-16",
+  "personal_firmware": "R21.4",
+  "lift": {
+    "nominal_travel_mm": 200,
+    "nominal_slot_pitch_mm": 25,
+    "slot_count": 9,
+    "design_lock_pin": "6 mm steel pin or temporary UM22 printed alternative",
+    "counterweight_design_kg": [
+      0.5,
+      0.55
+    ],
+    "physical_lock_feedback": false,
+    "independent_fall_protection": false
+  },
+  "drivetrain": {
+    "type": "two-wheel differential drive",
+    "shaft": "LD20A",
+    "hub": "LD20B",
+    "support": "LD06 / LD09",
+    "nominal_track_mm": 380,
+    "front_extension": "LD21 L/R",
+    "casters": "printed front and rear"
+  },
+  "electrical": {
+    "battery_design": "12 V 7 Ah",
+    "main_fuse_design_a": 10,
+    "servo_branches": [
+      {
+        "converter": "XL4015 A",
+        "loads": [
+          "lift",
+          "lock"
+        ]
+      },
+      {
+        "converter": "XL4015 B",
+        "loads": [
+          "pan",
+          "tilt"
+        ]
+      }
+    ],
+    "nominal_servo_initial_test_v": 5,
+    "design_display": "14-inch portrait monitor",
+    "wiring_schedule_entries": 70
+  },
+  "source": [
+    "README.md",
+    "CHANGELOG_R23.md",
+    "Manual/LATEST.md",
+    "R23_Bolt_Nut_List.csv",
+    "Wiring/PhotoBuddy_Wire_List_R23.csv"
+  ]
+}

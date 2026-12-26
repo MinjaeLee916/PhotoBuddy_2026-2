@@ -1,5 +1,7 @@
 # R06 하드웨어 연동 초안
 
+> **Historical R06 development-console reference.** Not R23 hardware, R22.3 booth or the final team application. See [current verification](VERIFICATION.md).
+
 **여기의 수치와 통신 형식은 설계 제안입니다. 이 배포본에 펌웨어나 시리얼 드라이버가 있다는 의미가 아닙니다.**
 
 ## 하드웨어와 소프트웨어의 대응

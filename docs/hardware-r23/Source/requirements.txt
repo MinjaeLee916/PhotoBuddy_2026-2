@@ -2,3 +2,9 @@ numpy
 scipy
 scikit-image
 matplotlib
+trimesh
+manifold3d
+reportlab
+Pillow
+lxml
+networkx

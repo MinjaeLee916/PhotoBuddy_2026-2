@@ -1,5 +1,6 @@
 """PhotoBuddy R22 + 12/12 additions: assembly in robot coordinates, interference + bolt checks."""
-import numpy as np, trimesh, json, sys, pickle
+import numpy as np, trimesh, json, sys, pickle, os
+from pathlib import Path
 from geom import *
 from parts_new import *
 
@@ -58,9 +59,12 @@ def sided(m, side): return m if side > 0 else mirror_x(m)
 def load_stl(path):
     t = trimesh.load(path)
     return Manifold(mesh=__import__('manifold3d').Mesh(vert_properties=np.array(t.vertices, np.float32), tri_verts=np.array(t.faces, np.uint32)))
-HUB = '/mnt/project-files/hw_r22/wheel_hub_2026-12-12/'
+R23_ROOT = Path(__file__).resolve().parents[3]
+HUB = Path(os.environ.get('PB_R23_HUB_DIR', str(R23_ROOT / 'Lower_Drive' / 'STL_New')))
+EXT = Path(os.environ.get('PB_R23_EXT_DIR', str(R23_ROOT / 'Source' / 'out' / 'front_ext')))
+OUT = Path(os.environ.get('PB_R23_CHECK_OUT', str(R23_ROOT / 'Source' / 'out' / 'check')))
 def ld20(name, x0, side):
-    m = load_stl(HUB + name).rotate([0, 90, 0]).translate([x0, 0, ZA])   # STL z = robot x - x0
+    m = load_stl(str(HUB / name)).rotate([0, 90, 0]).translate([x0, 0, ZA])   # STL z = robot x - x0
     return sided(m, side)
 def wheel(side):
     return sided(xcyl(42.5, 171, 209), side)
@@ -156,8 +160,8 @@ def build():
         P[f'LD11 caster base {nm}'] = (b, C_old if nm == 'rear' else C_new, 'R22 printed' if nm == 'rear' else 'reprint R22 file')
         P[f'LD12 caster fork {nm}'] = (f, C_old if nm == 'rear' else C_new, 'R22 printed' if nm == 'rear' else 'reprint R22 file')
         P[f'LD13 caster wheel {nm}'] = (w, C_old if nm == 'rear' else C_new, 'R22 printed' if nm == 'rear' else 'reprint R22 file')
-    P['LD21R front ext'] = (load_stl('/tmp/ext/out/LD21R_Front_Extension_R_robot_coords.stl'), (0.98, 0.75, 0.35), 'new 12/12')
-    P['LD21L front ext'] = (load_stl('/tmp/ext/out/LD21L_Front_Extension_L_robot_coords.stl'), (0.98, 0.75, 0.35), 'new 12/12')
+    P['LD21R front ext'] = (load_stl(str(EXT / 'LD21R_Front_Extension_R_robot_coords.stl')), (0.98, 0.75, 0.35), 'new 12/12')
+    P['LD21L front ext'] = (load_stl(str(EXT / 'LD21L_Front_Extension_L_robot_coords.stl')), (0.98, 0.75, 0.35), 'new 12/12')
     P['PB20-M monitor cradle'] = (monitor_cradle(), C_new, 'new 12/12')
     P['PB18-W washer strip (joint)'] = (washer_strip(), C_new, 'new 12/12')
     P['monitor'] = (monitor(), (0.1, 0.1, 0.12), 'bought')
@@ -167,6 +171,7 @@ def build():
     return P
 
 if __name__ == '__main__':
+    OUT.mkdir(parents=True, exist_ok=True)
     P = build()
     names = list(P)
     bb = {n: P[n][0].bounding_box() for n in names}
@@ -182,5 +187,5 @@ if __name__ == '__main__':
                 ib = (P[a][0] ^ P[b][0]).bounding_box()
                 clashes.append((a, b, round(v, 1), [round(x, 1) for x in ib]))
     for c in clashes: print('CLASH', c)
-    pickle.dump({n: (to_trimesh(P[n][0]), P[n][1], P[n][2]) for n in names}, open('/home/user/work/asm/asm_meshes.pkl', 'wb'))
-    json.dump(clashes, open('/home/user/work/asm/clashes.json', 'w'), indent=1)
+    pickle.dump({n: (to_trimesh(P[n][0]), P[n][1], P[n][2]) for n in names}, open(OUT / 'asm_meshes.pkl', 'wb'))
+    json.dump(clashes, open(OUT / 'clashes.json', 'w'), indent=1)
